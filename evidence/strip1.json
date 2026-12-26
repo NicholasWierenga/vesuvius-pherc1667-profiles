@@ -1,0 +1,410 @@
+{
+  "villa": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "overlay": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "rows": [
+    {
+      "segment": "20231122192640",
+      "columns": [
+        0,
+        192
+      ],
+      "rows": [
+        2751,
+        2760
+      ],
+      "control": false,
+      "chunks": 11,
+      "missing_chunks": 0,
+      "results": [
+        {
+          "mode": "bicubic",
+          "canvas_wh": [
+            892,
+            14
+          ],
+          "geometry": 10644,
+          "common": 10644,
+          "outside": 0,
+          "uncached": 0,
+          "reference": "window",
+          "methods": {
+            "masked": {
+              "rays": 0,
+              "rectangle": {
+                "area": 0,
+                "height": 0,
+                "width": 0
+              },
+              "full_blocks_4x128": 0,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 0
+            },
+            "default": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "wide": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "guard": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "union": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "window": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            }
+          },
+          "native_surface_points_match": true
+        },
+        {
+          "mode": "linear",
+          "canvas_wh": [
+            892,
+            14
+          ],
+          "geometry": 10644,
+          "common": 10644,
+          "outside": 0,
+          "uncached": 0,
+          "reference": "window",
+          "methods": {
+            "masked": {
+              "rays": 0,
+              "rectangle": {
+                "area": 0,
+                "height": 0,
+                "width": 0
+              },
+              "full_blocks_4x128": 0,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 0
+            },
+            "default": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "wide": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "guard": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "union": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            },
+            "window": {
+              "rays": 10644,
+              "rectangle": {
+                "area": 10644,
+                "height": 12,
+                "width": 887
+              },
+              "full_blocks_4x128": 18,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 10644
+            }
+          },
+          "native_surface_points_match": true
+        }
+      ]
+    },
+    {
+      "segment": "20231122192640",
+      "columns": [
+        6178,
+        6370
+      ],
+      "rows": [
+        2751,
+        2760
+      ],
+      "control": false,
+      "chunks": 12,
+      "missing_chunks": 0,
+      "results": [
+        {
+          "mode": "bicubic",
+          "canvas_wh": [
+            892,
+            33
+          ],
+          "geometry": 26610,
+          "common": 26610,
+          "outside": 0,
+          "uncached": 0,
+          "reference": "window",
+          "methods": {
+            "masked": {
+              "rays": 0,
+              "rectangle": {
+                "area": 0,
+                "height": 0,
+                "width": 0
+              },
+              "full_blocks_4x128": 0,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 0
+            },
+            "default": {
+              "rays": 3181,
+              "rectangle": {
+                "area": 2790,
+                "height": 30,
+                "width": 93
+              },
+              "full_blocks_4x128": 0,
+              "rejected_with_some_light": 483,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 3181
+            },
+            "wide": {
+              "rays": 20911,
+              "rectangle": {
+                "area": 20460,
+                "height": 30,
+                "width": 682
+              },
+              "full_blocks_4x128": 35,
+              "rejected_with_some_light": 640,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 20911
+            },
+            "guard": {
+              "rays": 23354,
+              "rectangle": {
+                "area": 23190,
+                "height": 30,
+                "width": 773
+              },
+              "full_blocks_4x128": 42,
+              "rejected_with_some_light": 49,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 23354
+            },
+            "union": {
+              "rays": 23354,
+              "rectangle": {
+                "area": 23190,
+                "height": 30,
+                "width": 773
+              },
+              "full_blocks_4x128": 42,
+              "rejected_with_some_light": 49,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 23354
+            },
+            "window": {
+              "rays": 26610,
+              "rectangle": {
+                "area": 26610,
+                "height": 30,
+                "width": 887
+              },
+              "full_blocks_4x128": 42,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 26610
+            }
+          },
+          "native_surface_points_match": true
+        },
+        {
+          "mode": "linear",
+          "canvas_wh": [
+            892,
+            33
+          ],
+          "geometry": 26610,
+          "common": 26610,
+          "outside": 0,
+          "uncached": 0,
+          "reference": "window",
+          "methods": {
+            "masked": {
+              "rays": 0,
+              "rectangle": {
+                "area": 0,
+                "height": 0,
+                "width": 0
+              },
+              "full_blocks_4x128": 0,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 0
+            },
+            "default": {
+              "rays": 3179,
+              "rectangle": {
+                "area": 2790,
+                "height": 30,
+                "width": 93
+              },
+              "full_blocks_4x128": 0,
+              "rejected_with_some_light": 483,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 3179
+            },
+            "wide": {
+              "rays": 20914,
+              "rectangle": {
+                "area": 20490,
+                "height": 30,
+                "width": 683
+              },
+              "full_blocks_4x128": 35,
+              "rejected_with_some_light": 644,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 20914
+            },
+            "guard": {
+              "rays": 23355,
+              "rectangle": {
+                "area": 23190,
+                "height": 30,
+                "width": 773
+              },
+              "full_blocks_4x128": 42,
+              "rejected_with_some_light": 47,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 23355
+            },
+            "union": {
+              "rays": 23355,
+              "rectangle": {
+                "area": 23190,
+                "height": 30,
+                "width": 773
+              },
+              "full_blocks_4x128": 42,
+              "rejected_with_some_light": 47,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 23355
+            },
+            "window": {
+              "rays": 26610,
+              "rectangle": {
+                "area": 26610,
+                "height": 30,
+                "width": 887
+              },
+              "full_blocks_4x128": 42,
+              "rejected_with_some_light": 0,
+              "mismatch_vs_reference": 0,
+              "unsupported_reference": 0,
+              "fully_matching": 26610
+            }
+          },
+          "native_surface_points_match": true
+        }
+      ]
+    }
+  ]
+}

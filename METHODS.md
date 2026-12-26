@@ -25,7 +25,7 @@ Data used for these measurements were obtained from **EduceLab-Scrolls**. Parson
 
 The reader verifies ZYX axes and scale, uncompressed C-order 128³ chunks, zero fill and the expected uint8 or little-endian uint16 layout. Depths differ by 1 and 259 slices. Test identity as a local hypothesis in each column. Avoid assuming an offset at the scan ends.
 
-At the 7.91 µm center the last two planes in chunk 32 were blank, masked chunks 33 and 34 were absent and only two planes survived at the end of chunk 35. The 3.24 µm phase was four slices, including one gap with no absent chunk. This places the five runs at the [slice bounds in the README](README.md#select-a-region). Together 1,664 planes × 128² were blank at the center. The four planes before and after each gap contained signal. Reproduction uses these preselected runs and verifies each center plane with `live.py`.
+At the 7.91 µm center the last two planes in chunk 32 were blank, masked chunks 33 and 34 were absent and only two planes survived at the end of chunk 35. The 3.24 µm phase was four slices, including one gap with no absent chunk. This places the five runs at the [documented slice bounds](PATCHES.md#select-a-region). Together 1,664 planes × 128² were blank at the center. The four planes before and after each gap contained signal. Reproduction uses these preselected runs and verifies each center plane with `live.py`.
 
 ## Calibration and acceptance
 

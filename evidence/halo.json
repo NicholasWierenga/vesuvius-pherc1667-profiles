@@ -1,0 +1,184 @@
+[
+  {
+    "segment": "20231122192640",
+    "columns": [
+      0,
+      192
+    ],
+    "modes": {
+      "bicubic": {
+        "edge": {
+          "tested": 398,
+          "above_1": 331,
+          "above_10": 35,
+          "above_90": 0,
+          "max_degrees": 34.856449
+        },
+        "interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.007466
+        },
+        "padded_edge": {
+          "tested": 398,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.007677
+        },
+        "padded_interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.007466
+        },
+        "raster_normal_adjustment": {
+          "tested": 10644,
+          "above_1": 990,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 6.103876
+        },
+        "raster_center_shift": {
+          "above_001_voxel": 1613,
+          "max_voxels": 0.125978
+        }
+      },
+      "linear": {
+        "edge": {
+          "tested": 398,
+          "above_1": 331,
+          "above_10": 35,
+          "above_90": 0,
+          "max_degrees": 34.856449
+        },
+        "interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.007466
+        },
+        "padded_edge": {
+          "tested": 398,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.007677
+        },
+        "padded_interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.007466
+        },
+        "raster_normal_adjustment": {
+          "tested": 10644,
+          "above_1": 1355,
+          "above_10": 53,
+          "above_90": 0,
+          "max_degrees": 26.025485
+        },
+        "raster_center_shift": {
+          "above_001_voxel": 0,
+          "max_voxels": 0.000691
+        }
+      }
+    }
+  },
+  {
+    "segment": "20231122192640",
+    "columns": [
+      6178,
+      6370
+    ],
+    "modes": {
+      "bicubic": {
+        "edge": {
+          "tested": 398,
+          "above_1": 324,
+          "above_10": 42,
+          "above_90": 2,
+          "max_degrees": 104.325771
+        },
+        "interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.011
+        },
+        "padded_edge": {
+          "tested": 398,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.006036
+        },
+        "padded_interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.011
+        },
+        "raster_normal_adjustment": {
+          "tested": 26610,
+          "above_1": 2915,
+          "above_10": 156,
+          "above_90": 0,
+          "max_degrees": 38.217674
+        },
+        "raster_center_shift": {
+          "above_001_voxel": 4620,
+          "max_voxels": 0.382774
+        }
+      },
+      "linear": {
+        "edge": {
+          "tested": 398,
+          "above_1": 324,
+          "above_10": 42,
+          "above_90": 2,
+          "max_degrees": 104.325768
+        },
+        "interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.011
+        },
+        "padded_edge": {
+          "tested": 398,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.006038
+        },
+        "padded_interior": {
+          "tested": 1330,
+          "above_1": 0,
+          "above_10": 0,
+          "above_90": 0,
+          "max_degrees": 0.011
+        },
+        "raster_normal_adjustment": {
+          "tested": 26610,
+          "above_1": 3893,
+          "above_10": 235,
+          "above_90": 0,
+          "max_degrees": 85.269612
+        },
+        "raster_center_shift": {
+          "above_001_voxel": 0,
+          "max_voxels": 0.000984
+        }
+      }
+    }
+  }
+]

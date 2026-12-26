@@ -1,0 +1,74 @@
+{
+  "jobs": [
+    {
+      "latitudes": [
+        25,
+        33,
+        68,
+        78
+      ],
+      "roles": [
+        "edge_left",
+        "edge_right",
+        "near_left",
+        "near_right"
+      ],
+      "scan": "324",
+      "start": 20988,
+      "width": 512
+    },
+    {
+      "latitudes": [
+        20,
+        32,
+        61,
+        85
+      ],
+      "roles": [
+        "edge_right",
+        "near_left",
+        "near_right",
+        "edge_left"
+      ],
+      "scan": "324",
+      "start": 21884,
+      "width": 384
+    },
+    {
+      "latitudes": [
+        16,
+        32,
+        61,
+        81
+      ],
+      "roles": [
+        "near_left",
+        "near_right",
+        "edge_left",
+        "edge_right"
+      ],
+      "scan": "324",
+      "start": 22652,
+      "width": 256
+    },
+    {
+      "latitudes": [
+        23,
+        37,
+        65,
+        84
+      ],
+      "roles": [
+        "near_right",
+        "edge_left",
+        "edge_right",
+        "near_left"
+      ],
+      "scan": "324",
+      "start": 23420,
+      "width": 128
+    }
+  ],
+  "seed": "4e4e60fc83bd513be213ed77b391b30e156214d48d06338a5b929a8bcd2fb8f2",
+  "version": 1
+}

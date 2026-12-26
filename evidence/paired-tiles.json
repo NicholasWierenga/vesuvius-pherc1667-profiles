@@ -1,0 +1,116 @@
+{
+  "first": {
+    "8": {
+      "native": 34,
+      "extra": 106,
+      "defer": 304,
+      "verified_bytes": 80640,
+      "bytes_by_arm": {
+        "extra": 61056,
+        "native": 19584
+      },
+      "checked_first_raster_bytes": {
+        "extra": 61056,
+        "native": 19584
+      },
+      "corrected_direction_changed": 106
+    },
+    "12": {
+      "native": 4,
+      "extra": 35,
+      "defer": 109,
+      "verified_bytes": 50544,
+      "bytes_by_arm": {
+        "extra": 45360,
+        "native": 5184
+      },
+      "checked_first_raster_bytes": {
+        "extra": 45360,
+        "native": 5184
+      },
+      "corrected_direction_changed": 35
+    },
+    "16": {
+      "native": 3,
+      "extra": 17,
+      "defer": 90,
+      "verified_bytes": 46080,
+      "bytes_by_arm": {
+        "extra": 39168,
+        "native": 6912
+      },
+      "checked_first_raster_bytes": {
+        "extra": 39168,
+        "native": 6912
+      },
+      "corrected_direction_changed": 17
+    }
+  },
+  "wide": {
+    "8": {
+      "native": 32,
+      "extra": 104,
+      "defer": 308,
+      "verified_bytes": 78336,
+      "bytes_by_arm": {
+        "extra": 59904,
+        "native": 18432
+      },
+      "checked_first_raster_bytes": {
+        "extra": 59904,
+        "native": 18432
+      },
+      "corrected_direction_changed": 104
+    },
+    "12": {
+      "native": 4,
+      "extra": 34,
+      "defer": 110,
+      "verified_bytes": 49248,
+      "bytes_by_arm": {
+        "extra": 44064,
+        "native": 5184
+      },
+      "checked_first_raster_bytes": {
+        "extra": 44064,
+        "native": 5184
+      },
+      "corrected_direction_changed": 34
+    },
+    "16": {
+      "native": 3,
+      "extra": 17,
+      "defer": 90,
+      "verified_bytes": 46080,
+      "bytes_by_arm": {
+        "extra": 39168,
+        "native": 6912
+      },
+      "checked_first_raster_bytes": {
+        "extra": 39168,
+        "native": 6912
+      },
+      "corrected_direction_changed": 17
+    }
+  },
+  "same_grid_transitions": {
+    "8": {
+      "defer->defer": 304,
+      "extra->extra": 104,
+      "native->native": 32,
+      "extra->defer": 2,
+      "native->defer": 2
+    },
+    "12": {
+      "defer->defer": 109,
+      "extra->extra": 34,
+      "native->native": 4,
+      "extra->defer": 1
+    },
+    "16": {
+      "defer->defer": 90,
+      "extra->extra": 17,
+      "native->native": 3
+    }
+  }
+}

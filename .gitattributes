@@ -1,0 +1,6 @@
+# Preserve the committed blind panel digest on Windows and Unix.
+reserved.json -text
+*.py text eol=lf
+*.md text eol=lf
+*.cpp text eol=lf
+*.png binary

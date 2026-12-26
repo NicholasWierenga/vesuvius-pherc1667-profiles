@@ -77,6 +77,8 @@ def profiles(group, direction, xyz, steps, study, unique):
 
 def measure(bundle, study):
     root = zarr.open_group(str(bundle.resolve(strict=True)), mode="r")
+    if root.attrs.get("decision_mode") == "default-first":
+        raise ValueError("Use the dual-evidence export for per-rule length attribution")
     if root.attrs["version"] != 1 or root.attrs["offsets_voxels"] != list(range(-4, 5)):
         raise ValueError("Expected v1 PHerc1667 union bundle")
     if not root.attrs["overlay"].endswith(study["commit"]):

@@ -2,7 +2,9 @@
 
 Each result preserves offsets -4 through +4. A blank CT means abstention.
 The maximum intensity projection is blank unless all nine slots have a source
-and a valid tile. Keep the input and output CSV private.
+and a valid tile. Quick stores always validate the selected native check flags.
+Use --guard-checked to include them. Zero means the native check was skipped.
+Keep the input and output CSV private.
 """
 from __future__ import annotations
 
@@ -21,19 +23,22 @@ HEADER = ["index", "segment", "z", "column", "direction", "supported_slots", "co
 HEADER += [f"{key}_{d:+d}" for key in FIELDS for d in range(-4, 5)]
 
 
-def query(root, points, direction="normal"):
+def query(root, points, direction="normal", *, guard_checked=False):
     """Read one paired row/column selection per array per segment, retaining input order."""
     with zarr.config.set({"array.read_missing_chunks": False}):
-        return _query(root, points, direction)
+        return _query(root, points, direction, guard_checked)
 
 
-def _query(root, points, direction):
+def _query(root, points, direction, guard_checked):
     if direction not in ("axial", "normal"):
         raise ValueError("Choose axial or normal profiles")
     if (root.attrs.get("format") != "PHerc1667 ordered profiles" or root.attrs.get("version") != 1
             or root.attrs.get("profile_axes") != ["offset", "row", "column"]
             or root.attrs.get("offsets_voxels") != list(range(-4, 5))):
         raise ValueError("Unexpected profile store or offset order")
+    quick = root.attrs.get("decision_mode") == "default-first"
+    if guard_checked and not quick:
+        raise ValueError("--guard-checked requires a quick store with recorded guard flags")
     points = iter(points)
     header = next(points, None)
     if header not in (["segment", "column"], ["segment", "z", "column"]):
@@ -68,6 +73,8 @@ def _query(root, points, direction):
         if not np.array_equal(xyz.vindex[z - start, col - a, 2], z):
             raise ValueError("Stored XYZ disagrees with absolute Z")
         family = g[direction]
+        if quick != (g.attrs.get("decision_mode") == "default-first") or quick != ("guard_checked" in family):
+            raise ValueError("Inconsistent quick store metadata or missing guard_checked array")
         arrays = [family[k] for k in FIELDS]
         if any(v.shape != (9, *shape) or v.dtype != np.uint8 for v in arrays):
             raise ValueError("Expected uint8 profiles with axes offset, row, column")
@@ -76,6 +83,13 @@ def _query(root, points, direction):
         if ((src > 4).any() or (tile > 1).any() or ((src == 0) & (tile != 0)).any()
                 or ((tile == 0) & (ct != 0)).any()):
             raise ValueError("Invalid sample or provenance flags")
+        if quick:
+            guard = family["guard_checked"]
+            if not isinstance(guard, zarr.Array) or guard.shape != (9, *shape) or guard.dtype != np.uint8:
+                raise ValueError("Expected uint8 guard_checked with axes offset, row, column")
+            checked = guard.vindex[selection].T
+            if (checked > 1).any() or (((src == 2) | (src == 4)) & (checked == 0)).any():
+                raise ValueError("Invalid guard_checked or native provenance without a check")
         count = ((src != 0) & (tile != 0)).sum(axis=1).tolist()
         peak = ct.max(axis=1).tolist()
         for j, (values, sources, flags) in enumerate(zip(ct.tolist(), src.tolist(), tile.tolist())):
@@ -84,18 +98,21 @@ def _query(root, points, direction):
             records[i] = [i, segment, int(z[j]), int(col[j]), direction, count[j],
                           int(full), peak[j] if full else None,
                           *(v if s else None for v, s in zip(values, sources)), *sources, *flags]
+            if guard_checked:
+                records[i].extend(checked[j].tolist())
     return records
 
 
-def export(store, points, out, direction="normal"):
+def export(store, points, out, direction="normal", *, guard_checked=False):
     if out.exists():
         raise FileExistsError("Choose a new private output file")
     root = zarr.open_group(store, mode="r")
     with points.open(encoding="utf-8-sig", newline="") as f:
-        records = query(root, csv.reader(f), direction)
+        records = query(root, csv.reader(f), direction, guard_checked=guard_checked)
     with out.open("x", encoding="utf-8", newline="") as f:
         writer = csv.writer(f)
-        writer.writerow(HEADER)
+        extra = [f"guard_checked_{d:+d}" for d in range(-4, 5)] if guard_checked else []
+        writer.writerow(HEADER + extra)
         writer.writerows(records)
     return dict(profiles=len(records), incomplete=sum(not r[6] for r in records))
 
@@ -106,8 +123,10 @@ def main():
     cli.add_argument("--points", type=Path, required=True)
     cli.add_argument("--out", type=Path, required=True)
     cli.add_argument("--direction", choices=("normal", "axial"), default="normal")
+    cli.add_argument("--guard-checked", action="store_true",
+                     help="append nine native guard flags from a quick store (0 skipped, 1 checked)")
     args = cli.parse_args()
-    result = export(args.store, args.points, args.out, args.direction)
+    result = export(args.store, args.points, args.out, args.direction, guard_checked=args.guard_checked)
     print(json.dumps(result))
     if result["incomplete"]:
         raise SystemExit(2)

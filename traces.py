@@ -36,7 +36,7 @@ def write_array(group, name, array, axes):
                        compressors=None, attributes={"_ARRAY_DIMENSIONS": axes})
 
 
-def serialize(root, trace, xyz, normal, pts, v, active, src):
+def serialize(root, trace, xyz, normal, pts, v, active, src, checked=None):
     group = root.create_group(trace["segment"], attributes=trace)
     write_array(group, "xyz", xyz, ["row", "column", "xyz"])
     write_array(group, "normal_xyz", normal, ["row", "column", "xyz"])
@@ -47,6 +47,8 @@ def serialize(root, trace, xyz, normal, pts, v, active, src):
         write_array(g, "nearest_zyx", pts[d], axes+["zyx"])
         write_array(g, "ct", v["union"][d], axes)
         write_array(g, "provenance", src[d], axes)
+        if checked is not None:
+            write_array(g, "guard_checked", checked[d], axes)
         write_array(g, "tile_valid", active["union"][d].astype("u1"), axes)
         complete = active["union"][d].all(0)
         write_array(g, "complete", complete.astype("u1"), ["row", "column"])
@@ -54,7 +56,7 @@ def serialize(root, trace, xyz, normal, pts, v, active, src):
     return dict(segment=trace["segment"], sites=int(xyz.shape[0]*xyz.shape[1]), **counts)
 
 
-def write_surface(parent, trace, xyz, values, active, source):
+def write_surface(parent, trace, xyz, values, active, source, *, schema=None):
     """Optional tifxyz sidecars. Geometry is unchanged even at unsupported CT sites."""
     import tifffile
     folder = parent / (trace["segment"]+".tifxyz")
@@ -74,7 +76,7 @@ def write_surface(parent, trace, xyz, values, active, source):
     meta = dict(format="tifxyz", type="seg", uuid=str(ident), volume_uuid=trace["volume"],
                 scale_factor=1.0, scale=[1/float(s) for s in steps],
                 bbox=[points.min((0,1)).tolist(), points.max((0,1)).tolist()],
-                source_trace=trace, profiles=DESCRIPTION,
+                source_trace=trace, profiles=DESCRIPTION if schema is None else schema,
                 channels={"d00..d08":"normal CT uint8 at offsets -4..4 in voxel units",
                           "source00..source08":"corresponding provenance code",
                           "support00..support08":"corresponding 8x8 tile validity, 0 or 1",
@@ -97,6 +99,9 @@ def export(options):
     if not specs:
         raise ValueError("No matching native trace")
     readers = Readers(options.cache, options.offline)
+    quick = getattr(options, "quick", False)
+    if quick:
+        from quick_profiles import sample_first
     dest.parent.mkdir(parents=True, exist_ok=True)
     result = []
     try:
@@ -105,18 +110,29 @@ def export(options):
             folder.mkdir()
             with zarr.config.set({"array.write_empty_chunks": True, "async.concurrency": 2}):
                 root = zarr.open_group(str(folder/"profiles.zarr"), mode="w", zarr_format=2)
-                root.attrs.update(DESCRIPTION)
+                schema = dict(DESCRIPTION)
+                if quick:
+                    schema.update(decision_mode="default-first",
+                                  guard_checked="0 means the native guard was skipped, not rejected")
+                root.attrs.update(schema)
                 with ThreadPoolExecutor(options.workers) as executor:
                     for spec in specs:
                         trace, xyz, normal, pts, _ = grid_for(
                             spec, options.cache, options.offline, options.rows, options.columns, False)
-                        values, active, src = sample_grid(readers, ref, executor, trace, pts, False)
-                        row = serialize(root, trace, xyz, normal, pts, values, active, src)
+                        checked = None
+                        if quick:
+                            ct, ok, src, checked, stats = sample_first(readers, ref, executor, trace, pts)
+                            values, active = {"union": ct}, {"union": ok}
+                            trace.update(decision_mode="default-first", columns_examined=stats,
+                                         guard_checked="See profile Zarr for per-slot guard checks")
+                        else:
+                            values, active, src = sample_grid(readers, ref, executor, trace, pts, False)
+                        row = serialize(root, trace, xyz, normal, pts, values, active, src, checked)
                         if options.tifxyz:
-                            write_surface(folder, trace, xyz, values["union"], active["union"], src)
+                            write_surface(folder, trace, xyz, values["union"], active["union"], src, schema=schema)
                         result.append(row)
                         print(json.dumps(row), flush=True)
-            audit = dict(schema=DESCRIPTION, results=result, source_objects=readers.versions(),
+            audit = dict(schema=schema, results=result, source_objects=readers.versions(),
                          http=[r.stats for r in readers.created])
             (folder/"manifest.json").write_text(json.dumps(audit, indent=2)+"\n", encoding="utf-8")
             retry(lambda: folder.rename(dest))
@@ -136,6 +152,8 @@ def main():
     cli.add_argument("--columns", type=int, nargs=2, help="absolute point start and exclusive stop")
     cli.add_argument("--tifxyz", action="store_true", help="also write native geometry and normal layers")
     cli.add_argument("--offline", action="store_true")
+    cli.add_argument("--quick", action="store_true",
+                     help="Skip guard where default suffices. See the guard_checked slot array.")
     cli.add_argument("--workers", type=int, choices=(1,2,3,4), default=3)
     args = cli.parse_args()
     if args.tifxyz and (args.rows < 3 or (args.columns and args.columns[1]-args.columns[0] < 2)):

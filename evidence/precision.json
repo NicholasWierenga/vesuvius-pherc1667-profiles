@@ -1,0 +1,34 @@
+[
+  {
+    "mode": "rayguard",
+    "halo": false,
+    "rays": 19168,
+    "slots": 172512,
+    "largest_coordinate_delta": 0.0002778055544697437,
+    "exceeds_one_microvoxel": 153344,
+    "wrong_display_float64_coords": 306,
+    "wrong_display_float32_coords": 0,
+    "wrong_exactly_half_native": 0,
+    "max_difference_at_mismatch": 0.0,
+    "only_coordinate_precision_changes": 306,
+    "signed_offset_tests": 5391,
+    "signed_offset_rejected": 0,
+    "reader_mismatches": 0
+  },
+  {
+    "mode": "rayguard",
+    "halo": true,
+    "rays": 19080,
+    "slots": 171720,
+    "largest_coordinate_delta": 0.0002778264964320686,
+    "exceeds_one_microvoxel": 152640,
+    "wrong_display_float64_coords": 323,
+    "wrong_display_float32_coords": 0,
+    "wrong_exactly_half_native": 0,
+    "max_difference_at_mismatch": 0.0,
+    "only_coordinate_precision_changes": 323,
+    "signed_offset_tests": 5373,
+    "signed_offset_rejected": 0,
+    "reader_mismatches": 0
+  }
+]

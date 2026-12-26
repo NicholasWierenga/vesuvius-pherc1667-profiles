@@ -1,0 +1,26 @@
+{
+  "quick-v1-gain": {
+    "sites": 29436,
+    "qualified": 19168,
+    "warnings": 4185,
+    "warnings_with_signal": 4185,
+    "outside_or_incomplete": 6083,
+    "qualified_zero_slots": 2626,
+    "qualified_all_zero": 0,
+    "mean_changes_if_zero_dropped": 1866,
+    "max_changes_if_zero_dropped": 0,
+    "median_changes_if_zero_dropped": 1799
+  },
+  "core-strip3-quick": {
+    "sites": 12488,
+    "qualified": 9963,
+    "warnings": 681,
+    "warnings_with_signal": 681,
+    "outside_or_incomplete": 1844,
+    "qualified_zero_slots": 549,
+    "qualified_all_zero": 0,
+    "mean_changes_if_zero_dropped": 447,
+    "max_changes_if_zero_dropped": 0,
+    "median_changes_if_zero_dropped": 432
+  }
+}

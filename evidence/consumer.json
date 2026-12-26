@@ -1,0 +1,36 @@
+[
+  [
+    {
+      "rows": 9,
+      "columns": 192,
+      "pitch_um": 3.24,
+      "valid_quads": 1528,
+      "checked_layers": 28,
+      "slots": 15552,
+      "unresolved": 0,
+      "supported_zero": 527,
+      "complete": 1728,
+      "normal_defined": 1330,
+      "normal_undefined": 398,
+      "complete_with_normal": 1330,
+      "min_reversed_cosine": 0.999999992
+    }
+  ],
+  [
+    {
+      "rows": 9,
+      "columns": 192,
+      "pitch_um": 3.24,
+      "valid_quads": 1528,
+      "checked_layers": 28,
+      "slots": 15552,
+      "unresolved": 1922,
+      "supported_zero": 705,
+      "complete": 1514,
+      "normal_defined": 1330,
+      "normal_undefined": 398,
+      "complete_with_normal": 1171,
+      "min_reversed_cosine": 0.999999982
+    }
+  ]
+]

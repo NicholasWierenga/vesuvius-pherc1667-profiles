@@ -1,0 +1,3620 @@
+{
+  "pin": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "plan": "47406e95d27b65237f9a069216c29dbdc44edd2895c34358c46dc69a045b67d9",
+  "rows": [
+    {
+      "scan": "324",
+      "start": 20988,
+      "width": 512,
+      "columns": [
+        {
+          "role": "edge_left",
+          "voxels": 8388608,
+          "positives": 5805401,
+          "empty_tiles": 37896,
+          "profile_targets": 185152,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "window": {
+              "exact": 5805401,
+              "incorrect": 2419295,
+              "false_tiles": 37896,
+              "missed_tiles": 0,
+              "incorrect_gate": 187099,
+              "profile_exact": 185152,
+              "false_profile": 76992,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 93176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 185152
+            }
+          }
+        },
+        {
+          "role": "edge_right",
+          "voxels": 8388608,
+          "positives": 4823597,
+          "empty_tiles": 55264,
+          "profile_targets": 148864,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "window": {
+              "exact": 4823597,
+              "incorrect": 3521374,
+              "false_tiles": 55264,
+              "missed_tiles": 0,
+              "incorrect_gate": 562398,
+              "profile_exact": 148864,
+              "false_profile": 113280,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 75808,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 148864
+            }
+          }
+        },
+        {
+          "role": "interior",
+          "voxels": 8388608,
+          "positives": 8063952,
+          "empty_tiles": 21,
+          "profile_targets": 261632,
+          "methods": {
+            "default": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "default_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "window": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive_buffer": {
+              "exact": 8063952,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 261632,
+              "false_profile": 0,
+              "missed_profile": 0
+            }
+          }
+        },
+        {
+          "role": "near_left",
+          "voxels": 8388608,
+          "positives": 7118862,
+          "empty_tiles": 17440,
+          "profile_targets": 223168,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "window": {
+              "exact": 7118862,
+              "incorrect": 1096847,
+              "false_tiles": 17440,
+              "missed_tiles": 0,
+              "incorrect_gate": 286295,
+              "profile_exact": 223168,
+              "false_profile": 38976,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 113632,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 223168
+            }
+          }
+        },
+        {
+          "role": "near_right",
+          "voxels": 8388608,
+          "positives": 7900570,
+          "empty_tiles": 3527,
+          "profile_targets": 255168,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "window": {
+              "exact": 7900570,
+              "incorrect": 224985,
+              "false_tiles": 3520,
+              "missed_tiles": 0,
+              "incorrect_gate": 15431,
+              "profile_exact": 255168,
+              "false_profile": 6784,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 127545,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 255168
+            }
+          }
+        }
+      ]
+    },
+    {
+      "scan": "324",
+      "start": 21884,
+      "width": 384,
+      "columns": [
+        {
+          "role": "edge_right",
+          "voxels": 6291456,
+          "positives": 3583993,
+          "empty_tiles": 41984,
+          "profile_targets": 107840,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "window": {
+              "exact": 3583993,
+              "incorrect": 2676267,
+              "false_tiles": 41984,
+              "missed_tiles": 0,
+              "incorrect_gate": 309208,
+              "profile_exact": 107840,
+              "false_profile": 88768,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 56320,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 107840
+            }
+          }
+        },
+        {
+          "role": "near_left",
+          "voxels": 6291456,
+          "positives": 5932884,
+          "empty_tiles": 0,
+          "profile_targets": 196608,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 196608
+            },
+            "wide": {
+              "exact": 2974512,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 49152,
+              "incorrect_gate": 0,
+              "profile_exact": 98304,
+              "false_profile": 0,
+              "missed_profile": 98304
+            },
+            "five": {
+              "exact": 1463593,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 73728,
+              "incorrect_gate": 0,
+              "profile_exact": 49152,
+              "false_profile": 0,
+              "missed_profile": 147456
+            },
+            "adaptive": {
+              "exact": 1463593,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 73728,
+              "incorrect_gate": 0,
+              "profile_exact": 49152,
+              "false_profile": 0,
+              "missed_profile": 147456
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 196608
+            },
+            "wide_buffer": {
+              "exact": 1463593,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 73728,
+              "incorrect_gate": 0,
+              "profile_exact": 49152,
+              "false_profile": 0,
+              "missed_profile": 147456
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 196608
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 196608
+            },
+            "window": {
+              "exact": 5932884,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard_default": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard_five": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard_adaptive": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard_default_buffer": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard_five_buffer": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "guard_adaptive_buffer": {
+              "exact": 1835955,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            }
+          }
+        },
+        {
+          "role": "interior",
+          "voxels": 6291456,
+          "positives": 5973171,
+          "empty_tiles": 114,
+          "profile_targets": 194368,
+          "methods": {
+            "default": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "default_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "window": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive_buffer": {
+              "exact": 5973171,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 194368,
+              "false_profile": 0,
+              "missed_profile": 0
+            }
+          }
+        },
+        {
+          "role": "near_right",
+          "voxels": 6291456,
+          "positives": 6193847,
+          "empty_tiles": 0,
+          "profile_targets": 196608,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 196608
+            },
+            "wide": {
+              "exact": 2321140,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 61440,
+              "incorrect_gate": 0,
+              "profile_exact": 73728,
+              "false_profile": 0,
+              "missed_profile": 122880
+            },
+            "five": {
+              "exact": 764283,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 86016,
+              "incorrect_gate": 0,
+              "profile_exact": 24576,
+              "false_profile": 0,
+              "missed_profile": 172032
+            },
+            "adaptive": {
+              "exact": 764283,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 86016,
+              "incorrect_gate": 0,
+              "profile_exact": 24576,
+              "false_profile": 0,
+              "missed_profile": 172032
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 196608
+            },
+            "wide_buffer": {
+              "exact": 1930422,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 67584,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "false_profile": 0,
+              "missed_profile": 135168
+            },
+            "five_buffer": {
+              "exact": 380008,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 92160,
+              "incorrect_gate": 0,
+              "profile_exact": 12288,
+              "false_profile": 0,
+              "missed_profile": 184320
+            },
+            "adaptive_buffer": {
+              "exact": 380008,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 92160,
+              "incorrect_gate": 0,
+              "profile_exact": 12288,
+              "false_profile": 0,
+              "missed_profile": 184320
+            },
+            "window": {
+              "exact": 6193847,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard_default": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard_five": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard_adaptive": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard_default_buffer": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard_five_buffer": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            },
+            "guard_adaptive_buffer": {
+              "exact": 1661892,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 71808,
+              "incorrect_gate": 0,
+              "profile_exact": 52992,
+              "false_profile": 0,
+              "missed_profile": 143616
+            }
+          }
+        },
+        {
+          "role": "edge_left",
+          "voxels": 6291456,
+          "positives": 1864979,
+          "empty_tiles": 68712,
+          "profile_targets": 57152,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "window": {
+              "exact": 1864979,
+              "incorrect": 4316336,
+              "false_tiles": 68711,
+              "missed_tiles": 0,
+              "incorrect_gate": 1436773,
+              "profile_exact": 57152,
+              "false_profile": 139392,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29592,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57152
+            }
+          }
+        }
+      ]
+    },
+    {
+      "scan": "324",
+      "start": 22652,
+      "width": 256,
+      "columns": [
+        {
+          "role": "near_left",
+          "voxels": 4194304,
+          "positives": 2919815,
+          "empty_tiles": 19480,
+          "profile_targets": 88064,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "wide": {
+              "exact": 253549,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 41960,
+              "incorrect_gate": 0,
+              "profile_exact": 8192,
+              "false_profile": 0,
+              "missed_profile": 79872
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "wide_buffer": {
+              "exact": 513018,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 37864,
+              "incorrect_gate": 0,
+              "profile_exact": 16384,
+              "false_profile": 0,
+              "missed_profile": 71680
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "window": {
+              "exact": 2919815,
+              "incorrect": 1246518,
+              "false_tiles": 19480,
+              "missed_tiles": 0,
+              "incorrect_gate": 66147,
+              "profile_exact": 88064,
+              "false_profile": 43008,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 46056,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 88064
+            }
+          }
+        },
+        {
+          "role": "near_right",
+          "voxels": 4194304,
+          "positives": 4006087,
+          "empty_tiles": 488,
+          "profile_targets": 130560,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "wide": {
+              "exact": 999037,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 48664,
+              "incorrect_gate": 0,
+              "profile_exact": 32768,
+              "false_profile": 0,
+              "missed_profile": 97792
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "wide_buffer": {
+              "exact": 742229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 52760,
+              "incorrect_gate": 0,
+              "profile_exact": 24576,
+              "false_profile": 0,
+              "missed_profile": 105984
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "window": {
+              "exact": 4006087,
+              "incorrect": 30774,
+              "false_tiles": 488,
+              "missed_tiles": 0,
+              "incorrect_gate": 7851,
+              "profile_exact": 130560,
+              "false_profile": 512,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65048,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 130560
+            }
+          }
+        },
+        {
+          "role": "interior",
+          "voxels": 4194304,
+          "positives": 4128499,
+          "empty_tiles": 0,
+          "profile_targets": 131072,
+          "methods": {
+            "default": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "default_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "window": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive_buffer": {
+              "exact": 4128499,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "false_profile": 0,
+              "missed_profile": 0
+            }
+          }
+        },
+        {
+          "role": "edge_left",
+          "voxels": 4194304,
+          "positives": 3659149,
+          "empty_tiles": 6912,
+          "profile_targets": 113792,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "window": {
+              "exact": 3659149,
+              "incorrect": 439232,
+              "false_tiles": 6912,
+              "missed_tiles": 0,
+              "incorrect_gate": 58613,
+              "profile_exact": 113792,
+              "false_profile": 17280,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 58624,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 113792
+            }
+          }
+        },
+        {
+          "role": "edge_right",
+          "voxels": 4194304,
+          "positives": 3929777,
+          "empty_tiles": 1632,
+          "profile_targets": 126464,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "window": {
+              "exact": 3929777,
+              "incorrect": 104412,
+              "false_tiles": 1632,
+              "missed_tiles": 0,
+              "incorrect_gate": 6241,
+              "profile_exact": 126464,
+              "false_profile": 4608,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 63904,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 126464
+            }
+          }
+        }
+      ]
+    },
+    {
+      "scan": "324",
+      "start": 23420,
+      "width": 128,
+      "columns": [
+        {
+          "role": "near_right",
+          "voxels": 2097152,
+          "positives": 1866968,
+          "empty_tiles": 3272,
+          "profile_targets": 57024,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "window": {
+              "exact": 1866968,
+              "incorrect": 206888,
+              "false_tiles": 3272,
+              "missed_tiles": 0,
+              "incorrect_gate": 84304,
+              "profile_exact": 57024,
+              "false_profile": 8512,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 29496,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 57024
+            }
+          }
+        },
+        {
+          "role": "edge_left",
+          "voxels": 2097152,
+          "positives": 168779,
+          "empty_tiles": 30128,
+          "profile_targets": 5184,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "window": {
+              "exact": 168779,
+              "incorrect": 1926126,
+              "false_tiles": 30128,
+              "missed_tiles": 0,
+              "incorrect_gate": 224537,
+              "profile_exact": 5184,
+              "false_profile": 60352,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2640,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 5184
+            }
+          }
+        },
+        {
+          "role": "interior",
+          "voxels": 2097152,
+          "positives": 2043229,
+          "empty_tiles": 0,
+          "profile_targets": 65536,
+          "methods": {
+            "default": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "default_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "wide_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "five_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "adaptive_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "window": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_default_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_five_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            },
+            "guard_adaptive_buffer": {
+              "exact": 2043229,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "false_profile": 0,
+              "missed_profile": 0
+            }
+          }
+        },
+        {
+          "role": "edge_right",
+          "voxels": 2097152,
+          "positives": 1353733,
+          "empty_tiles": 10592,
+          "profile_targets": 42816,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "wide": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "window": {
+              "exact": 1353733,
+              "incorrect": 677140,
+              "false_tiles": 10592,
+              "missed_tiles": 0,
+              "incorrect_gate": 79006,
+              "profile_exact": 42816,
+              "false_profile": 22720,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 22176,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 42816
+            }
+          }
+        },
+        {
+          "role": "near_left",
+          "voxels": 2097152,
+          "positives": 1650248,
+          "empty_tiles": 6552,
+          "profile_targets": 50752,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "wide": {
+              "exact": 129012,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 24168,
+              "incorrect_gate": 0,
+              "profile_exact": 4096,
+              "false_profile": 0,
+              "missed_profile": 46656
+            },
+            "five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "wide_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "window": {
+              "exact": 1650248,
+              "incorrect": 417974,
+              "false_tiles": 6552,
+              "missed_tiles": 0,
+              "incorrect_gate": 63358,
+              "profile_exact": 50752,
+              "false_profile": 14784,
+              "missed_profile": 0
+            },
+            "first": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard_default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard_five": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard_adaptive": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard_default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard_five_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            },
+            "guard_adaptive_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 26216,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "false_profile": 0,
+              "missed_profile": 50752
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "http": {
+    "body_bytes": 343919555,
+    "requests": 611,
+    "cached": 625,
+    "missing": 36
+  }
+}

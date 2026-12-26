@@ -1,0 +1,422 @@
+[
+  {
+    "segment": "20231122192640",
+    "columns": [
+      0,
+      192
+    ],
+    "results": {
+      "bicubic": {
+        "full": {
+          "policy": "full",
+          "unique_voxels": 103411,
+          "checked_voxels": 103411,
+          "requests": 183,
+          "payload_bytes": 23878283,
+          "groups": 11,
+          "native_checks": 11,
+          "complete": 10644,
+          "qualified": 6759,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "first": {
+          "policy": "first",
+          "unique_voxels": 103411,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 6759,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "route": {
+          "policy": "route",
+          "unique_voxels": 103411,
+          "checked_voxels": 103411,
+          "requests": 174,
+          "payload_bytes": 23746976,
+          "groups": 11,
+          "native_checks": 11,
+          "complete": 10644,
+          "qualified": 6759,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "wide": {
+          "policy": "wide",
+          "unique_voxels": 103411,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 6759,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "default": {
+          "policy": "default",
+          "unique_voxels": 103411,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 6759,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        }
+      },
+      "linear": {
+        "full": {
+          "policy": "full",
+          "unique_voxels": 103800,
+          "checked_voxels": 103800,
+          "requests": 183,
+          "payload_bytes": 23878283,
+          "groups": 11,
+          "native_checks": 11,
+          "complete": 10644,
+          "qualified": 9958,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "first": {
+          "policy": "first",
+          "unique_voxels": 103800,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 9958,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "route": {
+          "policy": "route",
+          "unique_voxels": 103800,
+          "checked_voxels": 103800,
+          "requests": 174,
+          "payload_bytes": 23746976,
+          "groups": 11,
+          "native_checks": 11,
+          "complete": 10644,
+          "qualified": 9958,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "wide": {
+          "policy": "wide",
+          "unique_voxels": 103800,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 9958,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "default": {
+          "policy": "default",
+          "unique_voxels": 103800,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 9958,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        }
+      },
+      "rayguard": {
+        "full": {
+          "policy": "full",
+          "unique_voxels": 103616,
+          "checked_voxels": 103616,
+          "requests": 183,
+          "payload_bytes": 23878283,
+          "groups": 11,
+          "native_checks": 11,
+          "complete": 10644,
+          "qualified": 9963,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "first": {
+          "policy": "first",
+          "unique_voxels": 103616,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 9963,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "route": {
+          "policy": "route",
+          "unique_voxels": 103616,
+          "checked_voxels": 103616,
+          "requests": 174,
+          "payload_bytes": 23746976,
+          "groups": 11,
+          "native_checks": 11,
+          "complete": 10644,
+          "qualified": 9963,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "wide": {
+          "policy": "wide",
+          "unique_voxels": 103616,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 9963,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "default": {
+          "policy": "default",
+          "unique_voxels": 103616,
+          "checked_voxels": 0,
+          "requests": 35,
+          "payload_bytes": 9329291,
+          "groups": 11,
+          "native_checks": 0,
+          "complete": 10644,
+          "qualified": 9963,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        }
+      }
+    }
+  },
+  {
+    "segment": "20231122192640",
+    "columns": [
+      6178,
+      6370
+    ],
+    "results": {
+      "bicubic": {
+        "full": {
+          "policy": "full",
+          "unique_voxels": 139194,
+          "checked_voxels": 139194,
+          "requests": 181,
+          "payload_bytes": 24320651,
+          "groups": 12,
+          "native_checks": 12,
+          "complete": 23354,
+          "qualified": 11792,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "first": {
+          "policy": "first",
+          "unique_voxels": 139194,
+          "checked_voxels": 129453,
+          "requests": 157,
+          "payload_bytes": 21961355,
+          "groups": 12,
+          "native_checks": 10,
+          "complete": 23354,
+          "qualified": 11792,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "route": {
+          "policy": "route",
+          "unique_voxels": 139194,
+          "checked_voxels": 139194,
+          "requests": 172,
+          "payload_bytes": 24189344,
+          "groups": 12,
+          "native_checks": 12,
+          "complete": 23354,
+          "qualified": 11792,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "wide": {
+          "policy": "wide",
+          "unique_voxels": 139194,
+          "checked_voxels": 0,
+          "requests": 34,
+          "payload_bytes": 8493707,
+          "groups": 12,
+          "native_checks": 0,
+          "complete": 20911,
+          "qualified": 10994,
+          "changed_support": 2443,
+          "incorrect_common_display": 0
+        },
+        "default": {
+          "policy": "default",
+          "unique_voxels": 139194,
+          "checked_voxels": 0,
+          "requests": 28,
+          "payload_bytes": 5151371,
+          "groups": 12,
+          "native_checks": 0,
+          "complete": 3181,
+          "qualified": 1635,
+          "changed_support": 20173,
+          "incorrect_common_display": 0
+        }
+      },
+      "linear": {
+        "full": {
+          "policy": "full",
+          "unique_voxels": 138384,
+          "checked_voxels": 138384,
+          "requests": 181,
+          "payload_bytes": 24320651,
+          "groups": 12,
+          "native_checks": 12,
+          "complete": 23355,
+          "qualified": 19775,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "first": {
+          "policy": "first",
+          "unique_voxels": 138384,
+          "checked_voxels": 128809,
+          "requests": 157,
+          "payload_bytes": 21961355,
+          "groups": 12,
+          "native_checks": 10,
+          "complete": 23355,
+          "qualified": 19775,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "route": {
+          "policy": "route",
+          "unique_voxels": 138384,
+          "checked_voxels": 138384,
+          "requests": 172,
+          "payload_bytes": 24189344,
+          "groups": 12,
+          "native_checks": 12,
+          "complete": 23355,
+          "qualified": 19775,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "wide": {
+          "policy": "wide",
+          "unique_voxels": 138384,
+          "checked_voxels": 0,
+          "requests": 34,
+          "payload_bytes": 8493707,
+          "groups": 12,
+          "native_checks": 0,
+          "complete": 20914,
+          "qualified": 18185,
+          "changed_support": 2441,
+          "incorrect_common_display": 0
+        },
+        "default": {
+          "policy": "default",
+          "unique_voxels": 138384,
+          "checked_voxels": 0,
+          "requests": 28,
+          "payload_bytes": 5151371,
+          "groups": 12,
+          "native_checks": 0,
+          "complete": 3179,
+          "qualified": 2419,
+          "changed_support": 20176,
+          "incorrect_common_display": 0
+        }
+      },
+      "rayguard": {
+        "full": {
+          "policy": "full",
+          "unique_voxels": 138462,
+          "checked_voxels": 138462,
+          "requests": 181,
+          "payload_bytes": 24320651,
+          "groups": 12,
+          "native_checks": 12,
+          "complete": 23353,
+          "qualified": 19168,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "first": {
+          "policy": "first",
+          "unique_voxels": 138462,
+          "checked_voxels": 128886,
+          "requests": 157,
+          "payload_bytes": 21961355,
+          "groups": 12,
+          "native_checks": 10,
+          "complete": 23353,
+          "qualified": 19168,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "route": {
+          "policy": "route",
+          "unique_voxels": 138462,
+          "checked_voxels": 138462,
+          "requests": 172,
+          "payload_bytes": 24189344,
+          "groups": 12,
+          "native_checks": 12,
+          "complete": 23353,
+          "qualified": 19168,
+          "changed_support": 0,
+          "incorrect_common_display": 0
+        },
+        "wide": {
+          "policy": "wide",
+          "unique_voxels": 138462,
+          "checked_voxels": 0,
+          "requests": 34,
+          "payload_bytes": 8493707,
+          "groups": 12,
+          "native_checks": 0,
+          "complete": 20897,
+          "qualified": 17836,
+          "changed_support": 2456,
+          "incorrect_common_display": 0
+        },
+        "default": {
+          "policy": "default",
+          "unique_voxels": 138462,
+          "checked_voxels": 0,
+          "requests": 28,
+          "payload_bytes": 5151371,
+          "groups": 12,
+          "native_checks": 0,
+          "complete": 3177,
+          "qualified": 2496,
+          "changed_support": 20176,
+          "incorrect_common_display": 0
+        }
+      }
+    }
+  }
+]

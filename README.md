@@ -1,10 +1,17 @@
 # PHerc.1667 | Native surface profiles
 
-Extract nine real CT samples along the local surface normal and nine along the scan axis at each ordered point in a published segmentation. One command reads **six native Volume Cartographer traces** across three blank bands, keeps their original point order and writes a multi-segment Zarr store. It can also write rectangular tifxyz surfaces with CT and validity channels. No CT interpolation or learned signal is used.
+Extract nine real CT samples along the local surface normal and nine along the scan axis at each ordered point in a published segmentation. One command reads **six native Volume Cartographer traces** across three blank bands, keeps their original point order and writes a multi-segment Zarr store. It can also write rectangular tifxyz surfaces with CT and validity channels. The ordered profiles use nearest measured voxels. The optional Villa CPU renderer interpolates their underlying CT volume for display.
 
 This builds on [ckchmod/pherc1667-bands](https://github.com/ckchmod/pherc1667-bands/tree/e03a2fffb50004caf2e5eaf953438f618c00b5d3), which already provides reversible Zarr repair, point reads and OME crops for [Villa #3146](https://github.com/ScrollPrize/villa/issues/3146). Use that project for a virtual overlay. Use this one for ordered surface sampling, batch queries and a record of **which support rule admitted each sample**. For individual global coordinates or a positioned 3D crop without the overlay dependency, see [native patch commands](PATCHES.md).
 
 ![Profile coverage for every segment and measured errors on intact controls](evidence/profiles.png)
+
+### Choose a workflow
+
+- [Read fewer ranges with `--quick`](QUICK.md). Across 632,682 tested slots it preserved every CT byte and validity flag while reducing estimated response bytes by 48.9% against full combined sampling. The native check flag records which checks ran. Wide mode cost less and made different decisions.
+- [Read a tifxyz strip with Vesuvius 0.2.4](CONSUMER.md) or [apply Villa's CPU projection to Zarr profiles](VC_PROJECT.md). Both preserve measured zeros.
+- [Render a checked nine-layer window](NATIVE-WINDOW.md) with [RayGuard](RAY_INTEGRATION.md), [read a block with its native XYZ](QUALIFIED_BLOCK.md) or [project the accepted rays](QUALIFIED_PROJECT.md). On one selected strip the largest passing rectangle grew from 22 × 100 with linear geometry to 12 × 304 with RayGuard. Linear kept more individual rays.
+- [Export independent 3D work items](NATIVE-TILES.md). The selected strip yielded 140 of 444 possible 8 × 8 blocks, four more than wide and the same as the simpler scan-specific route. The first strip tied at 79 of 111. [Wide won away from the illustrations](QUALIFIED-PANEL.md). These are checks of local coverage and geometry.
 
 ### What changed
 

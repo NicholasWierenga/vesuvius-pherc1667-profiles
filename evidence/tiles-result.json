@@ -1,0 +1,142 @@
+{
+  "strip3": {
+    "first": {
+      "8": {
+        "native": 13,
+        "extra": 66,
+        "defer": 32,
+        "verified_bytes": 45504
+      },
+      "12": {
+        "native": 0,
+        "extra": 0,
+        "defer": 74,
+        "verified_bytes": 0
+      }
+    },
+    "default": {
+      "8": {
+        "native": 13,
+        "extra": 66,
+        "defer": 32,
+        "verified_bytes": 45504
+      },
+      "12": {
+        "native": 0,
+        "extra": 0,
+        "defer": 74,
+        "verified_bytes": 0
+      }
+    },
+    "wide": {
+      "8": {
+        "native": 13,
+        "extra": 66,
+        "defer": 32,
+        "verified_bytes": 45504
+      },
+      "12": {
+        "native": 0,
+        "extra": 0,
+        "defer": 74,
+        "verified_bytes": 0
+      }
+    },
+    "route": {
+      "8": {
+        "native": 13,
+        "extra": 66,
+        "defer": 32,
+        "verified_bytes": 45504
+      },
+      "12": {
+        "native": 0,
+        "extra": 0,
+        "defer": 74,
+        "verified_bytes": 0
+      }
+    }
+  },
+  "stripgain": {
+    "first": {
+      "8": {
+        "native": 34,
+        "extra": 106,
+        "defer": 304,
+        "verified_bytes": 80640
+      },
+      "12": {
+        "native": 4,
+        "extra": 35,
+        "defer": 109,
+        "verified_bytes": 50544
+      },
+      "16": {
+        "native": 3,
+        "extra": 17,
+        "defer": 90,
+        "verified_bytes": 46080
+      }
+    },
+    "default": {
+      "8": {
+        "native": 7,
+        "extra": 13,
+        "defer": 424,
+        "verified_bytes": 11520
+      },
+      "12": {
+        "native": 1,
+        "extra": 4,
+        "defer": 143,
+        "verified_bytes": 6480
+      },
+      "16": {
+        "native": 1,
+        "extra": 1,
+        "defer": 108,
+        "verified_bytes": 4608
+      }
+    },
+    "wide": {
+      "8": {
+        "native": 32,
+        "extra": 104,
+        "defer": 308,
+        "verified_bytes": 78336
+      },
+      "12": {
+        "native": 4,
+        "extra": 34,
+        "defer": 110,
+        "verified_bytes": 49248
+      },
+      "16": {
+        "native": 3,
+        "extra": 17,
+        "defer": 90,
+        "verified_bytes": 46080
+      }
+    },
+    "route": {
+      "8": {
+        "native": 34,
+        "extra": 106,
+        "defer": 304,
+        "verified_bytes": 80640
+      },
+      "12": {
+        "native": 4,
+        "extra": 35,
+        "defer": 109,
+        "verified_bytes": 50544
+      },
+      "16": {
+        "native": 3,
+        "extra": 17,
+        "defer": 90,
+        "verified_bytes": 46080
+      }
+    }
+  }
+}

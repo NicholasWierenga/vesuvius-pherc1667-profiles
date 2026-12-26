@@ -1,0 +1,1358 @@
+{
+  "pin": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "shared_vcps": {
+    "objects_or_ranges": 30,
+    "metadata": 6,
+    "ranges": 24,
+    "missing": 0,
+    "requested_range_bytes": 2533800,
+    "bytes": 2534622
+  },
+  "workers": 1,
+  "rows": [
+    {
+      "mode": "default",
+      "seconds": 7.6544,
+      "ct": {
+        "requests": 1507,
+        "sparse": 288,
+        "payload_bytes": 275019030,
+        "logical_reads": 1791
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49131,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49123,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4221,
+              "slots": 69174,
+              "changed_bytes": 8920,
+              "changed_valid": 9270,
+              "changed_profiles": 1030,
+              "source_changes": 47259,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4215,
+              "slots": 69174,
+              "changed_bytes": 8930,
+              "changed_valid": 9273,
+              "changed_profiles": 1034,
+              "source_changes": 47264,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "wide",
+      "seconds": 7.2884,
+      "ct": {
+        "requests": 1542,
+        "sparse": 288,
+        "payload_bytes": 285340950,
+        "logical_reads": 1826
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49131,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49123,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5235,
+              "slots": 69174,
+              "changed_bytes": 502,
+              "changed_valid": 540,
+              "changed_profiles": 60,
+              "source_changes": 47457,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5231,
+              "slots": 69174,
+              "changed_bytes": 491,
+              "changed_valid": 519,
+              "changed_profiles": 60,
+              "source_changes": 47452,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "five",
+      "seconds": 7.2822,
+      "ct": {
+        "requests": 1541,
+        "sparse": 288,
+        "payload_bytes": 285046038,
+        "logical_reads": 1825
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49131,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49123,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5169,
+              "slots": 69174,
+              "changed_bytes": 753,
+              "changed_valid": 792,
+              "changed_profiles": 88,
+              "source_changes": 47286,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5165,
+              "slots": 69174,
+              "changed_bytes": 762,
+              "changed_valid": 787,
+              "changed_profiles": 88,
+              "source_changes": 47285,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "adaptive",
+      "seconds": 6.9988,
+      "ct": {
+        "requests": 1542,
+        "sparse": 288,
+        "payload_bytes": 285340950,
+        "logical_reads": 1826
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49131,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49123,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5235,
+              "slots": 69174,
+              "changed_bytes": 502,
+              "changed_valid": 540,
+              "changed_profiles": 60,
+              "source_changes": 47457,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5231,
+              "slots": 69174,
+              "changed_bytes": 491,
+              "changed_valid": 519,
+              "changed_profiles": 60,
+              "source_changes": 47452,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "first",
+      "seconds": 9.4361,
+      "ct": {
+        "requests": 2520,
+        "sparse": 399,
+        "payload_bytes": 388986134,
+        "logical_reads": 2804
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 19026
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 19026
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 41724
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 41724
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 52272
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 52272
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 6,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 48717,
+              "untested_joint": 48717
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 48712,
+              "untested_joint": 48712
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 139,
+          "arms": {
+            "axial": {
+              "complete": 5251,
+              "slots": 69174,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 36927,
+              "untested_joint": 36927
+            },
+            "normal": {
+              "complete": 5249,
+              "slots": 69174,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 36937,
+              "untested_joint": 36937
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 79659
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 79659
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "route",
+      "seconds": 19.4278,
+      "ct": {
+        "requests": 4834,
+        "sparse": 398,
+        "payload_bytes": 622228523,
+        "logical_reads": 5427
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49131,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 49123,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 262,
+          "arms": {
+            "axial": {
+              "complete": 5251,
+              "slots": 69174,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 37989,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5249,
+              "slots": 69174,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 37991,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 285,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "full",
+      "seconds": 35.0483,
+      "ct": {
+        "requests": 6996,
+        "sparse": 399,
+        "payload_bytes": 763720982,
+        "logical_reads": 10152
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 52,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 91,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 113,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 134,
+          "arms": {
+            "axial": {
+              "complete": 5978,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5962,
+              "slots": 54486,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 262,
+          "arms": {
+            "axial": {
+              "complete": 5251,
+              "slots": 69174,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5249,
+              "slots": 69174,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 285,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 0,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "window",
+      "seconds": 3.6791,
+      "ct": {
+        "requests": 815,
+        "sparse": 0,
+        "payload_bytes": 238007104,
+        "logical_reads": 945
+      },
+      "segments": [
+        {
+          "segment": "20231210132040",
+          "scan": "791",
+          "groups": 52,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 2114,
+              "slots": 19026,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 19026,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304141531",
+          "scan": "791",
+          "groups": 91,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 4636,
+              "slots": 41724,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 41724,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304144031",
+          "scan": "791",
+          "groups": 113,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 5808,
+              "slots": 52272,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 52272,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20240304161941",
+          "scan": "791",
+          "groups": 134,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 6054,
+              "slots": 54486,
+              "changed_bytes": 665,
+              "changed_valid": 684,
+              "changed_profiles": 76,
+              "source_changes": 54486,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 6054,
+              "slots": 54486,
+              "changed_bytes": 671,
+              "changed_valid": 689,
+              "changed_profiles": 92,
+              "source_changes": 54486,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231122192640",
+          "scan": "324",
+          "groups": 262,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 7686,
+              "slots": 69174,
+              "changed_bytes": 21766,
+              "changed_valid": 21915,
+              "changed_profiles": 2435,
+              "source_changes": 69174,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 7686,
+              "slots": 69174,
+              "changed_bytes": 21758,
+              "changed_valid": 21910,
+              "changed_profiles": 2437,
+              "source_changes": 69174,
+              "untested_joint": 0
+            }
+          }
+        },
+        {
+          "segment": "20231111135340",
+          "scan": "324",
+          "groups": 285,
+          "native_checks": 0,
+          "arms": {
+            "axial": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            },
+            "normal": {
+              "complete": 8851,
+              "slots": 79659,
+              "changed_bytes": 0,
+              "changed_valid": 0,
+              "changed_profiles": 0,
+              "source_changes": 79659,
+              "untested_joint": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

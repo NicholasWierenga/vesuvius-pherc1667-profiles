@@ -1,0 +1,2185 @@
+{
+  "segment": "20231122192640",
+  "overlay": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "villa": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "rows": [
+    {
+      "z": 2710,
+      "control": false,
+      "canvas": [
+        10,
+        35917
+      ],
+      "geometry": 251384,
+      "outside_crop": 17370,
+      "uncached": 66,
+      "common": 233948,
+      "angles": {
+        "max_rotation_deg": 9.950002670288086,
+        "changed": 249557,
+        "previously_passing_now_failed": 0
+      },
+      "regions": {
+        "all": {
+          "common": 233948,
+          "modes": {
+            "bicubic": {
+              "eligible": 83536,
+              "methods": {
+                "default": {
+                  "rays": 62299,
+                  "rectangle": {
+                    "area": 1032,
+                    "height": 2,
+                    "width": 516
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 137706,
+                  "window128": 66,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 12832,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 75131,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 169444,
+                  "window128": 76,
+                  "changed_display": 0,
+                  "gained_vs_default": 12832,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 75207,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 169689,
+                  "window128": 76,
+                  "changed_display": 0,
+                  "gained_vs_default": 12908,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 159,
+                  "lost_vs_wide": 83,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 75207,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 169689,
+                  "window128": 76,
+                  "changed_display": 0,
+                  "gained_vs_default": 12908,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 159,
+                  "lost_vs_wide": 83,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 83536,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 233948,
+                  "window128": 76,
+                  "changed_display": 0,
+                  "gained_vs_default": 21237,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 8405,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 149913,
+              "methods": {
+                "default": {
+                  "rays": 108929,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 11,
+                  "supported_before_orientation": 137709,
+                  "window128": 142,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 22515,
+                  "gained_vs_bicubic": 49323,
+                  "lost_vs_bicubic": 2693
+                },
+                "wide": {
+                  "rays": 131444,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 13,
+                  "supported_before_orientation": 169446,
+                  "window128": 176,
+                  "changed_display": 0,
+                  "gained_vs_default": 22515,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 59677,
+                  "lost_vs_bicubic": 3364
+                },
+                "guard": {
+                  "rays": 131472,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 13,
+                  "supported_before_orientation": 169681,
+                  "window128": 176,
+                  "changed_display": 0,
+                  "gained_vs_default": 22543,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 225,
+                  "lost_vs_wide": 197,
+                  "gained_vs_bicubic": 59655,
+                  "lost_vs_bicubic": 3390
+                },
+                "union": {
+                  "rays": 131472,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 13,
+                  "supported_before_orientation": 169681,
+                  "window128": 176,
+                  "changed_display": 0,
+                  "gained_vs_default": 22543,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 225,
+                  "lost_vs_wide": 197,
+                  "gained_vs_bicubic": 59655,
+                  "lost_vs_bicubic": 3390
+                },
+                "window": {
+                  "rays": 149913,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 13,
+                  "supported_before_orientation": 233948,
+                  "window128": 176,
+                  "changed_display": 0,
+                  "gained_vs_default": 40984,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 18469,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 72191,
+                  "lost_vs_bicubic": 5814
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 173831,
+              "methods": {
+                "default": {
+                  "rays": 122565,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 20,
+                  "supported_before_orientation": 137701,
+                  "window128": 325,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 24955,
+                  "gained_vs_bicubic": 60267,
+                  "lost_vs_bicubic": 1
+                },
+                "wide": {
+                  "rays": 147520,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 169442,
+                  "window128": 400,
+                  "changed_display": 0,
+                  "gained_vs_default": 24955,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 72390,
+                  "lost_vs_bicubic": 1
+                },
+                "guard": {
+                  "rays": 147669,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 169685,
+                  "window128": 400,
+                  "changed_display": 0,
+                  "gained_vs_default": 25104,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 401,
+                  "lost_vs_wide": 252,
+                  "gained_vs_bicubic": 72464,
+                  "lost_vs_bicubic": 2
+                },
+                "union": {
+                  "rays": 147669,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 169685,
+                  "window128": 400,
+                  "changed_display": 0,
+                  "gained_vs_default": 25104,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 401,
+                  "lost_vs_wide": 252,
+                  "gained_vs_bicubic": 72464,
+                  "lost_vs_bicubic": 2
+                },
+                "window": {
+                  "rays": 173831,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 233948,
+                  "window128": 403,
+                  "changed_display": 0,
+                  "gained_vs_default": 51266,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 26311,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 90295,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            }
+          }
+        },
+        "far": {
+          "common": 197191,
+          "modes": {
+            "bicubic": {
+              "eligible": 67880,
+              "methods": {
+                "default": {
+                  "rays": 51530,
+                  "rectangle": {
+                    "area": 1032,
+                    "height": 2,
+                    "width": 516
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 115164,
+                  "window128": 50,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 8661,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 60191,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 136162,
+                  "window128": 58,
+                  "changed_display": 0,
+                  "gained_vs_default": 8661,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 60123,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 135857,
+                  "window128": 58,
+                  "changed_display": 0,
+                  "gained_vs_default": 8593,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 15,
+                  "lost_vs_wide": 83,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 60123,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 135857,
+                  "window128": 58,
+                  "changed_display": 0,
+                  "gained_vs_default": 8593,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 15,
+                  "lost_vs_wide": 83,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 67880,
+                  "rectangle": {
+                    "area": 1164,
+                    "height": 1,
+                    "width": 1164
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 197191,
+                  "window128": 58,
+                  "changed_display": 0,
+                  "gained_vs_default": 16350,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 7689,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 122595,
+              "methods": {
+                "default": {
+                  "rays": 90808,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 9,
+                  "supported_before_orientation": 115167,
+                  "window128": 117,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 14627,
+                  "gained_vs_bicubic": 41447,
+                  "lost_vs_bicubic": 2169
+                },
+                "wide": {
+                  "rays": 105435,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 11,
+                  "supported_before_orientation": 136166,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 14627,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 47803,
+                  "lost_vs_bicubic": 2559
+                },
+                "guard": {
+                  "rays": 105286,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 11,
+                  "supported_before_orientation": 135862,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 14478,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 48,
+                  "lost_vs_wide": 197,
+                  "gained_vs_bicubic": 47701,
+                  "lost_vs_bicubic": 2538
+                },
+                "union": {
+                  "rays": 105286,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 11,
+                  "supported_before_orientation": 135862,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 14478,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 48,
+                  "lost_vs_wide": 197,
+                  "gained_vs_bicubic": 47701,
+                  "lost_vs_bicubic": 2538
+                },
+                "window": {
+                  "rays": 122595,
+                  "rectangle": {
+                    "area": 2835,
+                    "height": 5,
+                    "width": 567
+                  },
+                  "full_blocks_4x128": 11,
+                  "supported_before_orientation": 197191,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 31787,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 17160,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 59563,
+                  "lost_vs_bicubic": 4848
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 142883,
+              "methods": {
+                "default": {
+                  "rays": 102401,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 17,
+                  "supported_before_orientation": 115162,
+                  "window128": 272,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 15976,
+                  "gained_vs_bicubic": 50872,
+                  "lost_vs_bicubic": 1
+                },
+                "wide": {
+                  "rays": 118377,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 19,
+                  "supported_before_orientation": 136159,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 15976,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 58187,
+                  "lost_vs_bicubic": 1
+                },
+                "guard": {
+                  "rays": 118197,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 19,
+                  "supported_before_orientation": 135856,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 15796,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 72,
+                  "lost_vs_wide": 252,
+                  "gained_vs_bicubic": 58074,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 118197,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 19,
+                  "supported_before_orientation": 135856,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 15796,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 72,
+                  "lost_vs_wide": 252,
+                  "gained_vs_bicubic": 58074,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 142883,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 7,
+                    "width": 645
+                  },
+                  "full_blocks_4x128": 19,
+                  "supported_before_orientation": 197191,
+                  "window128": 322,
+                  "changed_display": 0,
+                  "gained_vs_default": 40482,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 24506,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 75003,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "z": 2800,
+      "control": false,
+      "canvas": [
+        17,
+        36444
+      ],
+      "geometry": 400829,
+      "outside_crop": 77503,
+      "uncached": 81,
+      "common": 323245,
+      "angles": {
+        "max_rotation_deg": 9.950003623962402,
+        "changed": 371698,
+        "previously_passing_now_failed": 0
+      },
+      "regions": {
+        "all": {
+          "common": 323245,
+          "modes": {
+            "bicubic": {
+              "eligible": 155543,
+              "methods": {
+                "default": {
+                  "rays": 102688,
+                  "rectangle": {
+                    "area": 2088,
+                    "height": 2,
+                    "width": 1044
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 204657,
+                  "window128": 105,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 23433,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 126121,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 251291,
+                  "window128": 127,
+                  "changed_display": 0,
+                  "gained_vs_default": 23433,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 126557,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 251816,
+                  "window128": 127,
+                  "changed_display": 0,
+                  "gained_vs_default": 23869,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 992,
+                  "lost_vs_wide": 556,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 126557,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 251816,
+                  "window128": 127,
+                  "changed_display": 0,
+                  "gained_vs_default": 23869,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 992,
+                  "lost_vs_wide": 556,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 155490,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 323192,
+                  "window128": 138,
+                  "changed_display": 0,
+                  "gained_vs_default": 52802,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 29369,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 234027,
+              "methods": {
+                "default": {
+                  "rays": 155929,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 22,
+                  "supported_before_orientation": 204653,
+                  "window128": 206,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 33855,
+                  "gained_vs_bicubic": 57814,
+                  "lost_vs_bicubic": 4573
+                },
+                "wide": {
+                  "rays": 189784,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 251293,
+                  "window128": 242,
+                  "changed_display": 0,
+                  "gained_vs_default": 33855,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 69572,
+                  "lost_vs_bicubic": 5909
+                },
+                "guard": {
+                  "rays": 190402,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 251811,
+                  "window128": 242,
+                  "changed_display": 0,
+                  "gained_vs_default": 34473,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 1272,
+                  "lost_vs_wide": 654,
+                  "gained_vs_bicubic": 69748,
+                  "lost_vs_bicubic": 5903
+                },
+                "union": {
+                  "rays": 190402,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 251811,
+                  "window128": 242,
+                  "changed_display": 0,
+                  "gained_vs_default": 34473,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 1272,
+                  "lost_vs_wide": 654,
+                  "gained_vs_bicubic": 69748,
+                  "lost_vs_bicubic": 5903
+                },
+                "window": {
+                  "rays": 233974,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 323192,
+                  "window128": 271,
+                  "changed_display": 0,
+                  "gained_vs_default": 78045,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 44190,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 85797,
+                  "lost_vs_bicubic": 7313
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 266034,
+              "methods": {
+                "default": {
+                  "rays": 178121,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 38,
+                  "supported_before_orientation": 204645,
+                  "window128": 370,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 38565,
+                  "gained_vs_bicubic": 75442,
+                  "lost_vs_bicubic": 9
+                },
+                "wide": {
+                  "rays": 216686,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 47,
+                  "supported_before_orientation": 251287,
+                  "window128": 454,
+                  "changed_display": 0,
+                  "gained_vs_default": 38565,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 90570,
+                  "lost_vs_bicubic": 5
+                },
+                "guard": {
+                  "rays": 217257,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 47,
+                  "supported_before_orientation": 251814,
+                  "window128": 454,
+                  "changed_display": 0,
+                  "gained_vs_default": 39136,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 1293,
+                  "lost_vs_wide": 722,
+                  "gained_vs_bicubic": 90704,
+                  "lost_vs_bicubic": 4
+                },
+                "union": {
+                  "rays": 217257,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 47,
+                  "supported_before_orientation": 251814,
+                  "window128": 454,
+                  "changed_display": 0,
+                  "gained_vs_default": 39136,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 1293,
+                  "lost_vs_wide": 722,
+                  "gained_vs_bicubic": 90704,
+                  "lost_vs_bicubic": 4
+                },
+                "window": {
+                  "rays": 265980,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 51,
+                  "supported_before_orientation": 323191,
+                  "window128": 508,
+                  "changed_display": 0,
+                  "gained_vs_default": 87859,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 49294,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 110492,
+                  "lost_vs_bicubic": 2
+                }
+              }
+            }
+          }
+        },
+        "far": {
+          "common": 276079,
+          "modes": {
+            "bicubic": {
+              "eligible": 132600,
+              "methods": {
+                "default": {
+                  "rays": 87693,
+                  "rectangle": {
+                    "area": 2088,
+                    "height": 2,
+                    "width": 1044
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 177647,
+                  "window128": 100,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 18260,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 105953,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 211258,
+                  "window128": 120,
+                  "changed_display": 0,
+                  "gained_vs_default": 18260,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 105420,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 210395,
+                  "window128": 120,
+                  "changed_display": 0,
+                  "gained_vs_default": 17727,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 23,
+                  "lost_vs_wide": 556,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 105420,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 210395,
+                  "window128": 120,
+                  "changed_display": 0,
+                  "gained_vs_default": 17727,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 23,
+                  "lost_vs_wide": 556,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 132600,
+                  "rectangle": {
+                    "area": 2148,
+                    "height": 2,
+                    "width": 1074
+                  },
+                  "full_blocks_4x128": 1,
+                  "supported_before_orientation": 276079,
+                  "window128": 131,
+                  "changed_display": 0,
+                  "gained_vs_default": 44907,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 26647,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 197842,
+              "methods": {
+                "default": {
+                  "rays": 133184,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 20,
+                  "supported_before_orientation": 177643,
+                  "window128": 165,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 24918,
+                  "gained_vs_bicubic": 49691,
+                  "lost_vs_bicubic": 4200
+                },
+                "wide": {
+                  "rays": 158102,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 211260,
+                  "window128": 196,
+                  "changed_display": 0,
+                  "gained_vs_default": 24918,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 57191,
+                  "lost_vs_bicubic": 5042
+                },
+                "guard": {
+                  "rays": 157471,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 210395,
+                  "window128": 196,
+                  "changed_display": 0,
+                  "gained_vs_default": 24287,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 23,
+                  "lost_vs_wide": 654,
+                  "gained_vs_bicubic": 57077,
+                  "lost_vs_bicubic": 5026
+                },
+                "union": {
+                  "rays": 157471,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 210395,
+                  "window128": 196,
+                  "changed_display": 0,
+                  "gained_vs_default": 24287,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 23,
+                  "lost_vs_wide": 654,
+                  "gained_vs_bicubic": 57077,
+                  "lost_vs_bicubic": 5026
+                },
+                "window": {
+                  "rays": 197842,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 276079,
+                  "window128": 221,
+                  "changed_display": 0,
+                  "gained_vs_default": 64658,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 39740,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 71520,
+                  "lost_vs_bicubic": 6278
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 225626,
+              "methods": {
+                "default": {
+                  "rays": 153591,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 32,
+                  "supported_before_orientation": 177639,
+                  "window128": 316,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 27870,
+                  "gained_vs_bicubic": 65904,
+                  "lost_vs_bicubic": 6
+                },
+                "wide": {
+                  "rays": 181461,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 38,
+                  "supported_before_orientation": 211255,
+                  "window128": 377,
+                  "changed_display": 0,
+                  "gained_vs_default": 27870,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 75511,
+                  "lost_vs_bicubic": 3
+                },
+                "guard": {
+                  "rays": 180762,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 38,
+                  "supported_before_orientation": 210394,
+                  "window128": 377,
+                  "changed_display": 0,
+                  "gained_vs_default": 27171,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 23,
+                  "lost_vs_wide": 722,
+                  "gained_vs_bicubic": 75344,
+                  "lost_vs_bicubic": 2
+                },
+                "union": {
+                  "rays": 180762,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 38,
+                  "supported_before_orientation": 210394,
+                  "window128": 377,
+                  "changed_display": 0,
+                  "gained_vs_default": 27171,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 23,
+                  "lost_vs_wide": 722,
+                  "gained_vs_bicubic": 75344,
+                  "lost_vs_bicubic": 2
+                },
+                "window": {
+                  "rays": 225626,
+                  "rectangle": {
+                    "area": 5472,
+                    "height": 8,
+                    "width": 684
+                  },
+                  "full_blocks_4x128": 42,
+                  "supported_before_orientation": 276079,
+                  "window128": 426,
+                  "changed_display": 0,
+                  "gained_vs_default": 72035,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 44165,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 93026,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "z": 2755,
+      "control": false,
+      "canvas": [
+        15,
+        35698
+      ],
+      "geometry": 356940,
+      "outside_crop": 60809,
+      "uncached": 43,
+      "common": 296088,
+      "angles": {
+        "max_rotation_deg": 9.950002670288086,
+        "changed": 338292,
+        "previously_passing_now_failed": 0
+      },
+      "regions": {
+        "all": {
+          "common": 296088,
+          "modes": {
+            "bicubic": {
+              "eligible": 118609,
+              "methods": {
+                "default": {
+                  "rays": 79120,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 191373,
+                  "window128": 70,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 18444,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 97564,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 234242,
+                  "window128": 80,
+                  "changed_display": 0,
+                  "gained_vs_default": 18444,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 97677,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 234979,
+                  "window128": 80,
+                  "changed_display": 0,
+                  "gained_vs_default": 18557,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 353,
+                  "lost_vs_wide": 240,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 97677,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 234979,
+                  "window128": 80,
+                  "changed_display": 0,
+                  "gained_vs_default": 18557,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 353,
+                  "lost_vs_wide": 240,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 118609,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 296088,
+                  "window128": 85,
+                  "changed_display": 0,
+                  "gained_vs_default": 39489,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 21045,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 190843,
+              "methods": {
+                "default": {
+                  "rays": 129603,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 21,
+                  "supported_before_orientation": 191374,
+                  "window128": 141,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 29279,
+                  "gained_vs_bicubic": 56846,
+                  "lost_vs_bicubic": 6363
+                },
+                "wide": {
+                  "rays": 158882,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 26,
+                  "supported_before_orientation": 234242,
+                  "window128": 172,
+                  "changed_display": 0,
+                  "gained_vs_default": 29279,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 68741,
+                  "lost_vs_bicubic": 7423
+                },
+                "guard": {
+                  "rays": 159339,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 26,
+                  "supported_before_orientation": 234973,
+                  "window128": 172,
+                  "changed_display": 0,
+                  "gained_vs_default": 29736,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 760,
+                  "lost_vs_wide": 303,
+                  "gained_vs_bicubic": 69093,
+                  "lost_vs_bicubic": 7431
+                },
+                "union": {
+                  "rays": 159339,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 26,
+                  "supported_before_orientation": 234973,
+                  "window128": 172,
+                  "changed_display": 0,
+                  "gained_vs_default": 29736,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 760,
+                  "lost_vs_wide": 303,
+                  "gained_vs_bicubic": 69093,
+                  "lost_vs_bicubic": 7431
+                },
+                "window": {
+                  "rays": 190843,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 26,
+                  "supported_before_orientation": 296088,
+                  "window128": 184,
+                  "changed_display": 0,
+                  "gained_vs_default": 61240,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 31961,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 81067,
+                  "lost_vs_bicubic": 8833
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 222470,
+              "methods": {
+                "default": {
+                  "rays": 152400,
+                  "rectangle": {
+                    "area": 5271,
+                    "height": 3,
+                    "width": 1757
+                  },
+                  "full_blocks_4x128": 20,
+                  "supported_before_orientation": 191374,
+                  "window128": 301,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 32814,
+                  "gained_vs_bicubic": 73282,
+                  "lost_vs_bicubic": 2
+                },
+                "wide": {
+                  "rays": 185214,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 234236,
+                  "window128": 365,
+                  "changed_display": 0,
+                  "gained_vs_default": 32814,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 87653,
+                  "lost_vs_bicubic": 3
+                },
+                "guard": {
+                  "rays": 185713,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 234975,
+                  "window128": 365,
+                  "changed_display": 0,
+                  "gained_vs_default": 33313,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 849,
+                  "lost_vs_wide": 350,
+                  "gained_vs_bicubic": 88038,
+                  "lost_vs_bicubic": 2
+                },
+                "union": {
+                  "rays": 185713,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 25,
+                  "supported_before_orientation": 234975,
+                  "window128": 365,
+                  "changed_display": 0,
+                  "gained_vs_default": 33313,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 849,
+                  "lost_vs_wide": 350,
+                  "gained_vs_bicubic": 88038,
+                  "lost_vs_bicubic": 2
+                },
+                "window": {
+                  "rays": 222470,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 27,
+                  "supported_before_orientation": 296088,
+                  "window128": 388,
+                  "changed_display": 0,
+                  "gained_vs_default": 70070,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 37256,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 103861,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            }
+          }
+        },
+        "far": {
+          "common": 248279,
+          "modes": {
+            "bicubic": {
+              "eligible": 97224,
+              "methods": {
+                "default": {
+                  "rays": 64025,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 161494,
+                  "window128": 55,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 13423,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 77448,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 191417,
+                  "window128": 63,
+                  "changed_display": 0,
+                  "gained_vs_default": 13423,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 77306,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 191078,
+                  "window128": 63,
+                  "changed_display": 0,
+                  "gained_vs_default": 13281,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 98,
+                  "lost_vs_wide": 240,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 77306,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 191078,
+                  "window128": 63,
+                  "changed_display": 0,
+                  "gained_vs_default": 13281,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 98,
+                  "lost_vs_wide": 240,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 97224,
+                  "rectangle": {
+                    "area": 1984,
+                    "height": 2,
+                    "width": 992
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 248279,
+                  "window128": 68,
+                  "changed_display": 0,
+                  "gained_vs_default": 33199,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 19776,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 156367,
+              "methods": {
+                "default": {
+                  "rays": 106862,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 18,
+                  "supported_before_orientation": 161498,
+                  "window128": 113,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 19773,
+                  "gained_vs_bicubic": 48366,
+                  "lost_vs_bicubic": 5529
+                },
+                "wide": {
+                  "rays": 126635,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 191418,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 19773,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 55511,
+                  "lost_vs_bicubic": 6324
+                },
+                "guard": {
+                  "rays": 126517,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 191074,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 19655,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 185,
+                  "lost_vs_wide": 303,
+                  "gained_vs_bicubic": 55517,
+                  "lost_vs_bicubic": 6306
+                },
+                "union": {
+                  "rays": 126517,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 191074,
+                  "window128": 140,
+                  "changed_display": 0,
+                  "gained_vs_default": 19655,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 185,
+                  "lost_vs_wide": 303,
+                  "gained_vs_bicubic": 55517,
+                  "lost_vs_bicubic": 6306
+                },
+                "window": {
+                  "rays": 156367,
+                  "rectangle": {
+                    "area": 4515,
+                    "height": 5,
+                    "width": 903
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 248279,
+                  "window128": 152,
+                  "changed_display": 0,
+                  "gained_vs_default": 49505,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 29732,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 66756,
+                  "lost_vs_bicubic": 7613
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 183192,
+              "methods": {
+                "default": {
+                  "rays": 126396,
+                  "rectangle": {
+                    "area": 5271,
+                    "height": 3,
+                    "width": 1757
+                  },
+                  "full_blocks_4x128": 17,
+                  "supported_before_orientation": 161495,
+                  "window128": 231,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 22160,
+                  "gained_vs_bicubic": 62372,
+                  "lost_vs_bicubic": 1
+                },
+                "wide": {
+                  "rays": 148556,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 21,
+                  "supported_before_orientation": 191413,
+                  "window128": 281,
+                  "changed_display": 0,
+                  "gained_vs_default": 22160,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 71110,
+                  "lost_vs_bicubic": 2
+                },
+                "guard": {
+                  "rays": 148368,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 21,
+                  "supported_before_orientation": 191074,
+                  "window128": 281,
+                  "changed_display": 0,
+                  "gained_vs_default": 21972,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 162,
+                  "lost_vs_wide": 350,
+                  "gained_vs_bicubic": 71064,
+                  "lost_vs_bicubic": 2
+                },
+                "union": {
+                  "rays": 148368,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 21,
+                  "supported_before_orientation": 191074,
+                  "window128": 281,
+                  "changed_display": 0,
+                  "gained_vs_default": 21972,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 162,
+                  "lost_vs_wide": 350,
+                  "gained_vs_bicubic": 71064,
+                  "lost_vs_bicubic": 2
+                },
+                "window": {
+                  "rays": 183192,
+                  "rectangle": {
+                    "area": 6987,
+                    "height": 3,
+                    "width": 2329
+                  },
+                  "full_blocks_4x128": 23,
+                  "supported_before_orientation": 248279,
+                  "window128": 304,
+                  "changed_display": 0,
+                  "gained_vs_default": 56796,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 34636,
+                  "lost_vs_wide": 0,
+                  "gained_vs_bicubic": 85968,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "z": 3516,
+      "control": true,
+      "canvas": [
+        6,
+        37265
+      ],
+      "geometry": 149040,
+      "outside_crop": 1850,
+      "uncached": 14,
+      "common": 147176,
+      "angles": {
+        "max_rotation_deg": 9.950002670288086,
+        "changed": 142178,
+        "previously_passing_now_failed": 0
+      },
+      "regions": {
+        "all": {
+          "common": 147176,
+          "modes": {
+            "bicubic": {
+              "eligible": 97166,
+              "methods": {
+                "default": {
+                  "rays": 90287,
+                  "rectangle": {
+                    "area": 2918,
+                    "height": 1,
+                    "width": 2918
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 136122,
+                  "window128": 158,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 6879,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "wide": {
+                  "rays": 97166,
+                  "rectangle": {
+                    "area": 2918,
+                    "height": 1,
+                    "width": 2918
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 147176,
+                  "window128": 175,
+                  "changed_display": 0,
+                  "gained_vs_default": 6879,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 97166,
+                  "rectangle": {
+                    "area": 2918,
+                    "height": 1,
+                    "width": 2918
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 147176,
+                  "window128": 175,
+                  "changed_display": 0,
+                  "gained_vs_default": 6879,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 97166,
+                  "rectangle": {
+                    "area": 2918,
+                    "height": 1,
+                    "width": 2918
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 147176,
+                  "window128": 175,
+                  "changed_display": 0,
+                  "gained_vs_default": 6879,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 97166,
+                  "rectangle": {
+                    "area": 2918,
+                    "height": 1,
+                    "width": 2918
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 147176,
+                  "window128": 175,
+                  "changed_display": 0,
+                  "gained_vs_default": 6879,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                },
+                "target": {
+                  "rays": 97166,
+                  "rectangle": {
+                    "area": 2918,
+                    "height": 1,
+                    "width": 2918
+                  },
+                  "full_blocks_4x128": 0,
+                  "supported_before_orientation": 147176,
+                  "window128": 175,
+                  "changed_display": 0,
+                  "gained_vs_default": 6879,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 0,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            },
+            "linear": {
+              "eligible": 129318,
+              "methods": {
+                "default": {
+                  "rays": 119825,
+                  "rectangle": {
+                    "area": 2828,
+                    "height": 4,
+                    "width": 707
+                  },
+                  "full_blocks_4x128": 49,
+                  "supported_before_orientation": 136119,
+                  "window128": 287,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 9493,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 32100,
+                  "lost_vs_bicubic": 2562
+                },
+                "wide": {
+                  "rays": 129318,
+                  "rectangle": {
+                    "area": 2828,
+                    "height": 4,
+                    "width": 707
+                  },
+                  "full_blocks_4x128": 55,
+                  "supported_before_orientation": 147176,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 9493,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 34873,
+                  "lost_vs_bicubic": 2721
+                },
+                "guard": {
+                  "rays": 129318,
+                  "rectangle": {
+                    "area": 2828,
+                    "height": 4,
+                    "width": 707
+                  },
+                  "full_blocks_4x128": 55,
+                  "supported_before_orientation": 147176,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 9493,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 34873,
+                  "lost_vs_bicubic": 2721
+                },
+                "union": {
+                  "rays": 129318,
+                  "rectangle": {
+                    "area": 2828,
+                    "height": 4,
+                    "width": 707
+                  },
+                  "full_blocks_4x128": 55,
+                  "supported_before_orientation": 147176,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 9493,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 34873,
+                  "lost_vs_bicubic": 2721
+                },
+                "window": {
+                  "rays": 129318,
+                  "rectangle": {
+                    "area": 2828,
+                    "height": 4,
+                    "width": 707
+                  },
+                  "full_blocks_4x128": 55,
+                  "supported_before_orientation": 147176,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 9493,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 34873,
+                  "lost_vs_bicubic": 2721
+                },
+                "target": {
+                  "rays": 129318,
+                  "rectangle": {
+                    "area": 2828,
+                    "height": 4,
+                    "width": 707
+                  },
+                  "full_blocks_4x128": 55,
+                  "supported_before_orientation": 147176,
+                  "window128": 319,
+                  "changed_display": 0,
+                  "gained_vs_default": 9493,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 34873,
+                  "lost_vs_bicubic": 2721
+                }
+              }
+            },
+            "rayguard": {
+              "eligible": 138055,
+              "methods": {
+                "default": {
+                  "rays": 127998,
+                  "rectangle": {
+                    "area": 4044,
+                    "height": 4,
+                    "width": 1011
+                  },
+                  "full_blocks_4x128": 86,
+                  "supported_before_orientation": 136117,
+                  "window128": 529,
+                  "changed_display": 0,
+                  "gained_vs_default": 0,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 10057,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 37714,
+                  "lost_vs_bicubic": 3
+                },
+                "wide": {
+                  "rays": 138055,
+                  "rectangle": {
+                    "area": 4044,
+                    "height": 4,
+                    "width": 1011
+                  },
+                  "full_blocks_4x128": 95,
+                  "supported_before_orientation": 147176,
+                  "window128": 575,
+                  "changed_display": 0,
+                  "gained_vs_default": 10057,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 40889,
+                  "lost_vs_bicubic": 0
+                },
+                "guard": {
+                  "rays": 138055,
+                  "rectangle": {
+                    "area": 4044,
+                    "height": 4,
+                    "width": 1011
+                  },
+                  "full_blocks_4x128": 95,
+                  "supported_before_orientation": 147176,
+                  "window128": 575,
+                  "changed_display": 0,
+                  "gained_vs_default": 10057,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 40889,
+                  "lost_vs_bicubic": 0
+                },
+                "union": {
+                  "rays": 138055,
+                  "rectangle": {
+                    "area": 4044,
+                    "height": 4,
+                    "width": 1011
+                  },
+                  "full_blocks_4x128": 95,
+                  "supported_before_orientation": 147176,
+                  "window128": 575,
+                  "changed_display": 0,
+                  "gained_vs_default": 10057,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 40889,
+                  "lost_vs_bicubic": 0
+                },
+                "window": {
+                  "rays": 138055,
+                  "rectangle": {
+                    "area": 4044,
+                    "height": 4,
+                    "width": 1011
+                  },
+                  "full_blocks_4x128": 95,
+                  "supported_before_orientation": 147176,
+                  "window128": 575,
+                  "changed_display": 0,
+                  "gained_vs_default": 10057,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 40889,
+                  "lost_vs_bicubic": 0
+                },
+                "target": {
+                  "rays": 138055,
+                  "rectangle": {
+                    "area": 4044,
+                    "height": 4,
+                    "width": 1011
+                  },
+                  "full_blocks_4x128": 95,
+                  "supported_before_orientation": 147176,
+                  "window128": 575,
+                  "changed_display": 0,
+                  "gained_vs_default": 10057,
+                  "lost_vs_default": 0,
+                  "gained_vs_wide": 0,
+                  "lost_vs_wide": 0,
+                  "false_support": 0,
+                  "gained_vs_bicubic": 40889,
+                  "lost_vs_bicubic": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
