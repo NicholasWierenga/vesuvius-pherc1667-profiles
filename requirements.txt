@@ -1,0 +1,10 @@
+# Reproduction environment, CPython 3.12. The two crop commands only need the first three.
+numpy==2.5.5
+requests==2.34.2
+urllib3==2.8.1
+zarr==3.5.0
+pytest==9.2.0
+matplotlib==3.11.2
+# Ordered trace tools and the pinned external comparison
+scipy==1.18.1
+tifffile==2026.12.12

@@ -1,0 +1,2862 @@
+{
+  "commit": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "duplicate_centers": 49,
+  "rows": [
+    {
+      "segment": "20231210132040",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "results": {
+        "axial_all": {
+          "sites": 2114,
+          "valid_geometry": 2114,
+          "distinct_voxel_profiles": 2114,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 1089
+            },
+            "original": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2114,
+              "nonzero": 19026,
+              "full_correct": 0,
+              "wrong_slots": 19020,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 868
+            },
+            "window": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2102,
+              "nonzero": 18953,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 654,
+          "valid_geometry": 654,
+          "distinct_voxel_profiles": 654,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 310
+            },
+            "original": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 654,
+              "nonzero": 5886,
+              "full_correct": 0,
+              "wrong_slots": 5884,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 285
+            },
+            "window": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 654,
+              "nine_distinct": 654,
+              "centers": 647,
+              "nonzero": 5852,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 2114,
+          "valid_geometry": 2114,
+          "distinct_voxel_profiles": 1298,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 1089
+            },
+            "original": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2114,
+              "nonzero": 19026,
+              "full_correct": 0,
+              "wrong_slots": 19019,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 868
+            },
+            "window": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 2114,
+              "nine_distinct": 1298,
+              "centers": 2102,
+              "nonzero": 18905,
+              "full_correct": 2114,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 654,
+          "valid_geometry": 654,
+          "distinct_voxel_profiles": 404,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 310
+            },
+            "original": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 654,
+              "nonzero": 5886,
+              "full_correct": 0,
+              "wrong_slots": 5885,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 285
+            },
+            "window": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 654,
+              "nine_distinct": 404,
+              "centers": 647,
+              "nonzero": 5840,
+              "full_correct": 654,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20240304141531",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "results": {
+        "axial_all": {
+          "sites": 4636,
+          "valid_geometry": 4636,
+          "distinct_voxel_profiles": 4636,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 4046
+            },
+            "original": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4636,
+              "nonzero": 41724,
+              "full_correct": 0,
+              "wrong_slots": 41695,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 537
+            },
+            "window": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4626,
+              "nonzero": 41553,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 845,
+          "valid_geometry": 845,
+          "distinct_voxel_profiles": 845,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 769
+            },
+            "original": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 845,
+              "nonzero": 7605,
+              "full_correct": 0,
+              "wrong_slots": 7600,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 68
+            },
+            "window": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 845,
+              "nine_distinct": 845,
+              "centers": 844,
+              "nonzero": 7592,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 4636,
+          "valid_geometry": 4636,
+          "distinct_voxel_profiles": 2932,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 4046
+            },
+            "original": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4636,
+              "nonzero": 41724,
+              "full_correct": 0,
+              "wrong_slots": 41688,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 537
+            },
+            "window": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 4636,
+              "nine_distinct": 2932,
+              "centers": 4626,
+              "nonzero": 41364,
+              "full_correct": 4636,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 845,
+          "valid_geometry": 845,
+          "distinct_voxel_profiles": 518,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 769
+            },
+            "original": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 845,
+              "nonzero": 7605,
+              "full_correct": 0,
+              "wrong_slots": 7602,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 68
+            },
+            "window": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 845,
+              "nine_distinct": 518,
+              "centers": 844,
+              "nonzero": 7553,
+              "full_correct": 845,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20240304144031",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "results": {
+        "axial_all": {
+          "sites": 5808,
+          "valid_geometry": 5808,
+          "distinct_voxel_profiles": 5808,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 5291
+            },
+            "original": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5808,
+              "nonzero": 52272,
+              "full_correct": 1,
+              "wrong_slots": 52217,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 479
+            },
+            "window": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5802,
+              "nonzero": 52152,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 816,
+          "valid_geometry": 816,
+          "distinct_voxel_profiles": 816,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 747
+            },
+            "original": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7344,
+              "full_correct": 0,
+              "wrong_slots": 7329,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 60
+            },
+            "window": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 816,
+              "nine_distinct": 816,
+              "centers": 816,
+              "nonzero": 7337,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 5808,
+          "valid_geometry": 5808,
+          "distinct_voxel_profiles": 3556,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 5291
+            },
+            "original": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5808,
+              "nonzero": 52272,
+              "full_correct": 0,
+              "wrong_slots": 52227,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 479
+            },
+            "window": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 5808,
+              "nine_distinct": 3556,
+              "centers": 5802,
+              "nonzero": 51869,
+              "full_correct": 5808,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 816,
+          "valid_geometry": 816,
+          "distinct_voxel_profiles": 498,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 747
+            },
+            "original": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7344,
+              "full_correct": 0,
+              "wrong_slots": 7342,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 60
+            },
+            "window": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 816,
+              "nine_distinct": 498,
+              "centers": 816,
+              "nonzero": 7274,
+              "full_correct": 816,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20240304161941",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "results": {
+        "axial_all": {
+          "sites": 6054,
+          "valid_geometry": 6054,
+          "distinct_voxel_profiles": 6054,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 5068
+            },
+            "original": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6054,
+              "nonzero": 54486,
+              "full_correct": 0,
+              "wrong_slots": 54406,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 891
+            },
+            "window": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6040,
+              "nonzero": 54362,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6040,
+              "nonzero": 54362,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6040,
+              "nonzero": 54362,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 5901,
+              "nine_distinct": 5901,
+              "centers": 5887,
+              "nonzero": 52986,
+              "full_correct": 5901,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 118
+            },
+            "union": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6040,
+              "nonzero": 54362,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 6049,
+              "nine_distinct": 6049,
+              "centers": 6035,
+              "nonzero": 54317,
+              "full_correct": 6049,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 4
+            },
+            "wide_buffer": {
+              "complete": 6049,
+              "nine_distinct": 6049,
+              "centers": 6035,
+              "nonzero": 54317,
+              "full_correct": 6049,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 4
+            },
+            "target": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6040,
+              "nonzero": 54362,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 960,
+          "valid_geometry": 960,
+          "distinct_voxel_profiles": 960,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 794
+            },
+            "original": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 960,
+              "nonzero": 8640,
+              "full_correct": 0,
+              "wrong_slots": 8625,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 143
+            },
+            "window": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 960,
+              "nine_distinct": 960,
+              "centers": 958,
+              "nonzero": 8621,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 6054,
+          "valid_geometry": 6054,
+          "distinct_voxel_profiles": 3721,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 5068
+            },
+            "original": {
+              "complete": 6054,
+              "nine_distinct": 3721,
+              "centers": 6054,
+              "nonzero": 54486,
+              "full_correct": 0,
+              "wrong_slots": 54430,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 891
+            },
+            "window": {
+              "complete": 6054,
+              "nine_distinct": 3721,
+              "centers": 6040,
+              "nonzero": 54167,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 6054,
+              "nine_distinct": 3721,
+              "centers": 6040,
+              "nonzero": 54167,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 6054,
+              "nine_distinct": 3721,
+              "centers": 6040,
+              "nonzero": 54167,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 5873,
+              "nine_distinct": 3628,
+              "centers": 5887,
+              "nonzero": 52763,
+              "full_correct": 5873,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 118
+            },
+            "union": {
+              "complete": 6054,
+              "nine_distinct": 3721,
+              "centers": 6040,
+              "nonzero": 54167,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 6045,
+              "nine_distinct": 3717,
+              "centers": 6035,
+              "nonzero": 54113,
+              "full_correct": 6045,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 4
+            },
+            "wide_buffer": {
+              "complete": 6045,
+              "nine_distinct": 3717,
+              "centers": 6035,
+              "nonzero": 54113,
+              "full_correct": 6045,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 4
+            },
+            "target": {
+              "complete": 6054,
+              "nine_distinct": 3721,
+              "centers": 6040,
+              "nonzero": 54167,
+              "full_correct": 6054,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 960,
+          "valid_geometry": 960,
+          "distinct_voxel_profiles": 585,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 794
+            },
+            "original": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 960,
+              "nonzero": 8640,
+              "full_correct": 0,
+              "wrong_slots": 8633,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 143
+            },
+            "window": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 960,
+              "nine_distinct": 585,
+              "centers": 958,
+              "nonzero": 8589,
+              "full_correct": 960,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20231122192640",
+      "scan": "324",
+      "z": 3516,
+      "control": true,
+      "results": {
+        "axial_all": {
+          "sites": 7686,
+          "valid_geometry": 7686,
+          "distinct_voxel_profiles": 7686,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 2860
+            },
+            "original": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7685,
+              "nonzero": 69162,
+              "full_correct": 0,
+              "wrong_slots": 69097,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 3554
+            },
+            "window": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7282,
+              "nonzero": 65620,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 7117,
+              "nine_distinct": 7117,
+              "centers": 6754,
+              "nonzero": 60870,
+              "full_correct": 7117,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 177
+            },
+            "wide": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7282,
+              "nonzero": 65620,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7282,
+              "nonzero": 65620,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7282,
+              "nonzero": 65620,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 6979,
+              "nine_distinct": 6979,
+              "centers": 6616,
+              "nonzero": 59658,
+              "full_correct": 6979,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 208
+            },
+            "wide_buffer": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7282,
+              "nonzero": 65620,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7282,
+              "nonzero": 65620,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 502,
+          "valid_geometry": 502,
+          "distinct_voxel_profiles": 502,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 216
+            },
+            "original": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 502,
+              "nonzero": 4516,
+              "full_correct": 0,
+              "wrong_slots": 4508,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 197
+            },
+            "window": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 502,
+              "nine_distinct": 502,
+              "centers": 470,
+              "nonzero": 4198,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 7686,
+          "valid_geometry": 7686,
+          "distinct_voxel_profiles": 4678,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 2860
+            },
+            "original": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7685,
+              "nonzero": 69164,
+              "full_correct": 0,
+              "wrong_slots": 69100,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 3554
+            },
+            "window": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7282,
+              "nonzero": 65685,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 7107,
+              "nine_distinct": 4328,
+              "centers": 6754,
+              "nonzero": 60886,
+              "full_correct": 7107,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 177
+            },
+            "wide": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7282,
+              "nonzero": 65685,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7282,
+              "nonzero": 65685,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7282,
+              "nonzero": 65685,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 6975,
+              "nine_distinct": 4245,
+              "centers": 6616,
+              "nonzero": 59671,
+              "full_correct": 6975,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 208
+            },
+            "wide_buffer": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7282,
+              "nonzero": 65685,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 7686,
+              "nine_distinct": 4678,
+              "centers": 7282,
+              "nonzero": 65685,
+              "full_correct": 7686,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 502,
+          "valid_geometry": 502,
+          "distinct_voxel_profiles": 258,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 216
+            },
+            "original": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 502,
+              "nonzero": 4518,
+              "full_correct": 0,
+              "wrong_slots": 4513,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 197
+            },
+            "window": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 502,
+              "nine_distinct": 258,
+              "centers": 470,
+              "nonzero": 4236,
+              "full_correct": 502,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20231111135340",
+      "scan": "324",
+      "z": 9660,
+      "control": true,
+      "results": {
+        "axial_all": {
+          "sites": 8851,
+          "valid_geometry": 8851,
+          "distinct_voxel_profiles": 8851,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 3902
+            },
+            "original": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8849,
+              "nonzero": 79635,
+              "full_correct": 0,
+              "wrong_slots": 79607,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 3412
+            },
+            "window": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8342,
+              "nonzero": 74926,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 470,
+          "valid_geometry": 470,
+          "distinct_voxel_profiles": 470,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 192
+            },
+            "original": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 470,
+              "nonzero": 4229,
+              "full_correct": 0,
+              "wrong_slots": 4226,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 181
+            },
+            "window": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 470,
+              "nine_distinct": 470,
+              "centers": 433,
+              "nonzero": 3858,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 8851,
+          "valid_geometry": 8851,
+          "distinct_voxel_profiles": 5627,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 3902
+            },
+            "original": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8849,
+              "nonzero": 79634,
+              "full_correct": 0,
+              "wrong_slots": 79594,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 3412
+            },
+            "window": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 8851,
+              "nine_distinct": 5627,
+              "centers": 8342,
+              "nonzero": 75068,
+              "full_correct": 8851,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 470,
+          "valid_geometry": 470,
+          "distinct_voxel_profiles": 312,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0,
+              "full_correct": 0,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 192
+            },
+            "original": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 470,
+              "nonzero": 4228,
+              "full_correct": 0,
+              "wrong_slots": 4227,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 181
+            },
+            "window": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "guard": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "union": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "default_buffer": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "wide_buffer": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            },
+            "target": {
+              "complete": 470,
+              "nine_distinct": 312,
+              "centers": 433,
+              "nonzero": 3899,
+              "full_correct": 470,
+              "wrong_slots": 0,
+              "false_support": 0,
+              "false_complete": 0,
+              "gate_errors": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

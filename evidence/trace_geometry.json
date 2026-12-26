@@ -1,0 +1,325 @@
+{
+  "total": {
+    "sites": 35149,
+    "voxel_hist_1_to_9": [
+      0,
+      0,
+      0,
+      0,
+      8,
+      88,
+      1707,
+      11840,
+      21506
+    ],
+    "tile_hist_1_to_9": [
+      369,
+      4994,
+      5373,
+      8268,
+      6183,
+      3851,
+      3725,
+      882,
+      1504
+    ],
+    "repeat_slots": 15550,
+    "profiles_reusing_center": 3677,
+    "adjacent_column_degrees": {
+      "pairs": 35143,
+      "p50": 4.305,
+      "p95": 16.398,
+      "maximum": 89.118,
+      "gt30": 287,
+      "ge90": 0
+    },
+    "opposing_row_stencil_degrees": {
+      "pairs": 35149,
+      "p50": 9.883,
+      "p95": 43.944,
+      "maximum": 150.036,
+      "gt30": 4131,
+      "ge90": 151
+    },
+    "unique_center_voxels": 35117,
+    "unique_normal_voxels": 300213
+  },
+  "rows": [
+    {
+      "segment": "20231210132040",
+      "scan": "791",
+      "duplicate_centers": 0,
+      "sites": 2114,
+      "voxel_hist_1_to_9": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        95,
+        775,
+        1236
+      ],
+      "tile_hist_1_to_9": [
+        32,
+        410,
+        442,
+        680,
+        330,
+        163,
+        45,
+        12,
+        0
+      ],
+      "repeat_slots": 989,
+      "profiles_reusing_center": 309,
+      "adjacent_column_degrees": {
+        "pairs": 2113,
+        "p50": 3.536,
+        "p95": 10.934,
+        "maximum": 30.022,
+        "gt30": 1,
+        "ge90": 0
+      },
+      "opposing_row_stencil_degrees": {
+        "pairs": 2114,
+        "p50": 8.985,
+        "p95": 30.804,
+        "maximum": 75.529,
+        "gt30": 111,
+        "ge90": 0
+      }
+    },
+    {
+      "segment": "20240304141531",
+      "scan": "791",
+      "duplicate_centers": 0,
+      "sites": 4636,
+      "voxel_hist_1_to_9": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        20,
+        246,
+        1632,
+        2736
+      ],
+      "tile_hist_1_to_9": [
+        61,
+        692,
+        791,
+        1144,
+        891,
+        547,
+        374,
+        96,
+        40
+      ],
+      "repeat_slots": 2192,
+      "profiles_reusing_center": 558,
+      "adjacent_column_degrees": {
+        "pairs": 4635,
+        "p50": 5.843,
+        "p95": 17.593,
+        "maximum": 89.118,
+        "gt30": 47,
+        "ge90": 0
+      },
+      "opposing_row_stencil_degrees": {
+        "pairs": 4636,
+        "p50": 9.536,
+        "p95": 34.971,
+        "maximum": 150.036,
+        "gt30": 368,
+        "ge90": 8
+      }
+    },
+    {
+      "segment": "20240304144031",
+      "scan": "791",
+      "duplicate_centers": 0,
+      "sites": 5808,
+      "voxel_hist_1_to_9": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        11,
+        312,
+        2004,
+        3480
+      ],
+      "tile_hist_1_to_9": [
+        51,
+        618,
+        743,
+        1217,
+        1108,
+        758,
+        926,
+        222,
+        165
+      ],
+      "repeat_slots": 2665,
+      "profiles_reusing_center": 536,
+      "adjacent_column_degrees": {
+        "pairs": 5807,
+        "p50": 3.494,
+        "p95": 11.822,
+        "maximum": 43.28,
+        "gt30": 9,
+        "ge90": 0
+      },
+      "opposing_row_stencil_degrees": {
+        "pairs": 5808,
+        "p50": 9.501,
+        "p95": 37.105,
+        "maximum": 109.164,
+        "gt30": 523,
+        "ge90": 8
+      }
+    },
+    {
+      "segment": "20240304161941",
+      "scan": "791",
+      "duplicate_centers": 0,
+      "sites": 6054,
+      "voxel_hist_1_to_9": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        211,
+        1947,
+        3888
+      ],
+      "tile_hist_1_to_9": [
+        53,
+        1113,
+        1010,
+        1634,
+        1038,
+        628,
+        434,
+        102,
+        42
+      ],
+      "repeat_slots": 2393,
+      "profiles_reusing_center": 631,
+      "adjacent_column_degrees": {
+        "pairs": 6053,
+        "p50": 3.629,
+        "p95": 11.512,
+        "maximum": 49.506,
+        "gt30": 6,
+        "ge90": 0
+      },
+      "opposing_row_stencil_degrees": {
+        "pairs": 6054,
+        "p50": 8.746,
+        "p95": 31.698,
+        "maximum": 102.399,
+        "gt30": 353,
+        "ge90": 2
+      }
+    },
+    {
+      "segment": "20231122192640",
+      "scan": "324",
+      "duplicate_centers": 0,
+      "sites": 7686,
+      "voxel_hist_1_to_9": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        14,
+        446,
+        2319,
+        4906
+      ],
+      "tile_hist_1_to_9": [
+        58,
+        731,
+        790,
+        1259,
+        1153,
+        755,
+        1391,
+        312,
+        1237
+      ],
+      "repeat_slots": 3257,
+      "profiles_reusing_center": 579,
+      "adjacent_column_degrees": {
+        "pairs": 7685,
+        "p50": 3.845,
+        "p95": 18.784,
+        "maximum": 83.576,
+        "gt30": 111,
+        "ge90": 0
+      },
+      "opposing_row_stencil_degrees": {
+        "pairs": 7686,
+        "p50": 12.706,
+        "p95": 58.211,
+        "maximum": 136.969,
+        "gt30": 1398,
+        "ge90": 103
+      }
+    },
+    {
+      "segment": "20231111135340",
+      "scan": "324",
+      "duplicate_centers": 0,
+      "sites": 8851,
+      "voxel_hist_1_to_9": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        27,
+        397,
+        3163,
+        5260
+      ],
+      "tile_hist_1_to_9": [
+        114,
+        1430,
+        1597,
+        2334,
+        1663,
+        1000,
+        555,
+        138,
+        20
+      ],
+      "repeat_slots": 4054,
+      "profiles_reusing_center": 1064,
+      "adjacent_column_degrees": {
+        "pairs": 8850,
+        "p50": 5.37,
+        "p95": 19.699,
+        "maximum": 82.447,
+        "gt30": 113,
+        "ge90": 0
+      },
+      "opposing_row_stencil_degrees": {
+        "pairs": 8851,
+        "p50": 9.711,
+        "p95": 51.876,
+        "maximum": 124.529,
+        "gt30": 1378,
+        "ge90": 30
+      }
+    }
+  ]
+}

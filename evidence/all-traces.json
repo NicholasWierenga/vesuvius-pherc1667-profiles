@@ -1,0 +1,1230 @@
+{
+  "commit": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "duplicate_centers": 32,
+  "rows": [
+    {
+      "segment": "20231210132040",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "results": {
+        "axial_all": {
+          "sites": 2114,
+          "valid_geometry": 2114,
+          "distinct_voxel_profiles": 2114,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2114,
+              "nonzero": 19026
+            },
+            "window": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2086,
+              "nonzero": 18734
+            },
+            "default": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2086,
+              "nonzero": 18734
+            },
+            "wide": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2086,
+              "nonzero": 18734
+            },
+            "guard": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2086,
+              "nonzero": 18734
+            },
+            "union": {
+              "complete": 2114,
+              "nine_distinct": 2114,
+              "centers": 2086,
+              "nonzero": 18734
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 692,
+          "valid_geometry": 692,
+          "distinct_voxel_profiles": 692,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 692,
+              "nine_distinct": 692,
+              "centers": 692,
+              "nonzero": 6228
+            },
+            "window": {
+              "complete": 692,
+              "nine_distinct": 692,
+              "centers": 685,
+              "nonzero": 6141
+            },
+            "default": {
+              "complete": 692,
+              "nine_distinct": 692,
+              "centers": 685,
+              "nonzero": 6141
+            },
+            "wide": {
+              "complete": 692,
+              "nine_distinct": 692,
+              "centers": 685,
+              "nonzero": 6141
+            },
+            "guard": {
+              "complete": 692,
+              "nine_distinct": 692,
+              "centers": 685,
+              "nonzero": 6141
+            },
+            "union": {
+              "complete": 692,
+              "nine_distinct": 692,
+              "centers": 685,
+              "nonzero": 6141
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 2114,
+          "valid_geometry": 2114,
+          "distinct_voxel_profiles": 1236,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 2114,
+              "nine_distinct": 1236,
+              "centers": 2114,
+              "nonzero": 19026
+            },
+            "window": {
+              "complete": 2114,
+              "nine_distinct": 1236,
+              "centers": 2086,
+              "nonzero": 18769
+            },
+            "default": {
+              "complete": 2114,
+              "nine_distinct": 1236,
+              "centers": 2086,
+              "nonzero": 18769
+            },
+            "wide": {
+              "complete": 2114,
+              "nine_distinct": 1236,
+              "centers": 2086,
+              "nonzero": 18769
+            },
+            "guard": {
+              "complete": 2114,
+              "nine_distinct": 1236,
+              "centers": 2086,
+              "nonzero": 18769
+            },
+            "union": {
+              "complete": 2114,
+              "nine_distinct": 1236,
+              "centers": 2086,
+              "nonzero": 18769
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 692,
+          "valid_geometry": 692,
+          "distinct_voxel_profiles": 359,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 692,
+              "nine_distinct": 359,
+              "centers": 692,
+              "nonzero": 6228
+            },
+            "window": {
+              "complete": 692,
+              "nine_distinct": 359,
+              "centers": 685,
+              "nonzero": 6159
+            },
+            "default": {
+              "complete": 692,
+              "nine_distinct": 359,
+              "centers": 685,
+              "nonzero": 6159
+            },
+            "wide": {
+              "complete": 692,
+              "nine_distinct": 359,
+              "centers": 685,
+              "nonzero": 6159
+            },
+            "guard": {
+              "complete": 692,
+              "nine_distinct": 359,
+              "centers": 685,
+              "nonzero": 6159
+            },
+            "union": {
+              "complete": 692,
+              "nine_distinct": 359,
+              "centers": 685,
+              "nonzero": 6159
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20240304141531",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "results": {
+        "axial_all": {
+          "sites": 4636,
+          "valid_geometry": 4636,
+          "distinct_voxel_profiles": 4636,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4636,
+              "nonzero": 41723
+            },
+            "window": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4615,
+              "nonzero": 41352
+            },
+            "default": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4615,
+              "nonzero": 41352
+            },
+            "wide": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4615,
+              "nonzero": 41352
+            },
+            "guard": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4615,
+              "nonzero": 41352
+            },
+            "union": {
+              "complete": 4636,
+              "nine_distinct": 4636,
+              "centers": 4615,
+              "nonzero": 41352
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 890,
+          "valid_geometry": 890,
+          "distinct_voxel_profiles": 890,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 890,
+              "nine_distinct": 890,
+              "centers": 890,
+              "nonzero": 8010
+            },
+            "window": {
+              "complete": 890,
+              "nine_distinct": 890,
+              "centers": 890,
+              "nonzero": 7960
+            },
+            "default": {
+              "complete": 890,
+              "nine_distinct": 890,
+              "centers": 890,
+              "nonzero": 7960
+            },
+            "wide": {
+              "complete": 890,
+              "nine_distinct": 890,
+              "centers": 890,
+              "nonzero": 7960
+            },
+            "guard": {
+              "complete": 890,
+              "nine_distinct": 890,
+              "centers": 890,
+              "nonzero": 7960
+            },
+            "union": {
+              "complete": 890,
+              "nine_distinct": 890,
+              "centers": 890,
+              "nonzero": 7960
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 4636,
+          "valid_geometry": 4636,
+          "distinct_voxel_profiles": 2736,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 4636,
+              "nine_distinct": 2736,
+              "centers": 4636,
+              "nonzero": 41723
+            },
+            "window": {
+              "complete": 4636,
+              "nine_distinct": 2736,
+              "centers": 4615,
+              "nonzero": 40922
+            },
+            "default": {
+              "complete": 4636,
+              "nine_distinct": 2736,
+              "centers": 4615,
+              "nonzero": 40922
+            },
+            "wide": {
+              "complete": 4636,
+              "nine_distinct": 2736,
+              "centers": 4615,
+              "nonzero": 40922
+            },
+            "guard": {
+              "complete": 4636,
+              "nine_distinct": 2736,
+              "centers": 4615,
+              "nonzero": 40922
+            },
+            "union": {
+              "complete": 4636,
+              "nine_distinct": 2736,
+              "centers": 4615,
+              "nonzero": 40922
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 890,
+          "valid_geometry": 890,
+          "distinct_voxel_profiles": 513,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 890,
+              "nine_distinct": 513,
+              "centers": 890,
+              "nonzero": 8010
+            },
+            "window": {
+              "complete": 890,
+              "nine_distinct": 513,
+              "centers": 890,
+              "nonzero": 7939
+            },
+            "default": {
+              "complete": 890,
+              "nine_distinct": 513,
+              "centers": 890,
+              "nonzero": 7939
+            },
+            "wide": {
+              "complete": 890,
+              "nine_distinct": 513,
+              "centers": 890,
+              "nonzero": 7939
+            },
+            "guard": {
+              "complete": 890,
+              "nine_distinct": 513,
+              "centers": 890,
+              "nonzero": 7939
+            },
+            "union": {
+              "complete": 890,
+              "nine_distinct": 513,
+              "centers": 890,
+              "nonzero": 7939
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20240304144031",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "results": {
+        "axial_all": {
+          "sites": 5808,
+          "valid_geometry": 5808,
+          "distinct_voxel_profiles": 5808,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5808,
+              "nonzero": 52272
+            },
+            "window": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5694,
+              "nonzero": 51068
+            },
+            "default": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5694,
+              "nonzero": 51068
+            },
+            "wide": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5694,
+              "nonzero": 51068
+            },
+            "guard": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5694,
+              "nonzero": 51068
+            },
+            "union": {
+              "complete": 5808,
+              "nine_distinct": 5808,
+              "centers": 5694,
+              "nonzero": 51068
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 866,
+          "valid_geometry": 866,
+          "distinct_voxel_profiles": 866,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 866,
+              "nine_distinct": 866,
+              "centers": 866,
+              "nonzero": 7794
+            },
+            "window": {
+              "complete": 866,
+              "nine_distinct": 866,
+              "centers": 859,
+              "nonzero": 7676
+            },
+            "default": {
+              "complete": 866,
+              "nine_distinct": 866,
+              "centers": 859,
+              "nonzero": 7676
+            },
+            "wide": {
+              "complete": 866,
+              "nine_distinct": 866,
+              "centers": 859,
+              "nonzero": 7676
+            },
+            "guard": {
+              "complete": 866,
+              "nine_distinct": 866,
+              "centers": 859,
+              "nonzero": 7676
+            },
+            "union": {
+              "complete": 866,
+              "nine_distinct": 866,
+              "centers": 859,
+              "nonzero": 7676
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 5808,
+          "valid_geometry": 5808,
+          "distinct_voxel_profiles": 3480,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 5808,
+              "nine_distinct": 3480,
+              "centers": 5808,
+              "nonzero": 52272
+            },
+            "window": {
+              "complete": 5808,
+              "nine_distinct": 3480,
+              "centers": 5694,
+              "nonzero": 50652
+            },
+            "default": {
+              "complete": 5808,
+              "nine_distinct": 3480,
+              "centers": 5694,
+              "nonzero": 50652
+            },
+            "wide": {
+              "complete": 5808,
+              "nine_distinct": 3480,
+              "centers": 5694,
+              "nonzero": 50652
+            },
+            "guard": {
+              "complete": 5808,
+              "nine_distinct": 3480,
+              "centers": 5694,
+              "nonzero": 50652
+            },
+            "union": {
+              "complete": 5808,
+              "nine_distinct": 3480,
+              "centers": 5694,
+              "nonzero": 50652
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 866,
+          "valid_geometry": 866,
+          "distinct_voxel_profiles": 529,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 866,
+              "nine_distinct": 529,
+              "centers": 866,
+              "nonzero": 7794
+            },
+            "window": {
+              "complete": 866,
+              "nine_distinct": 529,
+              "centers": 859,
+              "nonzero": 7541
+            },
+            "default": {
+              "complete": 866,
+              "nine_distinct": 529,
+              "centers": 859,
+              "nonzero": 7541
+            },
+            "wide": {
+              "complete": 866,
+              "nine_distinct": 529,
+              "centers": 859,
+              "nonzero": 7541
+            },
+            "guard": {
+              "complete": 866,
+              "nine_distinct": 529,
+              "centers": 859,
+              "nonzero": 7541
+            },
+            "union": {
+              "complete": 866,
+              "nine_distinct": 529,
+              "centers": 859,
+              "nonzero": 7541
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20240304161941",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "results": {
+        "axial_all": {
+          "sites": 6054,
+          "valid_geometry": 6054,
+          "distinct_voxel_profiles": 6054,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 6054,
+              "nonzero": 54486
+            },
+            "window": {
+              "complete": 6054,
+              "nine_distinct": 6054,
+              "centers": 5947,
+              "nonzero": 53289
+            },
+            "default": {
+              "complete": 5978,
+              "nine_distinct": 5978,
+              "centers": 5875,
+              "nonzero": 52624
+            },
+            "wide": {
+              "complete": 5978,
+              "nine_distinct": 5978,
+              "centers": 5875,
+              "nonzero": 52624
+            },
+            "guard": {
+              "complete": 5459,
+              "nine_distinct": 5459,
+              "centers": 5366,
+              "nonzero": 48040
+            },
+            "union": {
+              "complete": 5978,
+              "nine_distinct": 5978,
+              "centers": 5875,
+              "nonzero": 52624
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 859,
+          "valid_geometry": 859,
+          "distinct_voxel_profiles": 859,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 859,
+              "nine_distinct": 859,
+              "centers": 859,
+              "nonzero": 7731
+            },
+            "window": {
+              "complete": 859,
+              "nine_distinct": 859,
+              "centers": 848,
+              "nonzero": 7595
+            },
+            "default": {
+              "complete": 859,
+              "nine_distinct": 859,
+              "centers": 848,
+              "nonzero": 7595
+            },
+            "wide": {
+              "complete": 859,
+              "nine_distinct": 859,
+              "centers": 848,
+              "nonzero": 7595
+            },
+            "guard": {
+              "complete": 792,
+              "nine_distinct": 792,
+              "centers": 782,
+              "nonzero": 7010
+            },
+            "union": {
+              "complete": 859,
+              "nine_distinct": 859,
+              "centers": 848,
+              "nonzero": 7595
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 6054,
+          "valid_geometry": 6054,
+          "distinct_voxel_profiles": 3888,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 6054,
+              "nine_distinct": 3888,
+              "centers": 6054,
+              "nonzero": 54486
+            },
+            "window": {
+              "complete": 6054,
+              "nine_distinct": 3888,
+              "centers": 5947,
+              "nonzero": 52908
+            },
+            "default": {
+              "complete": 5962,
+              "nine_distinct": 3827,
+              "centers": 5875,
+              "nonzero": 52237
+            },
+            "wide": {
+              "complete": 5962,
+              "nine_distinct": 3827,
+              "centers": 5875,
+              "nonzero": 52237
+            },
+            "guard": {
+              "complete": 5418,
+              "nine_distinct": 3525,
+              "centers": 5366,
+              "nonzero": 47679
+            },
+            "union": {
+              "complete": 5962,
+              "nine_distinct": 3827,
+              "centers": 5875,
+              "nonzero": 52237
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 859,
+          "valid_geometry": 859,
+          "distinct_voxel_profiles": 524,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 859,
+              "nine_distinct": 524,
+              "centers": 859,
+              "nonzero": 7731
+            },
+            "window": {
+              "complete": 859,
+              "nine_distinct": 524,
+              "centers": 848,
+              "nonzero": 7474
+            },
+            "default": {
+              "complete": 859,
+              "nine_distinct": 524,
+              "centers": 848,
+              "nonzero": 7474
+            },
+            "wide": {
+              "complete": 859,
+              "nine_distinct": 524,
+              "centers": 848,
+              "nonzero": 7474
+            },
+            "guard": {
+              "complete": 784,
+              "nine_distinct": 491,
+              "centers": 782,
+              "nonzero": 6887
+            },
+            "union": {
+              "complete": 859,
+              "nine_distinct": 524,
+              "centers": 848,
+              "nonzero": 7474
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20231122192640",
+      "scan": "324",
+      "z": 2755,
+      "control": false,
+      "results": {
+        "axial_all": {
+          "sites": 7686,
+          "valid_geometry": 7686,
+          "distinct_voxel_profiles": 7686,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7685,
+              "nonzero": 69171
+            },
+            "window": {
+              "complete": 7686,
+              "nine_distinct": 7686,
+              "centers": 7461,
+              "nonzero": 67066
+            },
+            "default": {
+              "complete": 4221,
+              "nine_distinct": 4221,
+              "centers": 4051,
+              "nonzero": 36380
+            },
+            "wide": {
+              "complete": 5235,
+              "nine_distinct": 5235,
+              "centers": 5026,
+              "nonzero": 45154
+            },
+            "guard": {
+              "complete": 5251,
+              "nine_distinct": 5251,
+              "centers": 5040,
+              "nonzero": 45300
+            },
+            "union": {
+              "complete": 5251,
+              "nine_distinct": 5251,
+              "centers": 5040,
+              "nonzero": 45300
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 476,
+          "valid_geometry": 476,
+          "distinct_voxel_profiles": 476,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 476,
+              "nine_distinct": 476,
+              "centers": 476,
+              "nonzero": 4284
+            },
+            "window": {
+              "complete": 476,
+              "nine_distinct": 476,
+              "centers": 454,
+              "nonzero": 4107
+            },
+            "default": {
+              "complete": 476,
+              "nine_distinct": 476,
+              "centers": 454,
+              "nonzero": 4107
+            },
+            "wide": {
+              "complete": 476,
+              "nine_distinct": 476,
+              "centers": 454,
+              "nonzero": 4107
+            },
+            "guard": {
+              "complete": 476,
+              "nine_distinct": 476,
+              "centers": 454,
+              "nonzero": 4107
+            },
+            "union": {
+              "complete": 476,
+              "nine_distinct": 476,
+              "centers": 454,
+              "nonzero": 4107
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 7686,
+          "valid_geometry": 7686,
+          "distinct_voxel_profiles": 4906,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 7686,
+              "nine_distinct": 4906,
+              "centers": 7685,
+              "nonzero": 69170
+            },
+            "window": {
+              "complete": 7686,
+              "nine_distinct": 4906,
+              "centers": 7461,
+              "nonzero": 67059
+            },
+            "default": {
+              "complete": 4215,
+              "nine_distinct": 2508,
+              "centers": 4051,
+              "nonzero": 36371
+            },
+            "wide": {
+              "complete": 5231,
+              "nine_distinct": 3070,
+              "centers": 5026,
+              "nonzero": 45150
+            },
+            "guard": {
+              "complete": 5249,
+              "nine_distinct": 3084,
+              "centers": 5040,
+              "nonzero": 45301
+            },
+            "union": {
+              "complete": 5249,
+              "nine_distinct": 3084,
+              "centers": 5040,
+              "nonzero": 45301
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 476,
+          "valid_geometry": 476,
+          "distinct_voxel_profiles": 292,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 476,
+              "nine_distinct": 292,
+              "centers": 476,
+              "nonzero": 4284
+            },
+            "window": {
+              "complete": 476,
+              "nine_distinct": 292,
+              "centers": 454,
+              "nonzero": 4089
+            },
+            "default": {
+              "complete": 476,
+              "nine_distinct": 292,
+              "centers": 454,
+              "nonzero": 4089
+            },
+            "wide": {
+              "complete": 476,
+              "nine_distinct": 292,
+              "centers": 454,
+              "nonzero": 4089
+            },
+            "guard": {
+              "complete": 476,
+              "nine_distinct": 292,
+              "centers": 454,
+              "nonzero": 4089
+            },
+            "union": {
+              "complete": 476,
+              "nine_distinct": 292,
+              "centers": 454,
+              "nonzero": 4089
+            }
+          }
+        }
+      }
+    },
+    {
+      "segment": "20231111135340",
+      "scan": "324",
+      "z": 11196,
+      "control": false,
+      "results": {
+        "axial_all": {
+          "sites": 8851,
+          "valid_geometry": 8851,
+          "distinct_voxel_profiles": 8851,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8850,
+              "nonzero": 79653
+            },
+            "window": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8427,
+              "nonzero": 75768
+            },
+            "default": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8427,
+              "nonzero": 75768
+            },
+            "wide": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8427,
+              "nonzero": 75768
+            },
+            "guard": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8427,
+              "nonzero": 75768
+            },
+            "union": {
+              "complete": 8851,
+              "nine_distinct": 8851,
+              "centers": 8427,
+              "nonzero": 75768
+            }
+          }
+        },
+        "axial_dense": {
+          "sites": 483,
+          "valid_geometry": 483,
+          "distinct_voxel_profiles": 483,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 483,
+              "nine_distinct": 483,
+              "centers": 483,
+              "nonzero": 4347
+            },
+            "window": {
+              "complete": 483,
+              "nine_distinct": 483,
+              "centers": 460,
+              "nonzero": 4120
+            },
+            "default": {
+              "complete": 483,
+              "nine_distinct": 483,
+              "centers": 460,
+              "nonzero": 4120
+            },
+            "wide": {
+              "complete": 483,
+              "nine_distinct": 483,
+              "centers": 460,
+              "nonzero": 4120
+            },
+            "guard": {
+              "complete": 483,
+              "nine_distinct": 483,
+              "centers": 460,
+              "nonzero": 4120
+            },
+            "union": {
+              "complete": 483,
+              "nine_distinct": 483,
+              "centers": 460,
+              "nonzero": 4120
+            }
+          }
+        },
+        "normal_all": {
+          "sites": 8851,
+          "valid_geometry": 8851,
+          "distinct_voxel_profiles": 5260,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 8851,
+              "nine_distinct": 5260,
+              "centers": 8850,
+              "nonzero": 79650
+            },
+            "window": {
+              "complete": 8851,
+              "nine_distinct": 5260,
+              "centers": 8427,
+              "nonzero": 75849
+            },
+            "default": {
+              "complete": 8851,
+              "nine_distinct": 5260,
+              "centers": 8427,
+              "nonzero": 75849
+            },
+            "wide": {
+              "complete": 8851,
+              "nine_distinct": 5260,
+              "centers": 8427,
+              "nonzero": 75849
+            },
+            "guard": {
+              "complete": 8851,
+              "nine_distinct": 5260,
+              "centers": 8427,
+              "nonzero": 75849
+            },
+            "union": {
+              "complete": 8851,
+              "nine_distinct": 5260,
+              "centers": 8427,
+              "nonzero": 75849
+            }
+          }
+        },
+        "normal_dense": {
+          "sites": 483,
+          "valid_geometry": 483,
+          "distinct_voxel_profiles": 234,
+          "methods": {
+            "masked": {
+              "complete": 0,
+              "nine_distinct": 0,
+              "centers": 0,
+              "nonzero": 0
+            },
+            "original": {
+              "complete": 483,
+              "nine_distinct": 234,
+              "centers": 483,
+              "nonzero": 4347
+            },
+            "window": {
+              "complete": 483,
+              "nine_distinct": 234,
+              "centers": 460,
+              "nonzero": 4111
+            },
+            "default": {
+              "complete": 483,
+              "nine_distinct": 234,
+              "centers": 460,
+              "nonzero": 4111
+            },
+            "wide": {
+              "complete": 483,
+              "nine_distinct": 234,
+              "centers": 460,
+              "nonzero": 4111
+            },
+            "guard": {
+              "complete": 483,
+              "nine_distinct": 234,
+              "centers": 460,
+              "nonzero": 4111
+            },
+            "union": {
+              "complete": 483,
+              "nine_distinct": 234,
+              "centers": 460,
+              "nonzero": 4111
+            }
+          }
+        }
+      }
+    }
+  ]
+}

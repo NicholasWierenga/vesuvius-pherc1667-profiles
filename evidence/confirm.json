@@ -1,0 +1,4691 @@
+[
+  {
+    "scan": "791",
+    "start": 7166,
+    "depth": 384,
+    "columns": 5,
+    "counts": {
+      "voxels": 31457280,
+      "positives": 19936119,
+      "tiles": 491520,
+      "valid_tiles": 314852,
+      "gate_positive": 7059710,
+      "native_false_tiles": 176668,
+      "native_gate_errors": 22692149
+    },
+    "methods": {
+      "window": {
+        "true_positive": 19936119,
+        "predicted": 31316450,
+        "exact_nonzero": 19936119,
+        "errors": 11380331,
+        "false_tiles": 176668,
+        "hit_tiles": 314852,
+        "selected_gate_errors": 921967,
+        "gate_positive": 7059710,
+        "supplied": 31457280,
+        "gate_errors": 921967
+      },
+      "carry": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "intersection": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "all_tiles": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "equality": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "erosion8": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "strict": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "partial": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "adjacent_active": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "adjacent_equal": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "strict1": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "partial1": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "strict8": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "partial8": {
+        "true_positive": 18757902,
+        "predicted": 18757902,
+        "exact_nonzero": 18757902,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294912,
+        "selected_gate_errors": 0,
+        "gate_positive": 6734278,
+        "supplied": 18874368,
+        "gate_errors": 325432
+      },
+      "strict16": {
+        "true_positive": 18562866,
+        "predicted": 18562866,
+        "exact_nonzero": 18562866,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 291840,
+        "selected_gate_errors": 0,
+        "gate_positive": 6632468,
+        "supplied": 18677760,
+        "gate_errors": 427242
+      },
+      "partial16": {
+        "true_positive": 18562866,
+        "predicted": 18562866,
+        "exact_nonzero": 18562866,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 291840,
+        "selected_gate_errors": 0,
+        "gate_positive": 6632468,
+        "supplied": 18677760,
+        "gate_errors": 427242
+      }
+    },
+    "groups": {
+      "central": {
+        "columns": 1,
+        "positives": 6283196,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6283196,
+        "partial_positive": 6283196
+      },
+      "north": {
+        "columns": 1,
+        "positives": 1178217,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1
+      },
+      "south": {
+        "columns": 1,
+        "positives": 6230177,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6230177,
+        "partial_positive": 6230177
+      },
+      "cross": {
+        "columns": 1,
+        "positives": 6244529,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6244529,
+        "partial_positive": 6244529
+      },
+      "opposite": {
+        "columns": 1,
+        "positives": 0,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 97167247,
+      "requests": 218,
+      "cached": 0,
+      "missing": 10
+    },
+    "extra_http": {
+      "body_bytes": 9437184,
+      "requests": 144
+    },
+    "details": [
+      {
+        "role": "central",
+        "n": 6283196,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "strict16": [
+            6291456,
+            0,
+            0,
+            6283196
+          ],
+          "partial16": [
+            6291456,
+            0,
+            0,
+            6283196
+          ]
+        }
+      },
+      {
+        "role": "north",
+        "n": 1178217,
+        "results": {
+          "window": [
+            6291456,
+            5094633,
+            78364,
+            1178217
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "south",
+        "n": 6230177,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6230177
+          ],
+          "strict16": [
+            6094848,
+            0,
+            0,
+            6035141
+          ],
+          "partial16": [
+            6094848,
+            0,
+            0,
+            6035141
+          ]
+        }
+      },
+      {
+        "role": "cross",
+        "n": 6244529,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "strict16": [
+            6291456,
+            0,
+            0,
+            6244529
+          ],
+          "partial16": [
+            6291456,
+            0,
+            0,
+            6244529
+          ]
+        }
+      },
+      {
+        "role": "opposite",
+        "n": 0,
+        "results": {
+          "window": [
+            6291456,
+            6285698,
+            98304,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "791",
+    "start": 8958,
+    "depth": 384,
+    "columns": 5,
+    "counts": {
+      "voxels": 31457280,
+      "positives": 23018138,
+      "tiles": 491520,
+      "valid_tiles": 368394,
+      "gate_positive": 7492262,
+      "native_false_tiles": 123126,
+      "native_gate_errors": 21188960
+    },
+    "methods": {
+      "window": {
+        "true_positive": 23018138,
+        "predicted": 31015577,
+        "exact_nonzero": 23018138,
+        "errors": 7997439,
+        "false_tiles": 123068,
+        "hit_tiles": 368394,
+        "selected_gate_errors": 1224048,
+        "gate_positive": 7492262,
+        "supplied": 31457280,
+        "gate_errors": 1224048
+      },
+      "carry": {
+        "true_positive": 23012113,
+        "predicted": 24676573,
+        "exact_nonzero": 23012113,
+        "errors": 1664460,
+        "false_tiles": 24188,
+        "hit_tiles": 368202,
+        "selected_gate_errors": 422546,
+        "gate_positive": 7492202,
+        "supplied": 25116672,
+        "gate_errors": 422606
+      },
+      "intersection": {
+        "true_positive": 20034199,
+        "predicted": 20099925,
+        "exact_nonzero": 20034199,
+        "errors": 65726,
+        "false_tiles": 680,
+        "hit_tiles": 319518,
+        "selected_gate_errors": 4189,
+        "gate_positive": 6190094,
+        "supplied": 20496384,
+        "gate_errors": 1306357
+      },
+      "all_tiles": {
+        "true_positive": 12294308,
+        "predicted": 12294308,
+        "exact_nonzero": 12294308,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196550,
+        "selected_gate_errors": 0,
+        "gate_positive": 3625910,
+        "supplied": 12582912,
+        "gate_errors": 3866352
+      },
+      "equality": {
+        "true_positive": 12294308,
+        "predicted": 12294308,
+        "exact_nonzero": 12294308,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196550,
+        "selected_gate_errors": 0,
+        "gate_positive": 3625910,
+        "supplied": 12582912,
+        "gate_errors": 3866352
+      },
+      "erosion8": {
+        "true_positive": 15679189,
+        "predicted": 15679189,
+        "exact_nonzero": 15679189,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 249926,
+        "selected_gate_errors": 0,
+        "gate_positive": 4569004,
+        "supplied": 15998976,
+        "gate_errors": 2923258
+      },
+      "strict": {
+        "true_positive": 12294308,
+        "predicted": 12294308,
+        "exact_nonzero": 12294308,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196550,
+        "selected_gate_errors": 0,
+        "gate_positive": 3625910,
+        "supplied": 12582912,
+        "gate_errors": 3866352
+      },
+      "partial": {
+        "true_positive": 15166361,
+        "predicted": 15166361,
+        "exact_nonzero": 15166361,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 241767,
+        "selected_gate_errors": 0,
+        "gate_positive": 4417786,
+        "supplied": 15476800,
+        "gate_errors": 3074476
+      },
+      "adjacent_active": {
+        "true_positive": 12294308,
+        "predicted": 12294308,
+        "exact_nonzero": 12294308,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196550,
+        "selected_gate_errors": 0,
+        "gate_positive": 3625910,
+        "supplied": 12582912,
+        "gate_errors": 3866352
+      },
+      "adjacent_equal": {
+        "true_positive": 12294308,
+        "predicted": 12294308,
+        "exact_nonzero": 12294308,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196550,
+        "selected_gate_errors": 0,
+        "gate_positive": 3625910,
+        "supplied": 12582912,
+        "gate_errors": 3866352
+      },
+      "strict1": {
+        "true_positive": 12294308,
+        "predicted": 12294308,
+        "exact_nonzero": 12294308,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196550,
+        "selected_gate_errors": 0,
+        "gate_positive": 3625910,
+        "supplied": 12582912,
+        "gate_errors": 3866352
+      },
+      "partial1": {
+        "true_positive": 15166361,
+        "predicted": 15166361,
+        "exact_nonzero": 15166361,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 241767,
+        "selected_gate_errors": 0,
+        "gate_positive": 4417786,
+        "supplied": 15476800,
+        "gate_errors": 3074476
+      },
+      "strict8": {
+        "true_positive": 10758660,
+        "predicted": 10758660,
+        "exact_nonzero": 10758660,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 171605,
+        "selected_gate_errors": 0,
+        "gate_positive": 3184421,
+        "supplied": 10985472,
+        "gate_errors": 4307841
+      },
+      "partial8": {
+        "true_positive": 12345019,
+        "predicted": 12345019,
+        "exact_nonzero": 12345019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196530,
+        "selected_gate_errors": 0,
+        "gate_positive": 3560548,
+        "supplied": 12580672,
+        "gate_errors": 3931714
+      },
+      "strict16": {
+        "true_positive": 6453335,
+        "predicted": 6453335,
+        "exact_nonzero": 6453335,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 102501,
+        "selected_gate_errors": 0,
+        "gate_positive": 1963194,
+        "supplied": 6561792,
+        "gate_errors": 5529068
+      },
+      "partial16": {
+        "true_positive": 6453335,
+        "predicted": 6453335,
+        "exact_nonzero": 6453335,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 102501,
+        "selected_gate_errors": 0,
+        "gate_positive": 1963194,
+        "supplied": 6561792,
+        "gate_errors": 5529068
+      }
+    },
+    "groups": {
+      "central": {
+        "columns": 1,
+        "positives": 6189670,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6189670,
+        "partial_positive": 6189670
+      },
+      "north": {
+        "columns": 1,
+        "positives": 6104638,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6104638,
+        "partial_positive": 6104638
+      },
+      "south": {
+        "columns": 1,
+        "positives": 6078142,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 2872053,
+        "window_bad_columns": 1,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      },
+      "cross": {
+        "columns": 1,
+        "positives": 4645688,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      },
+      "opposite": {
+        "columns": 1,
+        "positives": 0,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 99296753,
+      "requests": 218,
+      "cached": 0,
+      "missing": 9
+    },
+    "extra_http": {
+      "body_bytes": 9372348,
+      "requests": 144,
+      "missing": 2
+    },
+    "details": [
+      {
+        "role": "central",
+        "n": 6189670,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "strict16": [
+            6291456,
+            0,
+            0,
+            6189670
+          ],
+          "partial16": [
+            6291456,
+            0,
+            0,
+            6189670
+          ]
+        }
+      },
+      {
+        "role": "north",
+        "n": 6104638,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6104638
+          ],
+          "strict8": [
+            4694016,
+            0,
+            0,
+            4568990
+          ],
+          "partial8": [
+            4694016,
+            0,
+            0,
+            4568990
+          ],
+          "strict16": [
+            270336,
+            0,
+            0,
+            263665
+          ],
+          "partial16": [
+            270336,
+            0,
+            0,
+            263665
+          ]
+        }
+      },
+      {
+        "role": "south",
+        "n": 6078142,
+        "results": {
+          "window": [
+            6291456,
+            136337,
+            1624,
+            6078142
+          ],
+          "carry": [
+            6242304,
+            93857,
+            1048,
+            6072117
+          ],
+          "intersection": [
+            6168576,
+            61424,
+            652,
+            6031809
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            3416064,
+            0,
+            0,
+            3384881
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            2893888,
+            0,
+            0,
+            2872053
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            2893888,
+            0,
+            0,
+            2872053
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            1595200,
+            0,
+            0,
+            1586359
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "cross",
+        "n": 4645688,
+        "results": {
+          "window": [
+            6291456,
+            1570603,
+            23140,
+            4645688
+          ],
+          "carry": [
+            6291456,
+            1570603,
+            23140,
+            4645688
+          ],
+          "intersection": [
+            1744896,
+            4302,
+            28,
+            1708082
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "opposite",
+        "n": 0,
+        "results": {
+          "window": [
+            6291456,
+            6290499,
+            98304,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 6268,
+    "depth": 512,
+    "columns": 5,
+    "counts": {
+      "voxels": 41943040,
+      "positives": 37450730,
+      "tiles": 655360,
+      "valid_tiles": 599690,
+      "gate_positive": 8754249,
+      "native_false_tiles": 55670,
+      "native_gate_errors": 29659070
+    },
+    "methods": {
+      "window": {
+        "true_positive": 37450730,
+        "predicted": 41012650,
+        "exact_nonzero": 37450730,
+        "errors": 3561920,
+        "false_tiles": 55664,
+        "hit_tiles": 599690,
+        "selected_gate_errors": 287346,
+        "gate_positive": 8754249,
+        "supplied": 41943040,
+        "gate_errors": 287346
+      },
+      "carry": {
+        "true_positive": 37450730,
+        "predicted": 41012650,
+        "exact_nonzero": 37450730,
+        "errors": 3561920,
+        "false_tiles": 55664,
+        "hit_tiles": 599690,
+        "selected_gate_errors": 287346,
+        "gate_positive": 8754249,
+        "supplied": 41943040,
+        "gate_errors": 287346
+      },
+      "intersection": {
+        "true_positive": 37172207,
+        "predicted": 40396270,
+        "exact_nonzero": 37172207,
+        "errors": 3224063,
+        "false_tiles": 50384,
+        "hit_tiles": 595242,
+        "selected_gate_errors": 259527,
+        "gate_positive": 8701617,
+        "supplied": 41320448,
+        "gate_errors": 312159
+      },
+      "all_tiles": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "equality": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "erosion8": {
+        "true_positive": 34432060,
+        "predicted": 35311563,
+        "exact_nonzero": 34432060,
+        "errors": 879503,
+        "false_tiles": 13744,
+        "hit_tiles": 550475,
+        "selected_gate_errors": 70177,
+        "gate_positive": 7962358,
+        "supplied": 36110336,
+        "gate_errors": 862068
+      },
+      "strict": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "partial": {
+        "true_positive": 34399149,
+        "predicted": 35278652,
+        "exact_nonzero": 34399149,
+        "errors": 879503,
+        "false_tiles": 13744,
+        "hit_tiles": 549498,
+        "selected_gate_errors": 70177,
+        "gate_positive": 7956621,
+        "supplied": 36047616,
+        "gate_errors": 867805
+      },
+      "adjacent_active": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "adjacent_equal": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "strict1": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "partial1": {
+        "true_positive": 34399149,
+        "predicted": 35278652,
+        "exact_nonzero": 34399149,
+        "errors": 879503,
+        "false_tiles": 13744,
+        "hit_tiles": 549498,
+        "selected_gate_errors": 70177,
+        "gate_positive": 7956621,
+        "supplied": 36047616,
+        "gate_errors": 867805
+      },
+      "strict8": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "partial8": {
+        "true_positive": 33849934,
+        "predicted": 34310164,
+        "exact_nonzero": 33849934,
+        "errors": 460230,
+        "false_tiles": 7192,
+        "hit_tiles": 540596,
+        "selected_gate_errors": 36767,
+        "gate_positive": 7791050,
+        "supplied": 35058560,
+        "gate_errors": 999966
+      },
+      "strict16": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      },
+      "partial16": {
+        "true_positive": 32825019,
+        "predicted": 32825019,
+        "exact_nonzero": 32825019,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 524286,
+        "selected_gate_errors": 0,
+        "gate_positive": 7572181,
+        "supplied": 33554432,
+        "gate_errors": 1182068
+      }
+    },
+    "groups": {
+      "central": {
+        "columns": 1,
+        "positives": 8348995,
+        "supplied": 8388608,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 8348995,
+        "partial_positive": 8348995
+      },
+      "north": {
+        "columns": 1,
+        "positives": 8140652,
+        "supplied": 8388608,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 8140652,
+        "partial_positive": 8140652
+      },
+      "south": {
+        "columns": 1,
+        "positives": 4625711,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 879503,
+        "strict_positive": 0,
+        "partial_positive": 1574130,
+        "window_bad_columns": 1,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1,
+        "erosion8_bad_columns": 1,
+        "partial_bad_columns": 1,
+        "partial1_bad_columns": 1,
+        "partial8_bad_columns": 1
+      },
+      "cross": {
+        "columns": 1,
+        "positives": 8142871,
+        "supplied": 8388608,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 8142871,
+        "partial_positive": 8142871
+      },
+      "opposite": {
+        "columns": 1,
+        "positives": 8192501,
+        "supplied": 8388608,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 8192501,
+        "partial_positive": 8192501
+      }
+    },
+    "http": {
+      "body_bytes": 143465204,
+      "requests": 234,
+      "cached": 0,
+      "missing": 1
+    },
+    "extra_http": {
+      "body_bytes": 15663444,
+      "requests": 160,
+      "missing": 1
+    },
+    "details": [
+      {
+        "role": "central",
+        "n": 8348995,
+        "results": {
+          "window": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "carry": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "intersection": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "all_tiles": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "equality": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "erosion8": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "strict": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "partial": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "adjacent_active": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "adjacent_equal": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "strict1": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "partial1": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "strict8": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "partial8": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "strict16": [
+            8388608,
+            0,
+            0,
+            8348995
+          ],
+          "partial16": [
+            8388608,
+            0,
+            0,
+            8348995
+          ]
+        }
+      },
+      {
+        "role": "north",
+        "n": 8140652,
+        "results": {
+          "window": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "carry": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "intersection": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "all_tiles": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "equality": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "erosion8": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "strict": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "partial": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "adjacent_active": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "adjacent_equal": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "strict1": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "partial1": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "strict8": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "partial8": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "strict16": [
+            8388608,
+            0,
+            0,
+            8140652
+          ],
+          "partial16": [
+            8388608,
+            0,
+            0,
+            8140652
+          ]
+        }
+      },
+      {
+        "role": "south",
+        "n": 4625711,
+        "results": {
+          "window": [
+            8388608,
+            3561920,
+            55664,
+            4625711
+          ],
+          "carry": [
+            8388608,
+            3561920,
+            55664,
+            4625711
+          ],
+          "intersection": [
+            7766016,
+            3224063,
+            50384,
+            4347188
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            2555904,
+            879503,
+            13744,
+            1607041
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            2493184,
+            879503,
+            13744,
+            1574130
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            2493184,
+            879503,
+            13744,
+            1574130
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            1504128,
+            460230,
+            7192,
+            1024915
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "cross",
+        "n": 8142871,
+        "results": {
+          "window": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "carry": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "intersection": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "all_tiles": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "equality": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "erosion8": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "strict": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "partial": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "adjacent_active": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "adjacent_equal": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "strict1": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "partial1": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "strict8": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "partial8": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "strict16": [
+            8388608,
+            0,
+            0,
+            8142871
+          ],
+          "partial16": [
+            8388608,
+            0,
+            0,
+            8142871
+          ]
+        }
+      },
+      {
+        "role": "opposite",
+        "n": 8192501,
+        "results": {
+          "window": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "carry": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "intersection": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "all_tiles": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "equality": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "erosion8": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "strict": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "partial": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "adjacent_active": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "adjacent_equal": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "strict1": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "partial1": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "strict8": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "partial8": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "strict16": [
+            8388608,
+            0,
+            0,
+            8192501
+          ],
+          "partial16": [
+            8388608,
+            0,
+            0,
+            8192501
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 16252,
+    "depth": 256,
+    "columns": 5,
+    "counts": {
+      "voxels": 20971520,
+      "positives": 12171639,
+      "tiles": 327680,
+      "valid_tiles": 196607,
+      "gate_positive": 3588988,
+      "native_false_tiles": 131073,
+      "native_gate_errors": 15695781
+    },
+    "methods": {
+      "window": {
+        "true_positive": 12171639,
+        "predicted": 20518789,
+        "exact_nonzero": 12171639,
+        "errors": 8347150,
+        "false_tiles": 131072,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 1335952,
+        "gate_positive": 3588988,
+        "supplied": 20971520,
+        "gate_errors": 1335952
+      },
+      "carry": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "intersection": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "all_tiles": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "equality": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "erosion8": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "strict": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "partial": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "adjacent_active": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "adjacent_equal": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "strict1": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "partial1": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "strict8": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "partial8": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "strict16": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      },
+      "partial16": {
+        "true_positive": 12171639,
+        "predicted": 12171639,
+        "exact_nonzero": 12171639,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196607,
+        "selected_gate_errors": 0,
+        "gate_positive": 3588988,
+        "supplied": 12582912,
+        "gate_errors": 0
+      }
+    },
+    "groups": {
+      "central": {
+        "columns": 1,
+        "positives": 4077172,
+        "supplied": 4194304,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 4077172,
+        "partial_positive": 4077172
+      },
+      "north": {
+        "columns": 1,
+        "positives": 0,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1
+      },
+      "south": {
+        "columns": 1,
+        "positives": 4080447,
+        "supplied": 4194304,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 4080447,
+        "partial_positive": 4080447
+      },
+      "cross": {
+        "columns": 1,
+        "positives": 4014020,
+        "supplied": 4194304,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 4014020,
+        "partial_positive": 4014020
+      },
+      "opposite": {
+        "columns": 1,
+        "positives": 0,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 65670542,
+      "requests": 146,
+      "cached": 4,
+      "missing": 10
+    },
+    "extra_http": {
+      "body_bytes": 9437184,
+      "requests": 96
+    },
+    "details": [
+      {
+        "role": "central",
+        "n": 4077172,
+        "results": {
+          "window": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "carry": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "intersection": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "all_tiles": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "equality": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "erosion8": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "strict": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "partial": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "adjacent_active": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "adjacent_equal": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "strict1": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "partial1": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "strict8": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "partial8": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "strict16": [
+            4194304,
+            0,
+            0,
+            4077172
+          ],
+          "partial16": [
+            4194304,
+            0,
+            0,
+            4077172
+          ]
+        }
+      },
+      {
+        "role": "north",
+        "n": 0,
+        "results": {
+          "window": [
+            4194304,
+            4192755,
+            65536,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "south",
+        "n": 4080447,
+        "results": {
+          "window": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "carry": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "intersection": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "all_tiles": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "equality": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "erosion8": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "strict": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "partial": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "adjacent_active": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "adjacent_equal": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "strict1": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "partial1": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "strict8": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "partial8": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "strict16": [
+            4194304,
+            0,
+            0,
+            4080447
+          ],
+          "partial16": [
+            4194304,
+            0,
+            0,
+            4080447
+          ]
+        }
+      },
+      {
+        "role": "cross",
+        "n": 4014020,
+        "results": {
+          "window": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "carry": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "intersection": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "all_tiles": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "equality": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "erosion8": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "strict": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "partial": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "adjacent_active": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "adjacent_equal": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "strict1": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "partial1": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "strict8": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "partial8": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "strict16": [
+            4194304,
+            0,
+            0,
+            4014020
+          ],
+          "partial16": [
+            4194304,
+            0,
+            0,
+            4014020
+          ]
+        }
+      },
+      {
+        "role": "opposite",
+        "n": 0,
+        "results": {
+          "window": [
+            4194304,
+            4154395,
+            65536,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 11644,
+    "depth": 128,
+    "columns": 5,
+    "counts": {
+      "voxels": 10485760,
+      "positives": 10143672,
+      "tiles": 163840,
+      "valid_tiles": 163826,
+      "gate_positive": 2148986,
+      "native_false_tiles": 14,
+      "native_gate_errors": 7301487
+    },
+    "methods": {
+      "window": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "carry": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "intersection": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "all_tiles": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "equality": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "erosion8": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "strict": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "partial": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "adjacent_active": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "adjacent_equal": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "strict1": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "partial1": {
+        "true_positive": 10143672,
+        "predicted": 10143672,
+        "exact_nonzero": 10143672,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 163826,
+        "selected_gate_errors": 0,
+        "gate_positive": 2148986,
+        "supplied": 10485760,
+        "gate_errors": 0
+      },
+      "strict8": {
+        "true_positive": 9406479,
+        "predicted": 9406479,
+        "exact_nonzero": 9406479,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 152306,
+        "selected_gate_errors": 0,
+        "gate_positive": 2105847,
+        "supplied": 9748480,
+        "gate_errors": 43139
+      },
+      "partial8": {
+        "true_positive": 9406479,
+        "predicted": 9406479,
+        "exact_nonzero": 9406479,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 152306,
+        "selected_gate_errors": 0,
+        "gate_positive": 2105847,
+        "supplied": 9748480,
+        "gate_errors": 43139
+      },
+      "strict16": {
+        "true_positive": 8104078,
+        "predicted": 8104078,
+        "exact_nonzero": 8104078,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131954,
+        "selected_gate_errors": 0,
+        "gate_positive": 2025956,
+        "supplied": 8445952,
+        "gate_errors": 123030
+      },
+      "partial16": {
+        "true_positive": 8104078,
+        "predicted": 8104078,
+        "exact_nonzero": 8104078,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131954,
+        "selected_gate_errors": 0,
+        "gate_positive": 2025956,
+        "supplied": 8445952,
+        "gate_errors": 123030
+      }
+    },
+    "groups": {
+      "central": {
+        "columns": 1,
+        "positives": 2064764,
+        "supplied": 2097152,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 2064764,
+        "partial_positive": 2064764
+      },
+      "north": {
+        "columns": 1,
+        "positives": 2001527,
+        "supplied": 2097152,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 2001527,
+        "partial_positive": 2001527
+      },
+      "south": {
+        "columns": 1,
+        "positives": 2011728,
+        "supplied": 2097152,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 2011728,
+        "partial_positive": 2011728
+      },
+      "cross": {
+        "columns": 1,
+        "positives": 1968717,
+        "supplied": 2097152,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 1968717,
+        "partial_positive": 1968717
+      },
+      "opposite": {
+        "columns": 1,
+        "positives": 2096936,
+        "supplied": 2097152,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 2096936,
+        "partial_positive": 2096936
+      }
+    },
+    "http": {
+      "body_bytes": 49152000,
+      "requests": 200,
+      "cached": 4,
+      "missing": 0
+    },
+    "extra_http": {
+      "body_bytes": 15728640,
+      "requests": 160
+    },
+    "details": [
+      {
+        "role": "central",
+        "n": 2064764,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "adjacent_active": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "adjacent_equal": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "strict1": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "partial1": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "strict8": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "partial8": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "strict16": [
+            2097152,
+            0,
+            0,
+            2064764
+          ],
+          "partial16": [
+            2097152,
+            0,
+            0,
+            2064764
+          ]
+        }
+      },
+      {
+        "role": "north",
+        "n": 2001527,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "adjacent_active": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "adjacent_equal": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "strict1": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "partial1": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "strict8": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "partial8": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "strict16": [
+            2097152,
+            0,
+            0,
+            2001527
+          ],
+          "partial16": [
+            2097152,
+            0,
+            0,
+            2001527
+          ]
+        }
+      },
+      {
+        "role": "south",
+        "n": 2011728,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "adjacent_active": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "adjacent_equal": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "strict1": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "partial1": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "strict8": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "partial8": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "strict16": [
+            2097152,
+            0,
+            0,
+            2011728
+          ],
+          "partial16": [
+            2097152,
+            0,
+            0,
+            2011728
+          ]
+        }
+      },
+      {
+        "role": "cross",
+        "n": 1968717,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "adjacent_active": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "adjacent_equal": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "strict1": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "partial1": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "strict8": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "partial8": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "strict16": [
+            2097152,
+            0,
+            0,
+            1968717
+          ],
+          "partial16": [
+            2097152,
+            0,
+            0,
+            1968717
+          ]
+        }
+      },
+      {
+        "role": "opposite",
+        "n": 2096936,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "adjacent_active": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "adjacent_equal": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "strict1": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "partial1": [
+            2097152,
+            0,
+            0,
+            2096936
+          ],
+          "strict8": [
+            1359872,
+            0,
+            0,
+            1359743
+          ],
+          "partial8": [
+            1359872,
+            0,
+            0,
+            1359743
+          ],
+          "strict16": [
+            57344,
+            0,
+            0,
+            57342
+          ],
+          "partial16": [
+            57344,
+            0,
+            0,
+            57342
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 19964,
+    "depth": 384,
+    "columns": 5,
+    "counts": {
+      "voxels": 31457280,
+      "positives": 24347344,
+      "tiles": 491520,
+      "valid_tiles": 393216,
+      "gate_positive": 7435549,
+      "native_false_tiles": 98304,
+      "native_gate_errors": 20902671
+    },
+    "methods": {
+      "window": {
+        "true_positive": 24347344,
+        "predicted": 30610465,
+        "exact_nonzero": 24347344,
+        "errors": 6263121,
+        "false_tiles": 98304,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 894098,
+        "gate_positive": 7435549,
+        "supplied": 31457280,
+        "gate_errors": 894098
+      },
+      "carry": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "intersection": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "all_tiles": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "equality": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "erosion8": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "strict": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "partial": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "adjacent_active": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "adjacent_equal": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "strict1": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "partial1": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "strict8": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "partial8": {
+        "true_positive": 24347344,
+        "predicted": 24347344,
+        "exact_nonzero": 24347344,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 393216,
+        "selected_gate_errors": 0,
+        "gate_positive": 7435549,
+        "supplied": 25165824,
+        "gate_errors": 0
+      },
+      "strict16": {
+        "true_positive": 22261173,
+        "predicted": 22261173,
+        "exact_nonzero": 22261173,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 359424,
+        "selected_gate_errors": 0,
+        "gate_positive": 6929505,
+        "supplied": 23003136,
+        "gate_errors": 506044
+      },
+      "partial16": {
+        "true_positive": 22261173,
+        "predicted": 22261173,
+        "exact_nonzero": 22261173,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 359424,
+        "selected_gate_errors": 0,
+        "gate_positive": 6929505,
+        "supplied": 23003136,
+        "gate_errors": 506044
+      }
+    },
+    "groups": {
+      "central": {
+        "columns": 1,
+        "positives": 6143760,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6143760,
+        "partial_positive": 6143760
+      },
+      "north": {
+        "columns": 1,
+        "positives": 6037699,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6037699,
+        "partial_positive": 6037699
+      },
+      "south": {
+        "columns": 1,
+        "positives": 6126682,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6126682,
+        "partial_positive": 6126682
+      },
+      "cross": {
+        "columns": 1,
+        "positives": 6039203,
+        "supplied": 6291456,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 6039203,
+        "partial_positive": 6039203
+      },
+      "opposite": {
+        "columns": 1,
+        "positives": 0,
+        "supplied": 0,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 0,
+        "partial_positive": 0,
+        "window_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 102500370,
+      "requests": 188,
+      "cached": 4,
+      "missing": 6
+    },
+    "extra_http": {
+      "body_bytes": 12582912,
+      "requests": 128
+    },
+    "details": [
+      {
+        "role": "central",
+        "n": 6143760,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "strict16": [
+            6291456,
+            0,
+            0,
+            6143760
+          ],
+          "partial16": [
+            6291456,
+            0,
+            0,
+            6143760
+          ]
+        }
+      },
+      {
+        "role": "north",
+        "n": 6037699,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6037699
+          ],
+          "strict16": [
+            4128768,
+            0,
+            0,
+            3951528
+          ],
+          "partial16": [
+            4128768,
+            0,
+            0,
+            3951528
+          ]
+        }
+      },
+      {
+        "role": "south",
+        "n": 6126682,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "strict16": [
+            6291456,
+            0,
+            0,
+            6126682
+          ],
+          "partial16": [
+            6291456,
+            0,
+            0,
+            6126682
+          ]
+        }
+      },
+      {
+        "role": "cross",
+        "n": 6039203,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "adjacent_active": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "adjacent_equal": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "strict1": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "partial1": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "strict8": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "partial8": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "strict16": [
+            6291456,
+            0,
+            0,
+            6039203
+          ],
+          "partial16": [
+            6291456,
+            0,
+            0,
+            6039203
+          ]
+        }
+      },
+      {
+        "role": "opposite",
+        "n": 0,
+        "results": {
+          "window": [
+            6291456,
+            6263121,
+            98304,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_active": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "adjacent_equal": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial1": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  }
+]

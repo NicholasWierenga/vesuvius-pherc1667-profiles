@@ -1,0 +1,345 @@
+[
+  {
+    "scan": "791",
+    "start": 2618,
+    "depth": 128,
+    "columns": 1,
+    "counts": {
+      "voxels": 2097152,
+      "positives": 2085289,
+      "tiles": 32768,
+      "valid_tiles": 32760,
+      "gate_positive": 222127,
+      "native_false_tiles": 8,
+      "native_gate_errors": 1802445
+    },
+    "methods": {
+      "window": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "carry": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "intersection": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "all_tiles": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "equality": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "erosion8": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "strict": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "partial": {
+        "true_positive": 2085289,
+        "predicted": 2086441,
+        "exact_nonzero": 2085289,
+        "errors": 1152,
+        "false_tiles": 8,
+        "hit_tiles": 32760,
+        "selected_gate_errors": 1,
+        "gate_positive": 222127,
+        "supplied": 2097152,
+        "gate_errors": 1
+      },
+      "adjacent_active": {
+        "true_positive": 2069929,
+        "predicted": 2070057,
+        "exact_nonzero": 2069929,
+        "errors": 128,
+        "false_tiles": 0,
+        "hit_tiles": 32512,
+        "selected_gate_errors": 0,
+        "gate_positive": 222099,
+        "supplied": 2080768,
+        "gate_errors": 28
+      },
+      "adjacent_equal": {
+        "true_positive": 2061865,
+        "predicted": 2061865,
+        "exact_nonzero": 2061865,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 32384,
+        "selected_gate_errors": 0,
+        "gate_positive": 222088,
+        "supplied": 2072576,
+        "gate_errors": 39
+      },
+      "strict1": {
+        "true_positive": 2045481,
+        "predicted": 2045481,
+        "exact_nonzero": 2045481,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 32128,
+        "selected_gate_errors": 0,
+        "gate_positive": 222073,
+        "supplied": 2056192,
+        "gate_errors": 54
+      },
+      "partial1": {
+        "true_positive": 2045481,
+        "predicted": 2045481,
+        "exact_nonzero": 2045481,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 32128,
+        "selected_gate_errors": 0,
+        "gate_positive": 222073,
+        "supplied": 2056192,
+        "gate_errors": 54
+      },
+      "strict8": {
+        "true_positive": 964166,
+        "predicted": 964166,
+        "exact_nonzero": 964166,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 15232,
+        "selected_gate_errors": 0,
+        "gate_positive": 220216,
+        "supplied": 974848,
+        "gate_errors": 1911
+      },
+      "partial8": {
+        "true_positive": 964166,
+        "predicted": 964166,
+        "exact_nonzero": 964166,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 15232,
+        "selected_gate_errors": 0,
+        "gate_positive": 220216,
+        "supplied": 974848,
+        "gate_errors": 1911
+      },
+      "strict16": {
+        "true_positive": 0,
+        "predicted": 0,
+        "exact_nonzero": 0,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 0,
+        "selected_gate_errors": 0,
+        "gate_positive": 0,
+        "supplied": 0,
+        "gate_errors": 222127
+      },
+      "partial16": {
+        "true_positive": 0,
+        "predicted": 0,
+        "exact_nonzero": 0,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 0,
+        "selected_gate_errors": 0,
+        "gate_positive": 0,
+        "supplied": 0,
+        "gate_errors": 222127
+      }
+    },
+    "groups": {
+      "stress": {
+        "columns": 1,
+        "positives": 2085289,
+        "supplied": 2097152,
+        "strict_errors": 1152,
+        "partial_errors": 1152,
+        "strict_positive": 2085289,
+        "partial_positive": 2085289,
+        "window_bad_columns": 1,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1,
+        "all_tiles_bad_columns": 1,
+        "equality_bad_columns": 1,
+        "erosion8_bad_columns": 1,
+        "strict_bad_columns": 1,
+        "partial_bad_columns": 1,
+        "adjacent_active_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 9830400,
+      "requests": 40,
+      "cached": 4,
+      "missing": 0
+    },
+    "extra_http": {
+      "body_bytes": 3145728,
+      "requests": 32
+    },
+    "details": [
+      {
+        "role": "stress",
+        "n": 2085289,
+        "results": {
+          "window": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "carry": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "intersection": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "all_tiles": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "equality": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "erosion8": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "strict": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "partial": [
+            2097152,
+            1152,
+            8,
+            2085289
+          ],
+          "adjacent_active": [
+            2080768,
+            128,
+            0,
+            2069929
+          ],
+          "adjacent_equal": [
+            2072576,
+            0,
+            0,
+            2061865
+          ],
+          "strict1": [
+            2056192,
+            0,
+            0,
+            2045481
+          ],
+          "partial1": [
+            2056192,
+            0,
+            0,
+            2045481
+          ],
+          "strict8": [
+            974848,
+            0,
+            0,
+            964166
+          ],
+          "partial8": [
+            974848,
+            0,
+            0,
+            964166
+          ],
+          "strict16": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial16": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  }
+]

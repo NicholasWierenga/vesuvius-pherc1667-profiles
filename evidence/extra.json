@@ -1,0 +1,2814 @@
+[
+  {
+    "scan": "791",
+    "start": 2558,
+    "depth": 384,
+    "columns": 4,
+    "counts": {
+      "voxels": 25165824,
+      "positives": 20124822,
+      "tiles": 393216,
+      "valid_tiles": 318286,
+      "gate_positive": 3940465,
+      "native_false_tiles": 74930,
+      "native_gate_errors": 20379555
+    },
+    "methods": {
+      "window": {
+        "true_positive": 20124822,
+        "predicted": 25047830,
+        "exact_nonzero": 20124822,
+        "errors": 4923008,
+        "false_tiles": 74912,
+        "hit_tiles": 318286,
+        "selected_gate_errors": 4573,
+        "gate_positive": 3940465,
+        "supplied": 25165824,
+        "gate_errors": 4573
+      },
+      "carry": {
+        "true_positive": 18289580,
+        "predicted": 18289580,
+        "exact_nonzero": 18289580,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 287598,
+        "selected_gate_errors": 0,
+        "gate_positive": 3936475,
+        "supplied": 18407424,
+        "gate_errors": 3990
+      },
+      "intersection": {
+        "true_positive": 18289580,
+        "predicted": 18289580,
+        "exact_nonzero": 18289580,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 287598,
+        "selected_gate_errors": 0,
+        "gate_positive": 3936475,
+        "supplied": 18407424,
+        "gate_errors": 3990
+      },
+      "all_tiles": {
+        "true_positive": 12551729,
+        "predicted": 12551729,
+        "exact_nonzero": 12551729,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196608,
+        "selected_gate_errors": 0,
+        "gate_positive": 2928741,
+        "supplied": 12582912,
+        "gate_errors": 1011724
+      },
+      "equality": {
+        "true_positive": 12551729,
+        "predicted": 12551729,
+        "exact_nonzero": 12551729,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196608,
+        "selected_gate_errors": 0,
+        "gate_positive": 2928741,
+        "supplied": 12582912,
+        "gate_errors": 1011724
+      },
+      "erosion8": {
+        "true_positive": 14345970,
+        "predicted": 14345970,
+        "exact_nonzero": 14345970,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 225397,
+        "selected_gate_errors": 0,
+        "gate_positive": 3515720,
+        "supplied": 14426112,
+        "gate_errors": 424745
+      },
+      "strict": {
+        "true_positive": 12551729,
+        "predicted": 12551729,
+        "exact_nonzero": 12551729,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196608,
+        "selected_gate_errors": 0,
+        "gate_positive": 2928741,
+        "supplied": 12582912,
+        "gate_errors": 1011724
+      },
+      "partial": {
+        "true_positive": 14252405,
+        "predicted": 14252405,
+        "exact_nonzero": 14252405,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 223593,
+        "selected_gate_errors": 0,
+        "gate_positive": 3490031,
+        "supplied": 14309952,
+        "gate_errors": 450434
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 20124822,
+        "supplied": 12582912,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 12551729,
+        "partial_positive": 14252405,
+        "window_bad_columns": 2
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 64,
+      "missing": 0
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 6280526,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6280526
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6280526
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6271203,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6271203
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6271203
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6190309,
+        "results": {
+          "window": [
+            6291456,
+            14336,
+            136,
+            6190309
+          ],
+          "carry": [
+            5750784,
+            0,
+            0,
+            5664123
+          ],
+          "intersection": [
+            5750784,
+            0,
+            0,
+            5664123
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            1843200,
+            0,
+            0,
+            1794241
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            1727040,
+            0,
+            0,
+            1700676
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 1382784,
+        "results": {
+          "window": [
+            6291456,
+            4908672,
+            74776,
+            1382784
+          ],
+          "carry": [
+            73728,
+            0,
+            0,
+            73728
+          ],
+          "intersection": [
+            73728,
+            0,
+            0,
+            73728
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "791",
+    "start": 3198,
+    "depth": 384,
+    "columns": 4,
+    "counts": {
+      "voxels": 25165824,
+      "positives": 20345522,
+      "tiles": 393216,
+      "valid_tiles": 322505,
+      "gate_positive": 6735587,
+      "native_false_tiles": 70711,
+      "native_gate_errors": 16768638
+    },
+    "methods": {
+      "window": {
+        "true_positive": 20345522,
+        "predicted": 24971908,
+        "exact_nonzero": 20345522,
+        "errors": 4626386,
+        "false_tiles": 70696,
+        "hit_tiles": 322505,
+        "selected_gate_errors": 663263,
+        "gate_positive": 6735587,
+        "supplied": 25165824,
+        "gate_errors": 663263
+      },
+      "carry": {
+        "true_positive": 20143602,
+        "predicted": 20598002,
+        "exact_nonzero": 20143602,
+        "errors": 454400,
+        "false_tiles": 5956,
+        "hit_tiles": 318509,
+        "selected_gate_errors": 372,
+        "gate_positive": 6735562,
+        "supplied": 20766720,
+        "gate_errors": 397
+      },
+      "intersection": {
+        "true_positive": 20143602,
+        "predicted": 20598002,
+        "exact_nonzero": 20143602,
+        "errors": 454400,
+        "false_tiles": 5956,
+        "hit_tiles": 318509,
+        "selected_gate_errors": 372,
+        "gate_positive": 6735562,
+        "supplied": 20766720,
+        "gate_errors": 397
+      },
+      "all_tiles": {
+        "true_positive": 18706136,
+        "predicted": 18706136,
+        "exact_nonzero": 18706136,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294897,
+        "selected_gate_errors": 0,
+        "gate_positive": 6727946,
+        "supplied": 18874368,
+        "gate_errors": 7641
+      },
+      "equality": {
+        "true_positive": 18706136,
+        "predicted": 18706136,
+        "exact_nonzero": 18706136,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294897,
+        "selected_gate_errors": 0,
+        "gate_positive": 6727946,
+        "supplied": 18874368,
+        "gate_errors": 7641
+      },
+      "erosion8": {
+        "true_positive": 18706136,
+        "predicted": 18706136,
+        "exact_nonzero": 18706136,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294897,
+        "selected_gate_errors": 0,
+        "gate_positive": 6727946,
+        "supplied": 18874368,
+        "gate_errors": 7641
+      },
+      "strict": {
+        "true_positive": 18706136,
+        "predicted": 18706136,
+        "exact_nonzero": 18706136,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294897,
+        "selected_gate_errors": 0,
+        "gate_positive": 6727946,
+        "supplied": 18874368,
+        "gate_errors": 7641
+      },
+      "partial": {
+        "true_positive": 18706136,
+        "predicted": 18706136,
+        "exact_nonzero": 18706136,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 294897,
+        "selected_gate_errors": 0,
+        "gate_positive": 6727946,
+        "supplied": 18874368,
+        "gate_errors": 7641
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 20345522,
+        "supplied": 18874368,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 18706136,
+        "partial_positive": 18706136,
+        "window_bad_columns": 1,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 64,
+      "missing": 0
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 6247102,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6247102
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6247102
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6249769,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6249769
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6249769
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6209265,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6209265
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6209265
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 1639386,
+        "results": {
+          "window": [
+            6291456,
+            4626386,
+            70696,
+            1639386
+          ],
+          "carry": [
+            1892352,
+            454400,
+            5956,
+            1437466
+          ],
+          "intersection": [
+            1892352,
+            454400,
+            5956,
+            1437466
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "791",
+    "start": 5374,
+    "depth": 384,
+    "columns": 4,
+    "counts": {
+      "voxels": 25165824,
+      "positives": 16314630,
+      "tiles": 393216,
+      "valid_tiles": 259237,
+      "gate_positive": 5288804,
+      "native_false_tiles": 133979,
+      "native_gate_errors": 18140557
+    },
+    "methods": {
+      "window": {
+        "true_positive": 16314630,
+        "predicted": 24959851,
+        "exact_nonzero": 16314630,
+        "errors": 8645221,
+        "false_tiles": 133976,
+        "hit_tiles": 259237,
+        "selected_gate_errors": 445435,
+        "gate_positive": 5288804,
+        "supplied": 25165824,
+        "gate_errors": 445435
+      },
+      "carry": {
+        "true_positive": 16247239,
+        "predicted": 17199297,
+        "exact_nonzero": 16247239,
+        "errors": 952058,
+        "false_tiles": 13976,
+        "hit_tiles": 257893,
+        "selected_gate_errors": 332301,
+        "gate_positive": 5242714,
+        "supplied": 17399808,
+        "gate_errors": 378391
+      },
+      "intersection": {
+        "true_positive": 14201079,
+        "predicted": 14201719,
+        "exact_nonzero": 14201079,
+        "errors": 640,
+        "false_tiles": 0,
+        "hit_tiles": 223869,
+        "selected_gate_errors": 0,
+        "gate_positive": 4757996,
+        "supplied": 14327808,
+        "gate_errors": 530808
+      },
+      "all_tiles": {
+        "true_positive": 12510035,
+        "predicted": 12510035,
+        "exact_nonzero": 12510035,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196605,
+        "selected_gate_errors": 0,
+        "gate_positive": 4140504,
+        "supplied": 12582912,
+        "gate_errors": 1148300
+      },
+      "equality": {
+        "true_positive": 12510035,
+        "predicted": 12510035,
+        "exact_nonzero": 12510035,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196605,
+        "selected_gate_errors": 0,
+        "gate_positive": 4140504,
+        "supplied": 12582912,
+        "gate_errors": 1148300
+      },
+      "erosion8": {
+        "true_positive": 12510035,
+        "predicted": 12510035,
+        "exact_nonzero": 12510035,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196605,
+        "selected_gate_errors": 0,
+        "gate_positive": 4140504,
+        "supplied": 12582912,
+        "gate_errors": 1148300
+      },
+      "strict": {
+        "true_positive": 12510035,
+        "predicted": 12510035,
+        "exact_nonzero": 12510035,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196605,
+        "selected_gate_errors": 0,
+        "gate_positive": 4140504,
+        "supplied": 12582912,
+        "gate_errors": 1148300
+      },
+      "partial": {
+        "true_positive": 12510035,
+        "predicted": 12510035,
+        "exact_nonzero": 12510035,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196605,
+        "selected_gate_errors": 0,
+        "gate_positive": 4140504,
+        "supplied": 12582912,
+        "gate_errors": 1148300
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 16314630,
+        "supplied": 12582912,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 12510035,
+        "partial_positive": 12510035,
+        "window_bad_columns": 2,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 64,
+      "missing": 8
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 6244648,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6244648
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6244648
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6265387,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6265387
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6265387
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 3804595,
+        "results": {
+          "window": [
+            6291456,
+            2353765,
+            35672,
+            3804595
+          ],
+          "carry": [
+            4816896,
+            952058,
+            13976,
+            3737204
+          ],
+          "intersection": [
+            1744896,
+            640,
+            0,
+            1691044
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 0,
+        "results": {
+          "window": [
+            6291456,
+            6291456,
+            98304,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "791",
+    "start": 6526,
+    "depth": 384,
+    "columns": 4,
+    "counts": {
+      "voxels": 25165824,
+      "positives": 13159592,
+      "tiles": 393216,
+      "valid_tiles": 209157,
+      "gate_positive": 2990020,
+      "native_false_tiles": 184059,
+      "native_gate_errors": 20972739
+    },
+    "methods": {
+      "window": {
+        "true_positive": 13159592,
+        "predicted": 25003546,
+        "exact_nonzero": 13159592,
+        "errors": 11843954,
+        "false_tiles": 184052,
+        "hit_tiles": 209157,
+        "selected_gate_errors": 634598,
+        "gate_positive": 2990020,
+        "supplied": 25165824,
+        "gate_errors": 634598
+      },
+      "carry": {
+        "true_positive": 13125672,
+        "predicted": 13703720,
+        "exact_nonzero": 13125672,
+        "errors": 578048,
+        "false_tiles": 7852,
+        "hit_tiles": 208333,
+        "selected_gate_errors": 114,
+        "gate_positive": 2990010,
+        "supplied": 13836288,
+        "gate_errors": 124
+      },
+      "intersection": {
+        "true_positive": 12450369,
+        "predicted": 12450369,
+        "exact_nonzero": 12450369,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196601,
+        "selected_gate_errors": 0,
+        "gate_positive": 2988879,
+        "supplied": 12582912,
+        "gate_errors": 1141
+      },
+      "all_tiles": {
+        "true_positive": 12450369,
+        "predicted": 12450369,
+        "exact_nonzero": 12450369,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196601,
+        "selected_gate_errors": 0,
+        "gate_positive": 2988879,
+        "supplied": 12582912,
+        "gate_errors": 1141
+      },
+      "equality": {
+        "true_positive": 12450369,
+        "predicted": 12450369,
+        "exact_nonzero": 12450369,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196601,
+        "selected_gate_errors": 0,
+        "gate_positive": 2988879,
+        "supplied": 12582912,
+        "gate_errors": 1141
+      },
+      "erosion8": {
+        "true_positive": 12450369,
+        "predicted": 12450369,
+        "exact_nonzero": 12450369,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196601,
+        "selected_gate_errors": 0,
+        "gate_positive": 2988879,
+        "supplied": 12582912,
+        "gate_errors": 1141
+      },
+      "strict": {
+        "true_positive": 12450369,
+        "predicted": 12450369,
+        "exact_nonzero": 12450369,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196601,
+        "selected_gate_errors": 0,
+        "gate_positive": 2988879,
+        "supplied": 12582912,
+        "gate_errors": 1141
+      },
+      "partial": {
+        "true_positive": 12450369,
+        "predicted": 12450369,
+        "exact_nonzero": 12450369,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196601,
+        "selected_gate_errors": 0,
+        "gate_positive": 2988879,
+        "supplied": 12582912,
+        "gate_errors": 1141
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 13159592,
+        "supplied": 12582912,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 12450369,
+        "partial_positive": 12450369,
+        "window_bad_columns": 2,
+        "carry_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 64,
+      "missing": 9
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 6184371,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6184371
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6184371
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6265998,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6265998
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6265998
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 709223,
+        "results": {
+          "window": [
+            6291456,
+            5552498,
+            85748,
+            709223
+          ],
+          "carry": [
+            1253376,
+            578048,
+            7852,
+            675303
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 0,
+        "results": {
+          "window": [
+            6291456,
+            6291456,
+            98304,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 4220,
+    "depth": 512,
+    "columns": 4,
+    "counts": {
+      "voxels": 33554432,
+      "positives": 22089478,
+      "tiles": 524288,
+      "valid_tiles": 350472,
+      "gate_positive": 4236861,
+      "native_false_tiles": 173816,
+      "native_gate_errors": 27218303
+    },
+    "methods": {
+      "window": {
+        "true_positive": 22089478,
+        "predicted": 33098757,
+        "exact_nonzero": 22089478,
+        "errors": 11009279,
+        "false_tiles": 173816,
+        "hit_tiles": 350472,
+        "selected_gate_errors": 1649080,
+        "gate_positive": 4236861,
+        "supplied": 33554432,
+        "gate_errors": 1649080
+      },
+      "carry": {
+        "true_positive": 21504874,
+        "predicted": 22531310,
+        "exact_nonzero": 21504874,
+        "errors": 1026436,
+        "false_tiles": 16040,
+        "hit_tiles": 341336,
+        "selected_gate_errors": 70681,
+        "gate_positive": 4195227,
+        "supplied": 22872064,
+        "gate_errors": 112315
+      },
+      "intersection": {
+        "true_positive": 21504874,
+        "predicted": 22531310,
+        "exact_nonzero": 21504874,
+        "errors": 1026436,
+        "false_tiles": 16040,
+        "hit_tiles": 341336,
+        "selected_gate_errors": 70681,
+        "gate_positive": 4195227,
+        "supplied": 22872064,
+        "gate_errors": 112315
+      },
+      "all_tiles": {
+        "true_positive": 16442635,
+        "predicted": 16442635,
+        "exact_nonzero": 16442635,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 262144,
+        "selected_gate_errors": 0,
+        "gate_positive": 3777361,
+        "supplied": 16777216,
+        "gate_errors": 459500
+      },
+      "equality": {
+        "true_positive": 16442635,
+        "predicted": 16442635,
+        "exact_nonzero": 16442635,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 262144,
+        "selected_gate_errors": 0,
+        "gate_positive": 3777361,
+        "supplied": 16777216,
+        "gate_errors": 459500
+      },
+      "erosion8": {
+        "true_positive": 18075732,
+        "predicted": 18075732,
+        "exact_nonzero": 18075732,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 287744,
+        "selected_gate_errors": 0,
+        "gate_positive": 3936608,
+        "supplied": 18415616,
+        "gate_errors": 300253
+      },
+      "strict": {
+        "true_positive": 16442635,
+        "predicted": 16442635,
+        "exact_nonzero": 16442635,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 262144,
+        "selected_gate_errors": 0,
+        "gate_positive": 3777361,
+        "supplied": 16777216,
+        "gate_errors": 459500
+      },
+      "partial": {
+        "true_positive": 18074975,
+        "predicted": 18074975,
+        "exact_nonzero": 18074975,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 287725,
+        "selected_gate_errors": 0,
+        "gate_positive": 3936422,
+        "supplied": 18414400,
+        "gate_errors": 300439
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 22089478,
+        "supplied": 16777216,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 16442635,
+        "partial_positive": 18074975,
+        "window_bad_columns": 2,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 65,
+      "missing": 8
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 8324586,
+        "results": {
+          "window": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "carry": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "intersection": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "all_tiles": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "equality": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "erosion8": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "strict": [
+            8388608,
+            0,
+            0,
+            8324586
+          ],
+          "partial": [
+            8388608,
+            0,
+            0,
+            8324586
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 8118049,
+        "results": {
+          "window": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "carry": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "intersection": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "all_tiles": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "equality": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "erosion8": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "strict": [
+            8388608,
+            0,
+            0,
+            8118049
+          ],
+          "partial": [
+            8388608,
+            0,
+            0,
+            8118049
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 5646843,
+        "results": {
+          "window": [
+            8388608,
+            2735300,
+            42744,
+            5646843
+          ],
+          "carry": [
+            6094848,
+            1026436,
+            16040,
+            5062239
+          ],
+          "intersection": [
+            6094848,
+            1026436,
+            16040,
+            5062239
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            1638400,
+            0,
+            0,
+            1633097
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            1637184,
+            0,
+            0,
+            1632340
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 0,
+        "results": {
+          "window": [
+            8388608,
+            8273979,
+            131072,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 7676,
+    "depth": 384,
+    "columns": 4,
+    "counts": {
+      "voxels": 25165824,
+      "positives": 14076295,
+      "tiles": 393216,
+      "valid_tiles": 224526,
+      "gate_positive": 2906752,
+      "native_false_tiles": 168690,
+      "native_gate_errors": 20995447
+    },
+    "methods": {
+      "window": {
+        "true_positive": 14076295,
+        "predicted": 24871003,
+        "exact_nonzero": 14076295,
+        "errors": 10794708,
+        "false_tiles": 168688,
+        "hit_tiles": 224526,
+        "selected_gate_errors": 685500,
+        "gate_positive": 2906752,
+        "supplied": 25165824,
+        "gate_errors": 685500
+      },
+      "carry": {
+        "true_positive": 13963154,
+        "predicted": 14746956,
+        "exact_nonzero": 13963154,
+        "errors": 783802,
+        "false_tiles": 12248,
+        "hit_tiles": 222758,
+        "selected_gate_errors": 54601,
+        "gate_positive": 2898961,
+        "supplied": 15040512,
+        "gate_errors": 62392
+      },
+      "intersection": {
+        "true_positive": 13807517,
+        "predicted": 14378343,
+        "exact_nonzero": 13807517,
+        "errors": 570826,
+        "false_tiles": 8920,
+        "hit_tiles": 220326,
+        "selected_gate_errors": 40008,
+        "gate_positive": 2887221,
+        "supplied": 14671872,
+        "gate_errors": 59539
+      },
+      "all_tiles": {
+        "true_positive": 12289608,
+        "predicted": 12289608,
+        "exact_nonzero": 12289608,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196606,
+        "selected_gate_errors": 0,
+        "gate_positive": 2775779,
+        "supplied": 12582912,
+        "gate_errors": 130973
+      },
+      "equality": {
+        "true_positive": 12289608,
+        "predicted": 12289608,
+        "exact_nonzero": 12289608,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196606,
+        "selected_gate_errors": 0,
+        "gate_positive": 2775779,
+        "supplied": 12582912,
+        "gate_errors": 130973
+      },
+      "erosion8": {
+        "true_positive": 12289608,
+        "predicted": 12289608,
+        "exact_nonzero": 12289608,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196606,
+        "selected_gate_errors": 0,
+        "gate_positive": 2775779,
+        "supplied": 12582912,
+        "gate_errors": 130973
+      },
+      "strict": {
+        "true_positive": 12289608,
+        "predicted": 12289608,
+        "exact_nonzero": 12289608,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196606,
+        "selected_gate_errors": 0,
+        "gate_positive": 2775779,
+        "supplied": 12582912,
+        "gate_errors": 130973
+      },
+      "partial": {
+        "true_positive": 12289608,
+        "predicted": 12289608,
+        "exact_nonzero": 12289608,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 196606,
+        "selected_gate_errors": 0,
+        "gate_positive": 2775779,
+        "supplied": 12582912,
+        "gate_errors": 130973
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 14076295,
+        "supplied": 12582912,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 12289608,
+        "partial_positive": 12289608,
+        "window_bad_columns": 2,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 57,
+      "missing": 7
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 6160663,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6160663
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6160663
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 6128945,
+        "results": {
+          "window": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "carry": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "intersection": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "all_tiles": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "equality": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "erosion8": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "strict": [
+            6291456,
+            0,
+            0,
+            6128945
+          ],
+          "partial": [
+            6291456,
+            0,
+            0,
+            6128945
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 1786687,
+        "results": {
+          "window": [
+            6291456,
+            4504093,
+            70384,
+            1786687
+          ],
+          "carry": [
+            2457600,
+            783802,
+            12248,
+            1673546
+          ],
+          "intersection": [
+            2088960,
+            570826,
+            8920,
+            1517909
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 0,
+        "results": {
+          "window": [
+            6291456,
+            6290615,
+            98304,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 13564,
+    "depth": 128,
+    "columns": 4,
+    "counts": {
+      "voxels": 8388608,
+      "positives": 4497536,
+      "tiles": 131072,
+      "valid_tiles": 72040,
+      "gate_positive": 1241924,
+      "native_false_tiles": 59032,
+      "native_gate_errors": 6492155
+    },
+    "methods": {
+      "window": {
+        "true_positive": 4497536,
+        "predicted": 8254226,
+        "exact_nonzero": 4497536,
+        "errors": 3756690,
+        "false_tiles": 59032,
+        "hit_tiles": 72040,
+        "selected_gate_errors": 492139,
+        "gate_positive": 1241924,
+        "supplied": 8388608,
+        "gate_errors": 492139
+      },
+      "carry": {
+        "true_positive": 4497536,
+        "predicted": 4884061,
+        "exact_nonzero": 4497536,
+        "errors": 386525,
+        "false_tiles": 6040,
+        "hit_tiles": 72040,
+        "selected_gate_errors": 24109,
+        "gate_positive": 1241924,
+        "supplied": 4997120,
+        "gate_errors": 24109
+      },
+      "intersection": {
+        "true_positive": 4130460,
+        "predicted": 4130460,
+        "exact_nonzero": 4130460,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 66304,
+        "selected_gate_errors": 0,
+        "gate_positive": 1218584,
+        "supplied": 4243456,
+        "gate_errors": 23340
+      },
+      "all_tiles": {
+        "true_positive": 4081309,
+        "predicted": 4081309,
+        "exact_nonzero": 4081309,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 65536,
+        "selected_gate_errors": 0,
+        "gate_positive": 1215585,
+        "supplied": 4194304,
+        "gate_errors": 26339
+      },
+      "equality": {
+        "true_positive": 4081309,
+        "predicted": 4081309,
+        "exact_nonzero": 4081309,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 65536,
+        "selected_gate_errors": 0,
+        "gate_positive": 1215585,
+        "supplied": 4194304,
+        "gate_errors": 26339
+      },
+      "erosion8": {
+        "true_positive": 4081309,
+        "predicted": 4081309,
+        "exact_nonzero": 4081309,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 65536,
+        "selected_gate_errors": 0,
+        "gate_positive": 1215585,
+        "supplied": 4194304,
+        "gate_errors": 26339
+      },
+      "strict": {
+        "true_positive": 4081309,
+        "predicted": 4081309,
+        "exact_nonzero": 4081309,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 65536,
+        "selected_gate_errors": 0,
+        "gate_positive": 1215585,
+        "supplied": 4194304,
+        "gate_errors": 26339
+      },
+      "partial": {
+        "true_positive": 4081309,
+        "predicted": 4081309,
+        "exact_nonzero": 4081309,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 65536,
+        "selected_gate_errors": 0,
+        "gate_positive": 1215585,
+        "supplied": 4194304,
+        "gate_errors": 26339
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 4497536,
+        "supplied": 4194304,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 4081309,
+        "partial_positive": 4081309,
+        "window_bad_columns": 2,
+        "carry_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 41,
+      "missing": 5
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 2057909,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            2057909
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            2057909
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 2023400,
+        "results": {
+          "window": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "carry": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "intersection": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "all_tiles": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "equality": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "erosion8": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "strict": [
+            2097152,
+            0,
+            0,
+            2023400
+          ],
+          "partial": [
+            2097152,
+            0,
+            0,
+            2023400
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 416227,
+        "results": {
+          "window": [
+            2097152,
+            1659815,
+            26264,
+            416227
+          ],
+          "carry": [
+            802816,
+            386525,
+            6040,
+            416227
+          ],
+          "intersection": [
+            49152,
+            0,
+            0,
+            49151
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 0,
+        "results": {
+          "window": [
+            2097152,
+            2096875,
+            32768,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scan": "324",
+    "start": 17148,
+    "depth": 256,
+    "columns": 4,
+    "counts": {
+      "voxels": 16777216,
+      "positives": 8949475,
+      "tiles": 262144,
+      "valid_tiles": 140720,
+      "gate_positive": 1343655,
+      "native_false_tiles": 121424,
+      "native_gate_errors": 14873371
+    },
+    "methods": {
+      "window": {
+        "true_positive": 8949475,
+        "predicted": 16716203,
+        "exact_nonzero": 8949475,
+        "errors": 7766728,
+        "false_tiles": 121424,
+        "hit_tiles": 140720,
+        "selected_gate_errors": 532154,
+        "gate_positive": 1343655,
+        "supplied": 16777216,
+        "gate_errors": 532154
+      },
+      "carry": {
+        "true_positive": 8639211,
+        "predicted": 8954591,
+        "exact_nonzero": 8639211,
+        "errors": 315380,
+        "false_tiles": 4928,
+        "hit_tiles": 135872,
+        "selected_gate_errors": 22817,
+        "gate_positive": 1320907,
+        "supplied": 9011200,
+        "gate_errors": 45565
+      },
+      "intersection": {
+        "true_positive": 8639211,
+        "predicted": 8954591,
+        "exact_nonzero": 8639211,
+        "errors": 315380,
+        "false_tiles": 4928,
+        "hit_tiles": 135872,
+        "selected_gate_errors": 22817,
+        "gate_positive": 1320907,
+        "supplied": 9011200,
+        "gate_errors": 45565
+      },
+      "all_tiles": {
+        "true_positive": 8332025,
+        "predicted": 8332025,
+        "exact_nonzero": 8332025,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131072,
+        "selected_gate_errors": 0,
+        "gate_positive": 1298854,
+        "supplied": 8388608,
+        "gate_errors": 44801
+      },
+      "equality": {
+        "true_positive": 8332025,
+        "predicted": 8332025,
+        "exact_nonzero": 8332025,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131072,
+        "selected_gate_errors": 0,
+        "gate_positive": 1298854,
+        "supplied": 8388608,
+        "gate_errors": 44801
+      },
+      "erosion8": {
+        "true_positive": 8332025,
+        "predicted": 8332025,
+        "exact_nonzero": 8332025,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131072,
+        "selected_gate_errors": 0,
+        "gate_positive": 1298854,
+        "supplied": 8388608,
+        "gate_errors": 44801
+      },
+      "strict": {
+        "true_positive": 8332025,
+        "predicted": 8332025,
+        "exact_nonzero": 8332025,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131072,
+        "selected_gate_errors": 0,
+        "gate_positive": 1298854,
+        "supplied": 8388608,
+        "gate_errors": 44801
+      },
+      "partial": {
+        "true_positive": 8332025,
+        "predicted": 8332025,
+        "exact_nonzero": 8332025,
+        "errors": 0,
+        "false_tiles": 0,
+        "hit_tiles": 131072,
+        "selected_gate_errors": 0,
+        "gate_positive": 1298854,
+        "supplied": 8388608,
+        "gate_errors": 44801
+      }
+    },
+    "groups": {
+      "original": {
+        "columns": 4,
+        "positives": 8949475,
+        "supplied": 8388608,
+        "strict_errors": 0,
+        "partial_errors": 0,
+        "strict_positive": 8332025,
+        "partial_positive": 8332025,
+        "window_bad_columns": 2,
+        "carry_bad_columns": 1,
+        "intersection_bad_columns": 1
+      }
+    },
+    "http": {
+      "body_bytes": 0,
+      "requests": 0,
+      "cached": 49,
+      "missing": 6
+    },
+    "extra_http": {},
+    "details": [
+      {
+        "role": "original",
+        "n": 4144666,
+        "results": {
+          "window": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "carry": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "intersection": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "all_tiles": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "equality": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "erosion8": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "strict": [
+            4194304,
+            0,
+            0,
+            4144666
+          ],
+          "partial": [
+            4194304,
+            0,
+            0,
+            4144666
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 4187359,
+        "results": {
+          "window": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "carry": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "intersection": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "all_tiles": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "equality": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "erosion8": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "strict": [
+            4194304,
+            0,
+            0,
+            4187359
+          ],
+          "partial": [
+            4194304,
+            0,
+            0,
+            4187359
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 617450,
+        "results": {
+          "window": [
+            4194304,
+            3576647,
+            55888,
+            617450
+          ],
+          "carry": [
+            622592,
+            315380,
+            4928,
+            307186
+          ],
+          "intersection": [
+            622592,
+            315380,
+            4928,
+            307186
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "role": "original",
+        "n": 0,
+        "results": {
+          "window": [
+            4194304,
+            4190081,
+            65536,
+            0
+          ],
+          "carry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "intersection": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_tiles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "equality": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "erosion8": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partial": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  }
+]

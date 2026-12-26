@@ -1,0 +1,924 @@
+{
+  "unit": "mm",
+  "notes": [
+    "Sum consecutive, unrounded XYZ edge lengths within each row. Require both endpoint profiles.",
+    "Complete requires all nine offset tiles. Distinct also requires nine different rounded voxels.",
+    "Unique centers excludes all sites with repeated scan-specific rounded centers.",
+    "Guard-only edges pass guard and fail default. Both-endpoints also requires default to fail at each end.",
+    "Rows can overlap. Lengths do not measure unique material or area. The actual gaps lack masked truth."
+  ],
+  "trace_mm": 1012.540836,
+  "repeated_native_xyz": 0,
+  "repeated_rounded_centers": 32,
+  "repeated_rounded_edges": 11,
+  "totals": {
+    "axial": {
+      "complete": {
+        "guard": 951.556887,
+        "default": 957.098709,
+        "union": 972.613236,
+        "intersection": 936.042359,
+        "guard_only": 15.514527,
+        "default_only": 21.05635,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 15.364034,
+        "default_only_both_endpoints": 20.017427,
+        "net_guard_minus_default": -5.541822,
+        "union_minus_default": 15.514527
+      },
+      "distinct": {
+        "guard": 951.556887,
+        "default": 957.098709,
+        "union": 972.613236,
+        "intersection": 936.042359,
+        "guard_only": 15.514527,
+        "default_only": 21.05635,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 15.364034,
+        "default_only_both_endpoints": 20.017427,
+        "net_guard_minus_default": -5.541822,
+        "union_minus_default": 15.514527
+      },
+      "unique_centers": {
+        "guard": 947.253665,
+        "default": 952.795488,
+        "union": 968.310015,
+        "intersection": 931.739138,
+        "guard_only": 15.514527,
+        "default_only": 21.05635,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 15.364034,
+        "default_only_both_endpoints": 20.017427,
+        "net_guard_minus_default": -5.541822,
+        "union_minus_default": 15.514527
+      },
+      "distinct_positive_center": {
+        "guard": 916.567566,
+        "default": 922.428519,
+        "union": 936.904648,
+        "intersection": 902.091437,
+        "guard_only": 14.476129,
+        "default_only": 20.337082,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 14.325636,
+        "default_only_both_endpoints": 19.298159,
+        "net_guard_minus_default": -5.860953,
+        "union_minus_default": 14.476129
+      }
+    },
+    "normal": {
+      "complete": {
+        "guard": 949.60911,
+        "default": 956.424141,
+        "union": 971.983864,
+        "intersection": 934.049388,
+        "guard_only": 15.559723,
+        "default_only": 22.374754,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 15.439334,
+        "default_only_both_endpoints": 20.776673,
+        "net_guard_minus_default": -6.815031,
+        "union_minus_default": 15.559723
+      },
+      "distinct": {
+        "guard": 368.685185,
+        "default": 371.60528,
+        "union": 376.556075,
+        "intersection": 363.73439,
+        "guard_only": 4.950795,
+        "default_only": 7.87089,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 4.905645,
+        "default_only_both_endpoints": 7.031777,
+        "net_guard_minus_default": -2.920094,
+        "union_minus_default": 4.950795
+      },
+      "unique_centers": {
+        "guard": 945.305889,
+        "default": 952.12092,
+        "union": 967.680642,
+        "intersection": 929.746166,
+        "guard_only": 15.559723,
+        "default_only": 22.374754,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 15.439334,
+        "default_only_both_endpoints": 20.776673,
+        "net_guard_minus_default": -6.815031,
+        "union_minus_default": 15.559723
+      },
+      "distinct_positive_center": {
+        "guard": 354.48802,
+        "default": 357.459466,
+        "union": 362.079184,
+        "intersection": 349.868302,
+        "guard_only": 4.619718,
+        "default_only": 7.591163,
+        "mixed": 0.0,
+        "guard_only_both_endpoints": 4.574568,
+        "default_only_both_endpoints": 6.752051,
+        "net_guard_minus_default": -2.971445,
+        "union_minus_default": 4.619718
+      }
+    }
+  },
+  "rows": [
+    {
+      "segment": "20231210132040",
+      "scan": "791",
+      "pitch_um": 7.91,
+      "sites": 2114,
+      "within_row_repeat_centers": 0,
+      "mm": 83.464677,
+      "max_step_over_median": 1.001414,
+      "axial": {
+        "complete": {
+          "guard": 83.464677,
+          "default": 83.464677,
+          "union": 83.464677,
+          "intersection": 83.464677,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 83.464677,
+          "default": 83.464677,
+          "union": 83.464677,
+          "intersection": 83.464677,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 83.385672,
+          "default": 83.385672,
+          "union": 83.385672,
+          "intersection": 83.385672,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 81.489705,
+          "default": 81.489705,
+          "union": 81.489705,
+          "intersection": 81.489705,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      },
+      "normal": {
+        "complete": {
+          "guard": 83.464677,
+          "default": 83.464677,
+          "union": 83.464677,
+          "intersection": 83.464677,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 31.402078,
+          "default": 31.402078,
+          "union": 31.402078,
+          "intersection": 31.402078,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 83.385672,
+          "default": 83.385672,
+          "union": 83.385672,
+          "intersection": 83.385672,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 30.454199,
+          "default": 30.454199,
+          "union": 30.454199,
+          "intersection": 30.454199,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      }
+    },
+    {
+      "segment": "20240304141531",
+      "scan": "791",
+      "pitch_um": 7.91,
+      "sites": 4636,
+      "within_row_repeat_centers": 0,
+      "mm": 193.390366,
+      "max_step_over_median": 1.001708,
+      "axial": {
+        "complete": {
+          "guard": 193.390366,
+          "default": 193.390366,
+          "union": 193.390366,
+          "intersection": 193.390366,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 193.390366,
+          "default": 193.390366,
+          "union": 193.390366,
+          "intersection": 193.390366,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 192.555533,
+          "default": 192.555533,
+          "union": 192.555533,
+          "intersection": 192.555533,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 191.819365,
+          "default": 191.819365,
+          "union": 191.819365,
+          "intersection": 191.819365,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      },
+      "normal": {
+        "complete": {
+          "guard": 193.390366,
+          "default": 193.390366,
+          "union": 193.390366,
+          "intersection": 193.390366,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 69.332287,
+          "default": 69.332287,
+          "union": 69.332287,
+          "intersection": 69.332287,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 192.555533,
+          "default": 192.555533,
+          "union": 192.555533,
+          "intersection": 192.555533,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 68.469034,
+          "default": 68.469034,
+          "union": 68.469034,
+          "intersection": 68.469034,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      }
+    },
+    {
+      "segment": "20240304144031",
+      "scan": "791",
+      "pitch_um": 7.91,
+      "sites": 5808,
+      "within_row_repeat_centers": 0,
+      "mm": 235.798724,
+      "max_step_over_median": 1.001599,
+      "axial": {
+        "complete": {
+          "guard": 235.798724,
+          "default": 235.798724,
+          "union": 235.798724,
+          "intersection": 235.798724,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 235.798724,
+          "default": 235.798724,
+          "union": 235.798724,
+          "intersection": 235.798724,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 233.727744,
+          "default": 233.727744,
+          "union": 233.727744,
+          "intersection": 233.727744,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 228.125643,
+          "default": 228.125643,
+          "union": 228.125643,
+          "intersection": 228.125643,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      },
+      "normal": {
+        "complete": {
+          "guard": 235.798724,
+          "default": 235.798724,
+          "union": 235.798724,
+          "intersection": 235.798724,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 88.319105,
+          "default": 88.319105,
+          "union": 88.319105,
+          "intersection": 88.319105,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 233.727744,
+          "default": 233.727744,
+          "union": 233.727744,
+          "intersection": 233.727744,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 85.641231,
+          "default": 85.641231,
+          "union": 85.641231,
+          "intersection": 85.641231,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      }
+    },
+    {
+      "segment": "20240304161941",
+      "scan": "791",
+      "pitch_um": 7.91,
+      "sites": 6054,
+      "within_row_repeat_centers": 0,
+      "mm": 241.823041,
+      "max_step_over_median": 1.002369,
+      "axial": {
+        "complete": {
+          "guard": 217.530141,
+          "default": 238.58649,
+          "union": 238.58649,
+          "intersection": 217.530141,
+          "guard_only": 0.0,
+          "default_only": 21.05635,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 20.017427,
+          "net_guard_minus_default": -21.05635,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 217.530141,
+          "default": 238.58649,
+          "union": 238.58649,
+          "intersection": 217.530141,
+          "guard_only": 0.0,
+          "default_only": 21.05635,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 20.017427,
+          "net_guard_minus_default": -21.05635,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 216.211737,
+          "default": 237.268086,
+          "union": 237.268086,
+          "intersection": 216.211737,
+          "guard_only": 0.0,
+          "default_only": 21.05635,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 20.017427,
+          "net_guard_minus_default": -21.05635,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 211.216954,
+          "default": 231.554036,
+          "union": 231.554036,
+          "intersection": 211.216954,
+          "guard_only": 0.0,
+          "default_only": 20.337082,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 19.298159,
+          "net_guard_minus_default": -20.337082,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 17,
+          "longest_mm": 4.834221
+        }
+      },
+      "normal": {
+        "complete": {
+          "guard": 215.612413,
+          "default": 237.987167,
+          "union": 237.987167,
+          "intersection": 215.612413,
+          "guard_only": 0.0,
+          "default_only": 22.374754,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 20.776673,
+          "net_guard_minus_default": -22.374754,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 97.366165,
+          "default": 105.237054,
+          "union": 105.237054,
+          "intersection": 97.366165,
+          "guard_only": 0.0,
+          "default_only": 7.87089,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 7.031777,
+          "net_guard_minus_default": -7.87089,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 214.294009,
+          "default": 236.668763,
+          "union": 236.668763,
+          "intersection": 214.294009,
+          "guard_only": 0.0,
+          "default_only": 22.374754,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 20.776673,
+          "net_guard_minus_default": -22.374754,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 94.289502,
+          "default": 101.880665,
+          "union": 101.880665,
+          "intersection": 94.289502,
+          "guard_only": 0.0,
+          "default_only": 7.591163,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 6.752051,
+          "net_guard_minus_default": -7.591163,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 16,
+          "longest_mm": 4.834221
+        }
+      }
+    },
+    {
+      "segment": "20231122192640",
+      "scan": "324",
+      "pitch_um": 3.24,
+      "sites": 7686,
+      "within_row_repeat_centers": 0,
+      "mm": 115.638195,
+      "max_step_over_median": 1.000064,
+      "axial": {
+        "complete": {
+          "guard": 78.947145,
+          "default": 63.432618,
+          "union": 78.947145,
+          "intersection": 63.432618,
+          "guard_only": 15.514527,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 15.364034,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 15.514527,
+          "union_minus_default": 15.514527
+        },
+        "distinct": {
+          "guard": 78.947145,
+          "default": 63.432618,
+          "union": 78.947145,
+          "intersection": 63.432618,
+          "guard_only": 15.514527,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 15.364034,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 15.514527,
+          "union_minus_default": 15.514527
+        },
+        "unique_centers": {
+          "guard": 78.947145,
+          "default": 63.432618,
+          "union": 78.947145,
+          "intersection": 63.432618,
+          "guard_only": 15.514527,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 15.364034,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 15.514527,
+          "union_minus_default": 15.514527
+        },
+        "distinct_positive_center": {
+          "guard": 73.544377,
+          "default": 59.068247,
+          "union": 73.544377,
+          "intersection": 59.068247,
+          "guard_only": 14.476129,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 14.325636,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 14.476129,
+          "union_minus_default": 14.476129
+        },
+        "guard_only_runs": {
+          "runs": 9,
+          "longest_mm": 2.091489
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      },
+      "normal": {
+        "complete": {
+          "guard": 78.917096,
+          "default": 63.357373,
+          "union": 78.917096,
+          "intersection": 63.357373,
+          "guard_only": 15.559723,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 15.439334,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 15.559723,
+          "union_minus_default": 15.559723
+        },
+        "distinct": {
+          "guard": 28.141743,
+          "default": 23.190947,
+          "union": 28.141743,
+          "intersection": 23.190947,
+          "guard_only": 4.950795,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 4.905645,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 4.950795,
+          "union_minus_default": 4.950795
+        },
+        "unique_centers": {
+          "guard": 78.917096,
+          "default": 63.357373,
+          "union": 78.917096,
+          "intersection": 63.357373,
+          "guard_only": 15.559723,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 15.439334,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 15.559723,
+          "union_minus_default": 15.559723
+        },
+        "distinct_positive_center": {
+          "guard": 26.064903,
+          "default": 21.445185,
+          "union": 26.064903,
+          "intersection": 21.445185,
+          "guard_only": 4.619718,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 4.574568,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 4.619718,
+          "union_minus_default": 4.619718
+        },
+        "guard_only_runs": {
+          "runs": 8,
+          "longest_mm": 2.196812
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      }
+    },
+    {
+      "segment": "20231111135340",
+      "scan": "324",
+      "pitch_um": 3.24,
+      "sites": 8851,
+      "within_row_repeat_centers": 0,
+      "mm": 142.425834,
+      "max_step_over_median": 1.000973,
+      "axial": {
+        "complete": {
+          "guard": 142.425834,
+          "default": 142.425834,
+          "union": 142.425834,
+          "intersection": 142.425834,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 142.425834,
+          "default": 142.425834,
+          "union": 142.425834,
+          "intersection": 142.425834,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 142.425834,
+          "default": 142.425834,
+          "union": 142.425834,
+          "intersection": 142.425834,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 130.371522,
+          "default": 130.371522,
+          "union": 130.371522,
+          "intersection": 130.371522,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      },
+      "normal": {
+        "complete": {
+          "guard": 142.425834,
+          "default": 142.425834,
+          "union": 142.425834,
+          "intersection": 142.425834,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct": {
+          "guard": 54.123809,
+          "default": 54.123809,
+          "union": 54.123809,
+          "intersection": 54.123809,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "unique_centers": {
+          "guard": 142.425834,
+          "default": 142.425834,
+          "union": 142.425834,
+          "intersection": 142.425834,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "distinct_positive_center": {
+          "guard": 49.569152,
+          "default": 49.569152,
+          "union": 49.569152,
+          "intersection": 49.569152,
+          "guard_only": 0.0,
+          "default_only": 0.0,
+          "mixed": 0.0,
+          "guard_only_both_endpoints": 0.0,
+          "default_only_both_endpoints": 0.0,
+          "net_guard_minus_default": 0.0,
+          "union_minus_default": 0.0
+        },
+        "guard_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        },
+        "default_only_runs": {
+          "runs": 0,
+          "longest_mm": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "villa": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "overlay": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "threshold": 0.25,
+  "tile": 8,
+  "cube_parity": [
+    {
+      "points": 32768,
+      "non_air": 6938,
+      "tile": 32768
+    }
+  ],
+  "rows": [
+    {
+      "segment": "20231210132040",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "sites": 2114,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 2114
+        },
+        "original": {
+          "accepted": 1860,
+          "declined": 254
+        },
+        "window": {
+          "accepted": 1180,
+          "declined": 934
+        },
+        "guard": {
+          "accepted": 1180,
+          "declined": 934
+        },
+        "default": {
+          "accepted": 1180,
+          "declined": 934
+        },
+        "wide": {
+          "accepted": 1180,
+          "declined": 934
+        },
+        "union": {
+          "accepted": 1180,
+          "declined": 934
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20240304141531",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "sites": 4636,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 4636
+        },
+        "original": {
+          "accepted": 4475,
+          "declined": 161
+        },
+        "window": {
+          "accepted": 3717,
+          "declined": 919
+        },
+        "guard": {
+          "accepted": 3717,
+          "declined": 919
+        },
+        "default": {
+          "accepted": 3717,
+          "declined": 919
+        },
+        "wide": {
+          "accepted": 3717,
+          "declined": 919
+        },
+        "union": {
+          "accepted": 3717,
+          "declined": 919
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20240304144031",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "sites": 5808,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 5808
+        },
+        "original": {
+          "accepted": 5264,
+          "declined": 544
+        },
+        "window": {
+          "accepted": 3886,
+          "declined": 1922
+        },
+        "guard": {
+          "accepted": 3886,
+          "declined": 1922
+        },
+        "default": {
+          "accepted": 3886,
+          "declined": 1922
+        },
+        "wide": {
+          "accepted": 3886,
+          "declined": 1922
+        },
+        "union": {
+          "accepted": 3886,
+          "declined": 1922
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20240304161941",
+      "scan": "791",
+      "z": 4414,
+      "control": false,
+      "sites": 6054,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 6054
+        },
+        "original": {
+          "accepted": 5418,
+          "declined": 636
+        },
+        "window": {
+          "accepted": 3974,
+          "declined": 2080
+        },
+        "guard": {
+          "accepted": 3570,
+          "declined": 2484
+        },
+        "default": {
+          "accepted": 3920,
+          "declined": 2134
+        },
+        "wide": {
+          "accepted": 3920,
+          "declined": 2134
+        },
+        "union": {
+          "accepted": 3920,
+          "declined": 2134
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20231122192640",
+      "scan": "324",
+      "z": 2755,
+      "control": false,
+      "sites": 7686,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 7686
+        },
+        "original": {
+          "accepted": 6858,
+          "declined": 828
+        },
+        "window": {
+          "accepted": 1875,
+          "declined": 5811
+        },
+        "guard": {
+          "accepted": 1681,
+          "declined": 6005
+        },
+        "default": {
+          "accepted": 1398,
+          "declined": 6288
+        },
+        "wide": {
+          "accepted": 1685,
+          "declined": 6001
+        },
+        "union": {
+          "accepted": 1681,
+          "declined": 6005
+        },
+        "union_vs_default": {
+          "extra": 283,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 3,
+          "lost": 7
+        }
+      }
+    },
+    {
+      "segment": "20231111135340",
+      "scan": "324",
+      "z": 11196,
+      "control": false,
+      "sites": 8851,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 8851
+        },
+        "original": {
+          "accepted": 7457,
+          "declined": 1394
+        },
+        "window": {
+          "accepted": 3917,
+          "declined": 4934
+        },
+        "guard": {
+          "accepted": 3917,
+          "declined": 4934
+        },
+        "default": {
+          "accepted": 3917,
+          "declined": 4934
+        },
+        "wide": {
+          "accepted": 3917,
+          "declined": 4934
+        },
+        "union": {
+          "accepted": 3917,
+          "declined": 4934
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20231210132040",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "sites": 2114,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 2114,
+          "extra": 0,
+          "missed": 1089
+        },
+        "original": {
+          "accepted": 1957,
+          "declined": 157,
+          "extra": 868,
+          "missed": 0
+        },
+        "window": {
+          "accepted": 1089,
+          "declined": 1025,
+          "extra": 0,
+          "missed": 0
+        },
+        "guard": {
+          "accepted": 1089,
+          "declined": 1025,
+          "extra": 0,
+          "missed": 0
+        },
+        "default": {
+          "accepted": 1089,
+          "declined": 1025,
+          "extra": 0,
+          "missed": 0
+        },
+        "wide": {
+          "accepted": 1089,
+          "declined": 1025,
+          "extra": 0,
+          "missed": 0
+        },
+        "union": {
+          "accepted": 1089,
+          "declined": 1025,
+          "extra": 0,
+          "missed": 0
+        },
+        "target": {
+          "accepted": 1089,
+          "declined": 1025,
+          "extra": 0,
+          "missed": 0
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20240304141531",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "sites": 4636,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 4636,
+          "extra": 0,
+          "missed": 4046
+        },
+        "original": {
+          "accepted": 4583,
+          "declined": 53,
+          "extra": 537,
+          "missed": 0
+        },
+        "window": {
+          "accepted": 4046,
+          "declined": 590,
+          "extra": 0,
+          "missed": 0
+        },
+        "guard": {
+          "accepted": 4046,
+          "declined": 590,
+          "extra": 0,
+          "missed": 0
+        },
+        "default": {
+          "accepted": 4046,
+          "declined": 590,
+          "extra": 0,
+          "missed": 0
+        },
+        "wide": {
+          "accepted": 4046,
+          "declined": 590,
+          "extra": 0,
+          "missed": 0
+        },
+        "union": {
+          "accepted": 4046,
+          "declined": 590,
+          "extra": 0,
+          "missed": 0
+        },
+        "target": {
+          "accepted": 4046,
+          "declined": 590,
+          "extra": 0,
+          "missed": 0
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20240304144031",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "sites": 5808,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 5808,
+          "extra": 0,
+          "missed": 5291
+        },
+        "original": {
+          "accepted": 5770,
+          "declined": 38,
+          "extra": 479,
+          "missed": 0
+        },
+        "window": {
+          "accepted": 5291,
+          "declined": 517,
+          "extra": 0,
+          "missed": 0
+        },
+        "guard": {
+          "accepted": 5291,
+          "declined": 517,
+          "extra": 0,
+          "missed": 0
+        },
+        "default": {
+          "accepted": 5291,
+          "declined": 517,
+          "extra": 0,
+          "missed": 0
+        },
+        "wide": {
+          "accepted": 5291,
+          "declined": 517,
+          "extra": 0,
+          "missed": 0
+        },
+        "union": {
+          "accepted": 5291,
+          "declined": 517,
+          "extra": 0,
+          "missed": 0
+        },
+        "target": {
+          "accepted": 5291,
+          "declined": 517,
+          "extra": 0,
+          "missed": 0
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20240304161941",
+      "scan": "791",
+      "z": 3902,
+      "control": true,
+      "sites": 6054,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 6054,
+          "extra": 0,
+          "missed": 5068
+        },
+        "original": {
+          "accepted": 5959,
+          "declined": 95,
+          "extra": 891,
+          "missed": 0
+        },
+        "window": {
+          "accepted": 5068,
+          "declined": 986,
+          "extra": 0,
+          "missed": 0
+        },
+        "guard": {
+          "accepted": 4950,
+          "declined": 1104,
+          "extra": 0,
+          "missed": 118
+        },
+        "default": {
+          "accepted": 5068,
+          "declined": 986,
+          "extra": 0,
+          "missed": 0
+        },
+        "wide": {
+          "accepted": 5068,
+          "declined": 986,
+          "extra": 0,
+          "missed": 0
+        },
+        "union": {
+          "accepted": 5068,
+          "declined": 986,
+          "extra": 0,
+          "missed": 0
+        },
+        "target": {
+          "accepted": 5068,
+          "declined": 986,
+          "extra": 0,
+          "missed": 0
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20231122192640",
+      "scan": "324",
+      "z": 3516,
+      "control": true,
+      "sites": 7686,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 7686,
+          "extra": 0,
+          "missed": 2860
+        },
+        "original": {
+          "accepted": 6414,
+          "declined": 1272,
+          "extra": 3554,
+          "missed": 0
+        },
+        "window": {
+          "accepted": 2860,
+          "declined": 4826,
+          "extra": 0,
+          "missed": 0
+        },
+        "guard": {
+          "accepted": 2860,
+          "declined": 4826,
+          "extra": 0,
+          "missed": 0
+        },
+        "default": {
+          "accepted": 2683,
+          "declined": 5003,
+          "extra": 0,
+          "missed": 177
+        },
+        "wide": {
+          "accepted": 2860,
+          "declined": 4826,
+          "extra": 0,
+          "missed": 0
+        },
+        "union": {
+          "accepted": 2860,
+          "declined": 4826,
+          "extra": 0,
+          "missed": 0
+        },
+        "target": {
+          "accepted": 2860,
+          "declined": 4826,
+          "extra": 0,
+          "missed": 0
+        },
+        "union_vs_default": {
+          "extra": 177,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    },
+    {
+      "segment": "20231111135340",
+      "scan": "324",
+      "z": 9660,
+      "control": true,
+      "sites": 8851,
+      "methods": {
+        "masked": {
+          "accepted": 0,
+          "declined": 8851,
+          "extra": 0,
+          "missed": 3902
+        },
+        "original": {
+          "accepted": 7314,
+          "declined": 1537,
+          "extra": 3412,
+          "missed": 0
+        },
+        "window": {
+          "accepted": 3902,
+          "declined": 4949,
+          "extra": 0,
+          "missed": 0
+        },
+        "guard": {
+          "accepted": 3902,
+          "declined": 4949,
+          "extra": 0,
+          "missed": 0
+        },
+        "default": {
+          "accepted": 3902,
+          "declined": 4949,
+          "extra": 0,
+          "missed": 0
+        },
+        "wide": {
+          "accepted": 3902,
+          "declined": 4949,
+          "extra": 0,
+          "missed": 0
+        },
+        "union": {
+          "accepted": 3902,
+          "declined": 4949,
+          "extra": 0,
+          "missed": 0
+        },
+        "target": {
+          "accepted": 3902,
+          "declined": 4949,
+          "extra": 0,
+          "missed": 0
+        },
+        "union_vs_default": {
+          "extra": 0,
+          "lost": 0
+        },
+        "union_vs_wide": {
+          "extra": 0,
+          "lost": 0
+        }
+      }
+    }
+  ]
+}

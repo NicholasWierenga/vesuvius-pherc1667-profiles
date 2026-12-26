@@ -1,0 +1,985 @@
+{
+  "commit": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "blocks": [
+    {
+      "trial": "margins",
+      "scan": "791",
+      "start": 1790,
+      "width": 384,
+      "counts": {
+        "positives": 33882003,
+        "voxels": 62914560,
+        "empty_tiles": 440873,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 0,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 542167,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "791",
+      "start": 4862,
+      "width": 384,
+      "counts": {
+        "positives": 40696191,
+        "voxels": 62914560,
+        "empty_tiles": 334189,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 16422590,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 390803,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 16422590,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 390803,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 16808187,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 384659,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 16808187,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 384659,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 12719581,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 449555,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 16422590,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 390803,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 16422590,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 390803,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 12719581,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 449555,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "791",
+      "start": 5886,
+      "width": 384,
+      "counts": {
+        "positives": 34292434,
+        "voxels": 62914560,
+        "empty_tiles": 437252,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 14068436,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 324604,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 14068436,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 324604,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 12110293,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 355324,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 12110293,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 355324,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 6675141,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 440956,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 14068436,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 324604,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 14068436,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 324604,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 6675141,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 440956,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "791",
+      "start": 8446,
+      "width": 384,
+      "counts": {
+        "positives": 42302594,
+        "voxels": 62914560,
+        "empty_tiles": 308235,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 15245311,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 435189,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 15245311,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 435189,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 13683439,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 459765,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 13683439,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 459765,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 12514088,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 478197,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 15245311,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 435189,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 15245311,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 435189,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 12514088,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 478197,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "confirm",
+      "scan": "791",
+      "start": 7166,
+      "width": 384,
+      "counts": {
+        "positives": 19936119,
+        "voxels": 31457280,
+        "empty_tiles": 176668,
+        "columns": 5
+      },
+      "methods": {
+        "default": {
+          "exact": 18757902,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 19940,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 18757902,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 19940,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 18757902,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 19940,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 18757902,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 19940,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 18562866,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 23012,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 18757902,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 19940,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 18757902,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 19940,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 18562866,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 23012,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "confirm",
+      "scan": "791",
+      "start": 8958,
+      "width": 384,
+      "counts": {
+        "positives": 23018138,
+        "voxels": 31457280,
+        "empty_tiles": 123126,
+        "columns": 5
+      },
+      "methods": {
+        "default": {
+          "exact": 10039143,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 208682,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 10039143,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 208682,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 9265129,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 220967,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 9265129,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 220967,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 6453335,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 265893,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 10039143,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 208682,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 10039143,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 208682,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 6453335,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 265893,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "324",
+      "start": 5372,
+      "width": 512,
+      "counts": {
+        "positives": 69216566,
+        "voxels": 83886080,
+        "empty_tiles": 190979,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 32222671,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 595474,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 36731182,
+          "incorrect": 29182,
+          "false_tiles": 456,
+          "missed_tiles": 522202,
+          "incorrect_gate": 2468
+        },
+        "default_buffer": {
+          "exact": 32222671,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 595474,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 36249202,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 529938,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 35155747,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 547858,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 35155747,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 547858,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 36731182,
+          "incorrect": 29182,
+          "false_tiles": 456,
+          "missed_tiles": 522202,
+          "incorrect_gate": 2468
+        },
+        "both": {
+          "exact": 32222671,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 595474,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "324",
+      "start": 8700,
+      "width": 384,
+      "counts": {
+        "positives": 56174750,
+        "voxels": 62914560,
+        "empty_tiles": 85547,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 12172715,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 700887,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 22883756,
+          "incorrect": 19945,
+          "false_tiles": 320,
+          "missed_tiles": 529176,
+          "incorrect_gate": 7809
+        },
+        "default_buffer": {
+          "exact": 12172715,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 700887,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 24027424,
+          "incorrect": 30238,
+          "false_tiles": 488,
+          "missed_tiles": 510912,
+          "incorrect_gate": 12452
+        },
+        "guard": {
+          "exact": 13500664,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 679383,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 13500664,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 679383,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 22883756,
+          "incorrect": 19945,
+          "false_tiles": 320,
+          "missed_tiles": 529176,
+          "incorrect_gate": 7809
+        },
+        "both": {
+          "exact": 12172715,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 700887,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "324",
+      "start": 12412,
+      "width": 128,
+      "counts": {
+        "positives": 13770652,
+        "voxels": 20971520,
+        "empty_tiles": 108680,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 4033856,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 153464,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 7493946,
+          "incorrect": 5629,
+          "false_tiles": 88,
+          "missed_tiles": 98256,
+          "incorrect_gate": 639
+        },
+        "default_buffer": {
+          "exact": 4033856,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 153464,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 6861060,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 108408,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 4518562,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 145784,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 4518562,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 145784,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 7493946,
+          "incorrect": 5629,
+          "false_tiles": 88,
+          "missed_tiles": 98256,
+          "incorrect_gate": 639
+        },
+        "both": {
+          "exact": 4033856,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 153464,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "margins",
+      "scan": "324",
+      "start": 17916,
+      "width": 256,
+      "counts": {
+        "positives": 27890473,
+        "voxels": 41943040,
+        "empty_tiles": 208643,
+        "columns": 10
+      },
+      "methods": {
+        "default": {
+          "exact": 8163313,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 315646,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 11102262,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 266496,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 8163313,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 315646,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 8905630,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 303358,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 9510386,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 294142,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 9510386,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 294142,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 11885732,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 254208,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 8163313,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 315646,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "confirm",
+      "scan": "324",
+      "start": 6268,
+      "width": 512,
+      "counts": {
+        "positives": 37450730,
+        "voxels": 41943040,
+        "empty_tiles": 55670,
+        "columns": 5
+      },
+      "methods": {
+        "default": {
+          "exact": 24684367,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 206474,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 33894472,
+          "incorrect": 466874,
+          "false_tiles": 7296,
+          "missed_tiles": 58127,
+          "incorrect_gate": 37293
+        },
+        "default_buffer": {
+          "exact": 24176642,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 214666,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 34860169,
+          "incorrect": 1025915,
+          "false_tiles": 16032,
+          "missed_tiles": 42288,
+          "incorrect_gate": 82081
+        },
+        "guard": {
+          "exact": 32825019,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 75404,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 32825019,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 75404,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 33894472,
+          "incorrect": 466874,
+          "false_tiles": 7296,
+          "missed_tiles": 58127,
+          "incorrect_gate": 37293
+        },
+        "both": {
+          "exact": 24684367,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 206474,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "confirm",
+      "scan": "324",
+      "start": 16252,
+      "width": 256,
+      "counts": {
+        "positives": 12171639,
+        "voxels": 20971520,
+        "empty_tiles": 131073,
+        "columns": 5
+      },
+      "methods": {
+        "default": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 12171639,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "confirm",
+      "scan": "324",
+      "start": 11644,
+      "width": 128,
+      "counts": {
+        "positives": 10143672,
+        "voxels": 10485760,
+        "empty_tiles": 14,
+        "columns": 5
+      },
+      "methods": {
+        "default": {
+          "exact": 6045209,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 65536,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 8570974,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 24576,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 6045209,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 65536,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 8046736,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 32768,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 8104078,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 31872,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 8104078,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 31872,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 8570974,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 24576,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 6045209,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 65536,
+          "incorrect_gate": 0
+        }
+      }
+    },
+    {
+      "trial": "confirm",
+      "scan": "324",
+      "start": 19964,
+      "width": 384,
+      "counts": {
+        "positives": 24347344,
+        "voxels": 31457280,
+        "empty_tiles": 98304,
+        "columns": 5
+      },
+      "methods": {
+        "default": {
+          "exact": 12182963,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 196608,
+          "incorrect_gate": 0
+        },
+        "wide": {
+          "exact": 24347344,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "default_buffer": {
+          "exact": 12182963,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 196608,
+          "incorrect_gate": 0
+        },
+        "wide_buffer": {
+          "exact": 24347344,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "guard": {
+          "exact": 22261173,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 33792,
+          "incorrect_gate": 0
+        },
+        "union": {
+          "exact": 22261173,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 33792,
+          "incorrect_gate": 0
+        },
+        "wide_union": {
+          "exact": 24347344,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 0,
+          "incorrect_gate": 0
+        },
+        "both": {
+          "exact": 12182963,
+          "incorrect": 0,
+          "false_tiles": 0,
+          "missed_tiles": 196608,
+          "incorrect_gate": 0
+        }
+      }
+    }
+  ]
+}

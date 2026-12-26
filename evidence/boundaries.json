@@ -1,0 +1,49 @@
+{
+  "villa": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "initial": {
+    "phase": 0.5,
+    "stride": 16,
+    "sites": 46656,
+    "raw_staged_mismatch": 0,
+    "eligible_tiles": 33066,
+    "nearest_gate": 12219,
+    "gated": 12219,
+    "neighbor_veto": 0,
+    "lost_or_added_by_adapter": 0
+  },
+  "exploratory": [
+    {
+      "phase": 0.25,
+      "stride": 8,
+      "sites": 164025,
+      "raw_staged_mismatch": 0,
+      "eligible_tiles": 118116,
+      "nearest_gate": 44390,
+      "gated": 43564,
+      "neighbor_veto": 826,
+      "lost_or_added_by_adapter": 0
+    },
+    {
+      "phase": 0.5,
+      "stride": 8,
+      "sites": 164025,
+      "raw_staged_mismatch": 0,
+      "eligible_tiles": 118116,
+      "nearest_gate": 43591,
+      "gated": 43591,
+      "neighbor_veto": 0,
+      "lost_or_added_by_adapter": 0
+    },
+    {
+      "phase": 0.75,
+      "stride": 8,
+      "sites": 164025,
+      "raw_staged_mismatch": 0,
+      "eligible_tiles": 118116,
+      "nearest_gate": 43900,
+      "gated": 43900,
+      "neighbor_veto": 0,
+      "lost_or_added_by_adapter": 0
+    }
+  ]
+}

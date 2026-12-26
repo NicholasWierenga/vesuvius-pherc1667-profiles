@@ -1,0 +1,865 @@
+{
+  "commit": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "blocks": [
+    {
+      "scan": "324",
+      "start": 10492,
+      "width": 384,
+      "details": [
+        {
+          "role": "outer",
+          "buffered_median_cells": 6.041381265149109,
+          "voxels": 6291456,
+          "positives": 6045916,
+          "empty_tiles": 0,
+          "profile_targets": 196608,
+          "profile_sites": 196608,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 98304,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide_buffer": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "window": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "guard": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "switch": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "union": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "union_buffer": {
+              "exact": 6045916,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            }
+          }
+        },
+        {
+          "role": "inner",
+          "buffered_median_cells": 21.977213872503274,
+          "voxels": 6291456,
+          "positives": 6147712,
+          "empty_tiles": 0,
+          "profile_targets": 196608,
+          "profile_sites": 196608,
+          "methods": {
+            "default": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "wide": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "default_buffer": {
+              "exact": 5763691,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 6144,
+              "incorrect_gate": 0,
+              "profile_exact": 184320,
+              "profile_false_complete": 0,
+              "profile_complete": 184320
+            },
+            "wide_buffer": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "window": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "guard": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "switch": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "union": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            },
+            "union_buffer": {
+              "exact": 6147712,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 196608,
+              "profile_false_complete": 0,
+              "profile_complete": 196608
+            }
+          }
+        }
+      ],
+      "http": {
+        "body_bytes": 45095563,
+        "requests": 109,
+        "cached": 13,
+        "missing": 0
+      }
+    },
+    {
+      "scan": "324",
+      "start": 14332,
+      "width": 512,
+      "details": [
+        {
+          "role": "outer",
+          "buffered_median_cells": 6.203658925317489,
+          "voxels": 8388608,
+          "positives": 8153931,
+          "empty_tiles": 0,
+          "profile_targets": 262144,
+          "profile_sites": 262144,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 131072,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide": {
+              "exact": 8153931,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 131072,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide_buffer": {
+              "exact": 8153931,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "window": {
+              "exact": 8153931,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "guard": {
+              "exact": 6175557,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 31232,
+              "incorrect_gate": 0,
+              "profile_exact": 199680,
+              "profile_false_complete": 0,
+              "profile_complete": 199680
+            },
+            "switch": {
+              "exact": 6175557,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 31232,
+              "incorrect_gate": 0,
+              "profile_exact": 199680,
+              "profile_false_complete": 0,
+              "profile_complete": 199680
+            },
+            "union": {
+              "exact": 6175557,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 31232,
+              "incorrect_gate": 0,
+              "profile_exact": 199680,
+              "profile_false_complete": 0,
+              "profile_complete": 199680
+            },
+            "union_buffer": {
+              "exact": 6175557,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 31232,
+              "incorrect_gate": 0,
+              "profile_exact": 199680,
+              "profile_false_complete": 0,
+              "profile_complete": 199680
+            }
+          }
+        },
+        {
+          "role": "inner",
+          "buffered_median_cells": 22.02196648950804,
+          "voxels": 8388608,
+          "positives": 8127637,
+          "empty_tiles": 0,
+          "profile_targets": 262144,
+          "profile_sites": 262144,
+          "methods": {
+            "default": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "wide": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "default_buffer": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "wide_buffer": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "window": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "guard": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "switch": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "union": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            },
+            "union_buffer": {
+              "exact": 8127637,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 262144,
+              "profile_false_complete": 0,
+              "profile_complete": 262144
+            }
+          }
+        }
+      ],
+      "http": {
+        "body_bytes": 57671680,
+        "requests": 108,
+        "cached": 18,
+        "missing": 0
+      }
+    },
+    {
+      "scan": "324",
+      "start": 15740,
+      "width": 128,
+      "details": [
+        {
+          "role": "outer",
+          "buffered_median_cells": 5.91547594742265,
+          "voxels": 2097152,
+          "positives": 2081385,
+          "empty_tiles": 0,
+          "profile_targets": 65536,
+          "profile_sites": 65536,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 32768,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide": {
+              "exact": 1951920,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2048,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "profile_false_complete": 0,
+              "profile_complete": 61440
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 32768,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide_buffer": {
+              "exact": 1951920,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 2048,
+              "incorrect_gate": 0,
+              "profile_exact": 61440,
+              "profile_false_complete": 0,
+              "profile_complete": 61440
+            },
+            "window": {
+              "exact": 2081385,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "guard": {
+              "exact": 1432323,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 10240,
+              "incorrect_gate": 0,
+              "profile_exact": 45056,
+              "profile_false_complete": 0,
+              "profile_complete": 45056
+            },
+            "switch": {
+              "exact": 1432323,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 10240,
+              "incorrect_gate": 0,
+              "profile_exact": 45056,
+              "profile_false_complete": 0,
+              "profile_complete": 45056
+            },
+            "union": {
+              "exact": 1432323,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 10240,
+              "incorrect_gate": 0,
+              "profile_exact": 45056,
+              "profile_false_complete": 0,
+              "profile_complete": 45056
+            },
+            "union_buffer": {
+              "exact": 1432323,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 10240,
+              "incorrect_gate": 0,
+              "profile_exact": 45056,
+              "profile_false_complete": 0,
+              "profile_complete": 45056
+            }
+          }
+        },
+        {
+          "role": "inner",
+          "buffered_median_cells": 22.02196648950804,
+          "voxels": 2097152,
+          "positives": 2056645,
+          "empty_tiles": 0,
+          "profile_targets": 65536,
+          "profile_sites": 65536,
+          "methods": {
+            "default": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "wide": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "default_buffer": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "wide_buffer": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "window": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "guard": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "switch": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "union": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            },
+            "union_buffer": {
+              "exact": 2056645,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 65536,
+              "profile_false_complete": 0,
+              "profile_complete": 65536
+            }
+          }
+        }
+      ],
+      "http": {
+        "body_bytes": 19922944,
+        "requests": 96,
+        "cached": 18,
+        "missing": 0
+      }
+    },
+    {
+      "scan": "324",
+      "start": 18684,
+      "width": 256,
+      "details": [
+        {
+          "role": "outer",
+          "buffered_median_cells": 6.041381265149109,
+          "voxels": 4194304,
+          "positives": 4017359,
+          "empty_tiles": 0,
+          "profile_targets": 131072,
+          "profile_sites": 131072,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65536,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide": {
+              "exact": 4017359,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "profile_false_complete": 0,
+              "profile_complete": 131072
+            },
+            "default_buffer": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65536,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide_buffer": {
+              "exact": 4017359,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "profile_false_complete": 0,
+              "profile_complete": 131072
+            },
+            "window": {
+              "exact": 4017359,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 131072,
+              "profile_false_complete": 0,
+              "profile_complete": 131072
+            },
+            "guard": {
+              "exact": 2956297,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 17408,
+              "incorrect_gate": 0,
+              "profile_exact": 96256,
+              "profile_false_complete": 0,
+              "profile_complete": 96256
+            },
+            "switch": {
+              "exact": 2956297,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 17408,
+              "incorrect_gate": 0,
+              "profile_exact": 96256,
+              "profile_false_complete": 0,
+              "profile_complete": 96256
+            },
+            "union": {
+              "exact": 2956297,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 17408,
+              "incorrect_gate": 0,
+              "profile_exact": 96256,
+              "profile_false_complete": 0,
+              "profile_complete": 96256
+            },
+            "union_buffer": {
+              "exact": 2956297,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 17408,
+              "incorrect_gate": 0,
+              "profile_exact": 96256,
+              "profile_false_complete": 0,
+              "profile_complete": 96256
+            }
+          }
+        },
+        {
+          "role": "inner",
+          "buffered_median_cells": 22.02196648950804,
+          "voxels": 4194304,
+          "positives": 4041876,
+          "empty_tiles": 28,
+          "profile_targets": 130752,
+          "profile_sites": 131072,
+          "methods": {
+            "default": {
+              "exact": 0,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 65508,
+              "incorrect_gate": 0,
+              "profile_exact": 0,
+              "profile_false_complete": 0,
+              "profile_complete": 0
+            },
+            "wide": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "default_buffer": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "wide_buffer": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "window": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "guard": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "switch": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "union": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            },
+            "union_buffer": {
+              "exact": 4041876,
+              "incorrect": 0,
+              "false_tiles": 0,
+              "missed_tiles": 0,
+              "incorrect_gate": 0,
+              "profile_exact": 130752,
+              "profile_false_complete": 0,
+              "profile_complete": 130752
+            }
+          }
+        }
+      ],
+      "http": {
+        "body_bytes": 32505856,
+        "requests": 100,
+        "cached": 18,
+        "missing": 0
+      }
+    }
+  ]
+}

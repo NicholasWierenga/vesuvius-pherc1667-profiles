@@ -1,0 +1,223 @@
+{
+  "commit": "e03a2fffb50004caf2e5eaf953438f618c00b5d3",
+  "scans": [
+    {
+      "scan": "791",
+      "method": "default",
+      "columns": 260,
+      "offline_sampling_seconds": 1.5911,
+      "volume_lookups": {
+        "attempts": 525,
+        "bytes": 75832182,
+        "missing": 260
+      },
+      "unique_volume": {
+        "objects_or_ranges": 524,
+        "ranges": 519,
+        "metadata": 5,
+        "missing": 260,
+        "bytes": 75831947,
+        "requested_range_bytes": 114163712
+      },
+      "unique_vcps": {
+        "objects_or_ranges": 20,
+        "metadata": 4,
+        "ranges": 16,
+        "missing": 0,
+        "requested_range_bytes": 1342112,
+        "bytes": 1342660
+      },
+      "unique_total": {
+        "objects_or_ranges": 544,
+        "ranges": 535,
+        "metadata": 9,
+        "missing": 260,
+        "bytes": 77174607,
+        "requested_range_bytes": 115505824
+      },
+      "rows": {
+        "20231210132040": {
+          "axial": {
+            "complete": 2114,
+            "nine_distinct": 2114,
+            "centers": 2086,
+            "nonzero": 18734,
+            "slots": 19026,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          },
+          "normal": {
+            "complete": 2114,
+            "nine_distinct": 1236,
+            "centers": 2086,
+            "nonzero": 18769,
+            "slots": 19026,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          }
+        },
+        "20240304141531": {
+          "axial": {
+            "complete": 4636,
+            "nine_distinct": 4636,
+            "centers": 4615,
+            "nonzero": 41352,
+            "slots": 41724,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          },
+          "normal": {
+            "complete": 4636,
+            "nine_distinct": 2736,
+            "centers": 4615,
+            "nonzero": 40922,
+            "slots": 41724,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          }
+        },
+        "20240304144031": {
+          "axial": {
+            "complete": 5808,
+            "nine_distinct": 5808,
+            "centers": 5694,
+            "nonzero": 51068,
+            "slots": 52272,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          },
+          "normal": {
+            "complete": 5808,
+            "nine_distinct": 3480,
+            "centers": 5694,
+            "nonzero": 50652,
+            "slots": 52272,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          }
+        },
+        "20240304161941": {
+          "axial": {
+            "complete": 5978,
+            "nine_distinct": 5978,
+            "centers": 5875,
+            "nonzero": 52624,
+            "slots": 54486,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          },
+          "normal": {
+            "complete": 5962,
+            "nine_distinct": 3827,
+            "centers": 5875,
+            "nonzero": 52237,
+            "slots": 54486,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          }
+        }
+      }
+    },
+    {
+      "scan": "324",
+      "method": "guard",
+      "columns": 547,
+      "offline_sampling_seconds": 16.0008,
+      "volume_lookups": {
+        "attempts": 4533,
+        "bytes": 550033824,
+        "missing": 138
+      },
+      "unique_volume": {
+        "objects_or_ranges": 4217,
+        "ranges": 4213,
+        "metadata": 4,
+        "missing": 138,
+        "bytes": 518969760,
+        "requested_range_bytes": 530300928
+      },
+      "unique_vcps": {
+        "objects_or_ranges": 10,
+        "metadata": 2,
+        "ranges": 8,
+        "missing": 0,
+        "requested_range_bytes": 1191688,
+        "bytes": 1191962
+      },
+      "unique_total": {
+        "objects_or_ranges": 4227,
+        "ranges": 4221,
+        "metadata": 6,
+        "missing": 138,
+        "bytes": 520161722,
+        "requested_range_bytes": 531492616
+      },
+      "rows": {
+        "20231122192640": {
+          "axial": {
+            "complete": 5251,
+            "nine_distinct": 5251,
+            "centers": 5040,
+            "nonzero": 45300,
+            "slots": 69174,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          },
+          "normal": {
+            "complete": 5249,
+            "nine_distinct": 3084,
+            "centers": 5040,
+            "nonzero": 45301,
+            "slots": 69174,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          }
+        },
+        "20231111135340": {
+          "axial": {
+            "complete": 8851,
+            "nine_distinct": 8851,
+            "centers": 8427,
+            "nonzero": 75768,
+            "slots": 79659,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          },
+          "normal": {
+            "complete": 8851,
+            "nine_distinct": 5260,
+            "centers": 8427,
+            "nonzero": 75849,
+            "slots": 79659,
+            "byte_differences": 0,
+            "tile_differences": 0,
+            "complete_differences": 0,
+            "any_site_difference": 0
+          }
+        }
+      }
+    }
+  ]
+}
